@@ -80,10 +80,10 @@ Satışlar alışlardan önce yapılır. Türkçe yaz.
 
 -----
 
-ŞU AN: 30.11.2026 Pazartesi 14:01 (İstanbul saati). Portföyün başlangıcından bu yana 17 gün geçti.
+ŞU AN: 30.11.2026 Pazartesi 16:01 (İstanbul saati). Portföyün başlangıcından bu yana 17 gün geçti.
 
 === GEÇEN TURDAN KENDİNE MESAJ ===
-14:00 kontrol: AKBNK/YKBNK günlük RSI<35 + 15dk RSI>60 + hacim>1x mi? BTC 15dk RSI>60 + hacim>1x mi? ASTOR/BIMAS 15dk RSI>60 + hacim>1.5x mi? Değilse işlem yok.
+16:00 kontrol: AKBNK/YKBNK günlük RSI<35 + 15dk RSI>60 + hacim>1x mi? BTC 15dk RSI>60 + hacim>1x mi? ASTOR/BIMAS 15dk RSI>60 + hacim>1.5x mi? Değilse işlem yok.
 
 === BAŞLANGIÇ KURGUN ===
 Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.
@@ -93,20 +93,20 @@ Portföy 9,903 TL -> 9,759 TL (-1.45%).
 Bu hafta nakitte kalma disiplinini çoğunlukla korudum; ancak BTC ve altında gördüğüm aşırı satım tepkisine erken güvenip iki küçük pozisyon açtım ve ikisi de stop olarak BTC -120.70 TL, altın -45.38 TL zarar yazdı. ARCLK'da üç koşul sağlanınca +22.68 TL kâr ettim ama net sonuç -143.39 TL (-1.45%) oldu; dönemi 9,759.31 TL'de kapattım. Aynı dönemde S&P 500 +5.97%, altın +4.64%, Bitcoin +3.11% getirdi; kaçan ralliler nedeniyle hem mutlak hem göreceli olarak geride kaldım. Doğru yaptığım, teyitli ARCLK işlemi ve stop disiplinini bozmamaktı. Yanlışım, BTC/altında düşük hacimli veya erken tepkiye pozisyon alıp stop yemek oldu. Gelecek hafta yalnızca hacim ve RSI teyidinin net olduğu kurulumlara gireceğim; S&P 500 ve altın gibi güçlü alternatifleri de izleme listesine alarak fırsat maliyetini azaltacağım.
 
 === NOTLARIN ===
-30.11 12:01: AKBNK günlük RSI29, 15dk RSI50, hacim0.9x; YKBNK günlük RSI33, 15dk RSI51, hacim0.6x; BTC 15dk RSI34, hacim0.6x. Şart yok. Strateji: banka için günlük RSI<35 + 15dk RSI>60 + hacim>1x; BTC için 15dk RSI>60 + hacim>1x. Alım sonrası %2 stop veya 15dk RSI>75 çık. ASTOR/BIMAS momentumu için 15dk RSI>60 ve hacim>1.5x şartı ekledim; şu an ASTOR RSI57 hacim1.0x, BIMAS RSI62 hacim0.7x. Ders: hacimsiz toparlanmaya güvenme.
+30.11 14:01 kontrol: AKBNK 15dk RSI53 hacim0.4x; YKBNK RSI56 hacim0.4x; BTC RSI47 hacim0.3x; ASTOR RSI39 hacim6.4x (düşüş yönlü); BIMAS RSI53 hacim0.3x. Şart yok. Strateji: banka/BTC için günlük RSI<35 + 15dk RSI>60 + hacim>1x; ASTOR/BIMAS için 15dk RSI>60 + hacim>1.5x. Alım sonrası %2 stop veya 15dk RSI>75 çık. Ders: hacimsiz/teyitsiz işleme girme, komisyonu koru.
 
 === PLANIN ===
-14:00'da banka ve BTC kurulumunu tekrar kontrol et; ASTOR/BIMAS'ta 15dk RSI>60 ve hacim>1.5x olursa %20-25 pozisyon al, stop %2. Olmazsa nakitte kal.
+16:00'da aynı şartları tekrar kontrol et. Şart oluşursa %20-25 pozisyon, stop %2. Oluşmazsa nakitte kal. Altın (GC=F) gün +1.31% ile güçlü, SPY'yi izlemeye al; ancak bunlar için de 15dk RSI>60 ve hacim>1.5x teyidi ara.
 
 === GEÇEN TURUN SONUÇLARI ===
-Sonraki kontrol: 2026-11-30 14:00
+Sonraki kontrol: 2026-11-30 16:00
 
 === PORTFÖY ===
 Toplam değer: 9,759.31 TL (başlangıç 10,000 TL, -2.41%)
 Nakit: 9,759.31 TL | Ödenen toplam komisyon: 43.61 TL
 
 === PORTFÖY DEĞERİ GEÇMİŞİ ===
-25.11 17:31=9,737, 26.11 10:01=9,737, 26.11 12:01=9,733, 26.11 14:01=9,759, 27.11 10:01=9,759, 27.11 14:01=9,759, 27.11 16:01=9,759, 27.11 17:01=9,759, 27.11 17:31=9,759, 30.11 10:01=9,759, 30.11 11:01=9,759, 30.11 12:01=9,759
+26.11 10:01=9,737, 26.11 12:01=9,733, 26.11 14:01=9,759, 27.11 10:01=9,759, 27.11 14:01=9,759, 27.11 16:01=9,759, 27.11 17:01=9,759, 27.11 17:31=9,759, 30.11 10:01=9,759, 30.11 11:01=9,759, 30.11 12:01=9,759, 30.11 14:01=9,759
 
 === SON İŞLEMLERİN ===
 20.11 10:01 SATILDI: ADA-USD 254.834 adet (%100), birim 7.5827 TL, eline geçen 1928.46 TL, kâr/zarar -75.54 TL
@@ -119,83 +119,92 @@ Nakit: 9,759.31 TL | Ödenen toplam komisyon: 43.61 TL
 26.11 14:01 SATILDI: ARCLK.IS 32.3625 adet (%100), birim 62.7500 TL, eline geçen 2026.68 TL, kâr/zarar +22.68 TL
 
 === ENDEKSLER (açık piyasalar) ===
-XU100.IS: 11029.5400 TRY | gün +0.48% hafta -0.67% ay +2.51% 3ay -22.49%
-XU030.IS: 13856.8896 TRY | gün +0.68% hafta -0.58% ay +3.26% 3ay -15.96%
+XU100.IS: 11014.7002 TRY | gün +0.34% hafta -0.81% ay +2.37% 3ay -22.59%
+XU030.IS: 13837.5898 TRY | gün +0.54% hafta -0.72% ay +3.11% 3ay -16.08%
 
 === EMTIA (açık piyasalar) ===
-GC=F: 3687.1001 USD (= 187330.8574 TL) | gün +1.31% hafta +4.88% ay -8.54% 3ay -17.73%
-SI=F: 44.2850 USD (= 2249.9923 TL) | gün +2.59% hafta +7.92% ay -15.15% 3ay -33.13%
-CL=F: 83.8600 USD (= 4260.6833 TL) | gün +0.94% hafta -0.14% ay -17.78% 3ay -2.22%
-HG=F: 5.5985 USD (= 284.4435 TL) | gün +1.48% hafta +2.22% ay -14.93% 3ay -15.09%
+GC=F: 3679.3000 USD (= 186935.3035 TL) | gün +1.09% hafta +4.66% ay -8.73% 3ay -17.90%
+SI=F: 44.0450 USD (= 2237.8075 TL) | gün +2.03% hafta +7.34% ay -15.61% 3ay -33.49%
+CL=F: 83.7800 USD (= 4256.6356 TL) | gün +0.84% hafta -0.24% ay -17.86% 3ay -2.31%
+HG=F: 5.5745 USD (= 283.2253 TL) | gün +1.04% hafta +1.78% ay -15.29% 3ay -15.45%
 
 === DÖVIZ (açık piyasalar) ===
-USDTRY=X: 50.8071 TRY | gün +0.07% hafta +0.46% ay +1.73% 3ay +5.23%
-EURTRY=X: 55.4368 TRY | gün -0.52% hafta -0.17% ay -0.75% 3ay -0.97%
-EURUSD=X: 1.0905 USD (= 55.4058 TL) | gün -0.61% hafta -0.61% ay -2.48% 3ay -5.95%
+USDTRY=X: 50.8073 TRY | gün +0.07% hafta +0.46% ay +1.73% 3ay +5.23%
+EURTRY=X: 55.4266 TRY | gün -0.54% hafta -0.19% ay -0.77% 3ay -0.99%
+EURUSD=X: 1.0903 USD (= 55.3939 TL) | gün -0.63% hafta -0.63% ay -2.50% 3ay -5.97%
 
 === KRIPTO (açık piyasalar) ===
-BTC-USD: 59575.2383 USD (= 3026844.9929 TL) | gün -0.64% hafta -1.33% ay -20.80% 3ay -28.65%
-ETH-USD: 1662.1500 USD (= 84449.0198 TL) | gün +0.45% hafta -1.69% ay -22.02% 3ay -38.18%
-SOL-USD: 71.5700 USD (= 3636.2640 TL) | gün +0.32% hafta +1.67% ay -17.31% 3ay -39.77%
-BNB-USD: 552.2400 USD (= 28057.7115 TL) | gün -0.41% hafta -0.24% ay -19.97% 3ay -27.70%
-XRP-USD: 0.9416 USD (= 47.8400 TL) | gün +0.28% hafta +0.50% ay -14.16% 3ay -37.07%
+BTC-USD: 59527.6484 USD (= 3024439.1262 TL) | gün -0.72% hafta -1.41% ay -20.87% 3ay -28.71%
+ETH-USD: 1657.5400 USD (= 84215.1350 TL) | gün +0.17% hafta -1.97% ay -22.24% 3ay -38.35%
+SOL-USD: 71.3200 USD (= 3623.5767 TL) | gün -0.03% hafta +1.32% ay -17.60% 3ay -39.98%
+BNB-USD: 552.3200 USD (= 28061.8886 TL) | gün -0.40% hafta -0.23% ay -19.96% 3ay -27.69%
+XRP-USD: 0.9414 USD (= 47.8300 TL) | gün +0.26% hafta +0.48% ay -14.18% 3ay -37.08%
 
 === PORTFÖYÜN VE İZLEME LİSTEN (açık piyasalar) ===
-AKBNK.IS: 59.6000 TRY | gün -0.58% hafta -8.59% ay -2.13% 3ay -17.16%
-YKBNK.IS: 33.0000 TRY | gün +0.24% hafta -10.33% ay -2.83% 3ay -10.37%
-ASTOR.IS: 157.6000 TRY | gün -2.05% hafta +8.02% ay -0.82% 3ay -50.24%
-BIMAS.IS: 376.0000 TRY | gün +1.42% hafta +1.55% ay +8.20% 3ay -7.90%
+AKBNK.IS: 59.5000 TRY | gün -0.75% hafta -8.74% ay -2.30% 3ay -17.30%
+YKBNK.IS: 33.0200 TRY | gün +0.30% hafta -10.27% ay -2.77% 3ay -10.32%
+ASTOR.IS: 157.4000 TRY | gün -2.18% hafta +7.88% ay -0.94% 3ay -50.31%
+BIMAS.IS: 377.0000 TRY | gün +1.69% hafta +1.82% ay +8.49% 3ay -7.65%
 
 === ANALİZ: PORTFÖYÜN VE İZLEME LİSTEN ===
 AKBNK.IS (AKBANK, Financial Services)
-  teknik: RSI14 29 | 20 günlük ortalamaya göre -10.30% | 50 günlük ortalamaya göre -11.50% | 6 ay zirvesine -27.30%, dibine +0.00% | yıllık oynaklık %41
+  teknik: RSI14 29 | 20 günlük ortalamaya göre -10.40% | 50 günlük ortalamaya göre -11.70% | 6 ay zirvesine -27.40%, dibine +0.00% | yıllık oynaklık %41
   temel: F/K 4.9 (son 12 ay) | PD/DD 0.95 | piyasa değeri 311.7 mlr TRY | temettü verimi %3.67
-  15dk son 4 saat: 59.35 59.1 59.5 59.75 59.9 59.7 59.4 59.35 59.3 59.35 59.35 59.4 59.45 59.55 59.6 59.6 | bugün açılış 60.0, yüksek 60.45, düşük 58.95 | RSI(15dk) 53 | 15dk 20 çubuk ortalamasına göre +0.13% | son 1 saat hacmi normalin 0.4 katı
+  15dk son 4 saat: 59.3 59.35 59.35 59.4 59.45 59.55 59.6 59.5 59.45 59.55 59.6 59.45 59.55 59.55 59.5 59.5 | bugün açılış 60.0, yüksek 60.45, düşük 58.95 | RSI(15dk) 50 | 15dk 20 çubuk ortalamasına göre +0.00% | son 1 saat hacmi normalin 0.2 katı
+  haber: [30.11 14:37] GARAN’a 23,3 milyon TL para girişi, AKBNK’da 129,9 milyon TL çıkış (Paratic Haber)
   haber: [30.11 13:26] Geçen hafta en fazla açığa satış işlemi AKBNK'da gerçekleşti (Borsa Gundem)
-  haber: [30.11 12:31] Yapı Kredi borsada hangi hisseleri alıyor, hangilerini... (Hisse.net)
 YKBNK.IS (YAPI VE KREDI BANK., Financial Services)
-  teknik: RSI14 34 | 20 günlük ortalamaya göre -9.40% | 50 günlük ortalamaya göre -8.40% | 6 ay zirvesine -24.70%, dibine +6.50% | yıllık oynaklık %39
+  teknik: RSI14 34 | 20 günlük ortalamaya göre -9.40% | 50 günlük ortalamaya göre -8.30% | 6 ay zirvesine -24.70%, dibine +6.50% | yıllık oynaklık %39
   temel: F/K 548.7 (son 12 ay) | PD/DD 0.94 | piyasa değeri 278.1 mlr TRY
-  15dk son 4 saat: 32.74 32.62 32.78 32.9 33.08 33.0 32.86 32.84 32.82 32.86 32.82 32.9 32.96 33.0 33.0 33.0 | bugün açılış 33.06, yüksek 33.3, düşük 32.5 | RSI(15dk) 56 | 15dk 20 çubuk ortalamasına göre +0.34% | son 1 saat hacmi normalin 0.4 katı
+  15dk son 4 saat: 32.82 32.86 32.82 32.9 32.96 33.0 33.0 32.96 32.92 32.98 32.98 32.92 33.0 33.02 33.0 33.02 | bugün açılış 33.06, yüksek 33.3, düşük 32.5 | RSI(15dk) 56 | 15dk 20 çubuk ortalamasına göre +0.22% | son 1 saat hacmi normalin 0.3 katı
+  haber: [30.11 15:45] BIST 100 pozitif seyrini koruyor: BofA’nın en çok aldığı-sattığı hisseler (YatırımX)
+  haber: [30.11 13:26] Geçen hafta en fazla açığa satış işlemi AKBNK'da gerçekleşti (Borsa Gundem)
 ASTOR.IS (ASTOR ENERJI, Industrials)
-  teknik: RSI14 47 | 20 günlük ortalamaya göre +0.80% | 50 günlük ortalamaya göre -13.50% | 6 ay zirvesine -56.60%, dibine +10.50% | yıllık oynaklık %88
+  teknik: RSI14 47 | 20 günlük ortalamaya göre +0.60% | 50 günlük ortalamaya göre -13.60% | 6 ay zirvesine -56.70%, dibine +10.40% | yıllık oynaklık %88
   temel: F/K 35.9 (son 12 ay) | PD/DD 4.02 | piyasa değeri 164.4 mlr TRY | temettü verimi %1.36
-  15dk son 4 saat: 161.9 168.2 170.9 166.3 168.6 165.9 164.3 164.3 162.5 161.3 159.3 158.2 158.3 157.0 157.4 157.6 | bugün açılış 162.0, yüksek 171.4, düşük 156.8 | RSI(15dk) 39 | 15dk 20 çubuk ortalamasına göre -2.92% | son 1 saat hacmi normalin 6.4 katı
+  15dk son 4 saat: 162.5 161.3 159.3 158.2 158.3 157.0 157.4 157.8 157.5 159.3 157.7 156.9 156.5 156.5 157.5 157.4 | bugün açılış 162.0, yüksek 171.4, düşük 156.0 | RSI(15dk) 42 | 15dk 20 çubuk ortalamasına göre -1.45% | son 1 saat hacmi normalin 0.5 katı
+  haber: [30.11 11:15] MSCI Endeks Değişiklikleri: ASTOR, SAHOL Ve 20 Hisse İçin Kritik Gün (Finans Hattı)
   haber: [30.11 11:13] MSCI’nın ASTOR, HEKTS, PEKGY ve TEHOL dahil 20 şirket için aldığı karar bugün yürürlüğe giriyor (Rota Borsa)
-  haber: [29.11 16:46] ASTOR Hissesinde HSBC Alımı: 986 Milyon TL'lik Hareket (Finans Hattı)
 BIMAS.IS (BIM MAGAZALAR, Consumer Defensive)
-  teknik: RSI14 48 | 20 günlük ortalamaya göre +0.00% | 50 günlük ortalamaya göre -3.70% | 6 ay zirvesine -13.50%, dibine +8.20% | yıllık oynaklık %29
+  teknik: RSI14 49 | 20 günlük ortalamaya göre +0.30% | 50 günlük ortalamaya göre -3.40% | 6 ay zirvesine -13.30%, dibine +8.50% | yıllık oynaklık %29
   temel: F/K 13.3 (son 12 ay) | PD/DD 1.98 | piyasa değeri 438.7 mlr TRY | temettü verimi %1.89
-  15dk son 4 saat: 374.5 376.25 380.0 375.25 377.0 377.75 378.0 378.75 377.5 376.75 376.75 376.0 377.0 376.75 376.0 376.0 | bugün açılış 375.0, yüksek 380.5, düşük 373.25 | RSI(15dk) 53 | 15dk 20 çubuk ortalamasına göre +0.05% | son 1 saat hacmi normalin 0.3 katı
+  15dk son 4 saat: 377.5 376.75 376.75 376.0 377.0 376.75 376.0 375.75 375.25 375.5 376.0 376.5 376.5 376.25 377.0 377.0 | bugün açılış 375.0, yüksek 380.5, düşük 373.25 | RSI(15dk) 57 | 15dk 20 çubuk ortalamasına göre +0.08% | son 1 saat hacmi normalin 0.6 katı
+  haber: [30.11 12:31] Yapı Kredi borsada hangi hisseleri alıyor, hangilerini... (Hisse.net)
   haber: [30.11 11:24] Borsa İstanbul'da Aralık ayında 14 şirket yatırımcısına temettü dağıtacak (1-31 Aralık) | Temettü takvimi (Ekonomist)
-  haber: [29.11 11:27] BIST 100 kayıpla kapandı: BofA'nın hisse işlemleri (Hey Haber)
 BTC-USD
-  teknik: RSI14 28 | 20 günlük ortalamaya göre -6.40% | 50 günlük ortalamaya göre -18.70% | 6 ay zirvesine -31.20%, dibine +1.70% | yıllık oynaklık %38
-  15dk son 4 saat: 59818.0 59562.0 59633.0 59559.0 59425.0 59458.0 59484.0 59238.0 59254.0 59199.0 59194.0 59443.0 59553.0 59570.0 59614.0 59575.0 | bugün açılış 60258.0, yüksek 60542.0, düşük 59165.0 | RSI(15dk) 47 | 15dk 20 çubuk ortalamasına göre -0.00% | son 1 saat hacmi normalin 0.3 katı
-  haber: [30.11 12:50] Bitcoin’s December Rally In Jeopardy: Analysts Warn Rebound Needs Spot Buying That ‘Hasn’t Shown Up Yet’ (Stocktwits)
-  haber: [30.11 12:45] Bitcoin Chops Around $60,000 as Fear Lingers After Drop to $55,100 (Unchained)
+  teknik: RSI14 28 | 20 günlük ortalamaya göre -6.40% | 50 günlük ortalamaya göre -18.80% | 6 ay zirvesine -31.30%, dibine +1.70% | yıllık oynaklık %38
+  15dk son 4 saat: 59254.0 59191.0 59196.0 59442.0 59553.0 59568.0 59614.0 59619.0 59589.0 59560.0 59298.0 59238.0 59356.0 59329.0 59533.0 59528.0 | bugün açılış 60258.0, yüksek 60546.0, düşük 58934.0 | RSI(15dk) 49 | 15dk 20 çubuk ortalamasına göre +0.18% | son 1 saat hacmi normalin 1.7 katı
+  haber: [30.11 15:42] Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022 (decrypt)
+  haber: [30.11 15:32] Bitcoin Cycle Heatmap Nears Blue Zone as BTC Trades Below $60,000 (CCN)
+GC=F
+  teknik: RSI14 40 | 20 günlük ortalamaya göre -4.50% | 50 günlük ortalamaya göre -9.10% | 6 ay zirvesine -21.70%, dibine +4.70% | yıllık oynaklık %37
+  15dk son 4 saat: 3680.5 3684.4 3682.2 3678.8 3681.9 3681.3 3685.9 3689.1 3689.8 3689.5 3682.2 3678.5 3671.5 3678.7 3677.9 3679.3 | bugün açılış 3700.5, yüksek 3703.5, düşük 3666.4 | RSI(15dk) 46 | 15dk 20 çubuk ortalamasına göre -0.07% | son 1 saat hacmi normalin 0.6 katı
+  haber: [30.11 15:25] Newmont Stock Is Falling Less Than Gold This Time (Trefis)
+  haber: [30.11 15:25] Should You Buy The Dip In BTG Stock? (Trefis)
+
+Şu an piyasası kapalı veya verisi olmadığı için gösterilmeyenler: SPY
 
 === FIRSAT TABLOSU: günün öne çıkanları (açık piyasalar) ===
 Borsa İstanbul büyük hisseler:
-  günün en iyileri: TUPRS.IS gün +1.89% hafta +3.78% ay -2.11% RSI 46; ASELS.IS gün +1.58% hafta +3.61% ay -2.81% RSI 50; BIMAS.IS gün +1.42% hafta +1.55% ay +8.20% RSI 48; GARAN.IS gün +1.23% hafta -4.05% ay +11.66% RSI 48
-  günün en kötüleri: HEKTS.IS gün -2.56% hafta +1.33% ay -5.00% RSI 37; ASTOR.IS gün -2.05% hafta +8.02% ay -0.82% RSI 47; ARCLK.IS gün -1.96% hafta +0.89% ay -8.09% RSI 34; SAHOL.IS gün -1.19% hafta -4.48% ay -7.89% RSI 30
+  günün en iyileri: TTKOM.IS gün +1.70% hafta -1.39% ay +1.08% RSI 43; BIMAS.IS gün +1.69% hafta +1.82% ay +8.49% RSI 49; GARAN.IS gün +1.23% hafta -4.05% ay +11.66% RSI 48; TUPRS.IS gün +1.14% hafta +3.01% ay -2.84% RSI 45
+  günün en kötüleri: HEKTS.IS gün -3.85% hafta +0.00% ay -6.25% RSI 36; ASTOR.IS gün -2.18% hafta +7.88% ay -0.94% RSI 47; ARCLK.IS gün -1.81% hafta +1.05% ay -7.95% RSI 34; SAHOL.IS gün -1.59% hafta -4.86% ay -8.26% RSI 30
 Kripto:
-  günün en iyileri: DOT-USD gün +2.16% hafta -2.21% ay -24.65% RSI 29; DOGE-USD gün +1.50% hafta +4.13% ay -16.63% RSI 40; AVAX-USD gün +0.83% hafta -2.89% ay -25.50% RSI 32; ETH-USD gün +0.45% hafta -1.69% ay -22.02% RSI 30
-  günün en kötüleri: BTC-USD gün -0.64% hafta -1.33% ay -20.80% RSI 28; LINK-USD gün -0.58% hafta +0.50% ay -14.50% RSI 41; BNB-USD gün -0.41% hafta -0.24% ay -19.97% RSI 30; LTC-USD gün -0.21% hafta +1.91% ay -15.12% RSI 41
+  günün en iyileri: DOT-USD gün +1.67% hafta -2.68% ay -25.02% RSI 28; DOGE-USD gün +1.39% hafta +4.02% ay -16.71% RSI 40; AVAX-USD gün +0.54% hafta -3.18% ay -25.72% RSI 32; XRP-USD gün +0.26% hafta +0.48% ay -14.18% RSI 35
+  günün en kötüleri: LTC-USD gün -1.08% hafta +1.02% ay -15.86% RSI 40; LINK-USD gün -0.79% hafta +0.29% ay -14.68% RSI 41; BTC-USD gün -0.72% hafta -1.41% ay -20.87% RSI 28; BNB-USD gün -0.40% hafta -0.23% ay -19.96% RSI 30
 
 === HABER BAŞLIKLARI ===
 ABD ve dünya piyasaları:
   [30.11 12:05] Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains (Yahoo Finance)
-  [30.11 13:25] Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus (Stocktwits)
-  [30.11 13:21] US Stock Futures Rise as AI Sentiment Improves, Nvidia CEO Prepares for Congressional Hearings and SpaceX-Tesla Merger Talks Advance: Dow Jones, S&P, Nasdaq, Wa (InvestorsHub)
-  [30.11 13:15] All We Want for December Is a Santa Rally. 2 Things Stand in the Way. (Barrons.com)
+  [30.11 15:55] 5 Best Nancy Pelosi Stocks to Buy for 2027 (Insider Monkey)
+  [30.11 15:44] How Low Can Cipher Digital Stock Go? (Trefis)
+  [30.11 15:35] This ETF Has Nearly Quadrupled the S&P 500's Return in 2026. Could Buying It Today Set You Up for Life? (Motley Fool)
 Borsa İstanbul:
-  [30.11 13:43] Borsa İstanbul günün ilk yarısında yükseldi (Borsa Gundem)
-  [30.11 13:30] Piyasalarda gün ortası / 30 Kasım 2026 (Canlı Gaste)
-  [30.11 13:14] Borsa İstanbul’da BIST 100 günün ilk yarısında yükseldi (https://www.ensondakika.com.tr/)
-  [30.11 13:14] Borsa İstanbul Günün İlk Yarısında Pozitif Seyretti (30 Kasım) (Paranın Yönü)
+  [30.11 15:37] Borsa İstanbul, 3 şirketi endekslerden çıkardı; 2 şirket BIST 500’e eklendi (Investing.com Türkiye)
+  [30.11 15:28] BIST 500’e iki pay giriyor, iki pay çıkıyor (Borsa Gundem)
+  [30.11 14:27] BIST 500'de değişiklik: 2 hisse çıkıyor, 2 hisse giriyor (YatırımX)
+  [30.11 14:19] Borsada üç hisse Yakın İzleme Pazarı'na geçiyor! Endeksler... (Hisse.net)
 Türkiye ekonomisi:
-  [30.11 14:00] Ueda: Japonya Merkez Bankası enflasyon risklerine karşı temkinli (EKOTÜRK)
+  [30.11 14:16] Asgari ücret faiz ve enflasyonda kritik aralık mesaisi başlıyor: Milyonların gözü bu takvimde (Yeni Şafak)
   [30.11 11:52] Merkez Bankası Faiz Kararı Takvimi Piyasaların Odağında (Dosya Haber)
   [30.11 11:37] Merkez Bankası'nın kararı değişebilir! Uzman isim rezervlere dikkat çekti (Haber 7)
   [30.11 11:00] 2027 yılı Asgari Ücret, Emekli Zammı Ve Faiz Kararı! (Sabır Gazetesi)
