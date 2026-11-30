@@ -5,32 +5,32 @@
   "GOOGL": {
    "adet": 0.08298103960003905,
    "maliyet_tl": 1252.5,
-   "son_fiyat_tl": 13960.967302480713
+   "son_fiyat_tl": 13961.24193153833
   },
   "BTC-USD": {
    "adet": 0.0002788162406925585,
    "maliyet_tl": 1002.0,
-   "son_fiyat_tl": 3046440.8657336235
+   "son_fiyat_tl": 3039003.319385946
   },
   "USDTRY=X": {
    "adet": 29.78445626718388,
    "maliyet_tl": 1503.0,
-   "son_fiyat_tl": 50.80780029296875
+   "son_fiyat_tl": 50.808799743652344
   },
   "THYAO.IS": {
    "adet": 6.240249609984399,
    "maliyet_tl": 2004.0,
-   "son_fiyat_tl": 313.0
+   "son_fiyat_tl": 315.75
   },
   "AVGO": {
    "adet": 0.10759632632132127,
    "maliyet_tl": 1903.8,
-   "son_fiyat_tl": 15868.799583269283
+   "son_fiyat_tl": 15869.11174168787
   },
   "XLP": {
    "adet": 0.45756790097264766,
    "maliyet_tl": 2114.22,
-   "son_fiyat_tl": 4710.137219191529
+   "son_fiyat_tl": 4710.2298732689815
   }
  },
  "odenen_komisyon_tl": 40.13315034185622
