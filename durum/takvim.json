@@ -16,8 +16,8 @@
   "neden": "Hafta sonu aradan çıkıp yeni haftada BIL, USDTRY ve VIX'i kontrol etmek; ABD piyasası açılışı sonrası."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-11-30T10:00:00+03:00",
-  "neden": "Pazartesi BIST açılışında banka sinyallerini ve BTC 15dk momentumunu değerlendirmek için."
+  "sonraki": "2026-11-30T11:00:00+03:00",
+  "neden": "BIST açılış sonrası banka verisi oluştuğunda ve BTC hacmi netleştiğinde teyit aramak."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
@@ -40,23 +40,23 @@
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_riskli": {
-  "sonraki": "2026-11-30T07:00:58+00:00",
+  "sonraki": "2026-11-30T07:31:18+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_risksiz": {
-  "sonraki": "2026-11-30T07:00:58+00:00",
+  "sonraki": "2026-11-30T07:31:18+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_riskli": {
-  "sonraki": "2026-11-30T07:00:58+00:00",
+  "sonraki": "2026-11-30T07:31:18+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_risksiz": {
-  "sonraki": "2026-11-30T07:00:58+00:00",
+  "sonraki": "2026-11-30T07:31:18+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/kisa": {
-  "sonraki": "2026-11-30T07:00:58+00:00",
+  "sonraki": "2026-11-30T07:31:18+00:00",
   "neden": "hata, yeniden denenecek"
  }
 }
