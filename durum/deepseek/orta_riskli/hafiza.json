@@ -1,22 +1,26 @@
 {
- "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. QQQ kalan 2.47K TL (bugün +0.86 RSI40 hâlâ zayıf); THYAO RSI56 F/K4.3 güçlü, tut; USDTRY RSI98 aşırı alım ama trend yukarı, 50.75 tut; XLP savunmacı RSI62; BTC RSI27 zayıf, yeşil teyit yok. Komisyonu düşük tut, plan tetiklenmedikçe bekle.",
- "plan": "Pazartesi 17:45: QQQ günlük -5% veya RSI<20 olursa kalanını azalt; XLP günlük -2% veya RSI>75 olursa sat; THYAO RSI 80+ ise %30 sat; USDTRY 51 üstü tut, 49 altı azalt; BTC yeşil gün+RSI<30 ise 200 TL ekle.",
- "sonraki_tura_mesaj": "Pazartesi 17:45 kontrol: QQQ -5%/RSI<20 ise azalt, XLP -2%/RSI>75 ise sat, THYAO RSI80+ ise %30 sat, USDTRY 51 üstü tut 49 altı azalt, BTC yeşil+RSI<30 ise 200 TL ekle.",
+ "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. QQQ artırıldı; XLP satıldı. QQQ RSI 46, hafta +7.9% toparlanma teyitli; THYAO RSI 60 F/K 4.4 güçlü, tut; USDTRY RSI 98 aşırı alım ama 50.81 trend yukarı; BTC RSI 28 zayıf, kırmızı gün, ekleme yapılmadı; nakit ~280 TL. Komisyon düşük tut, plansız işlem yapma.",
+ "plan": "Çarşamba 17:45: QQQ günlük -5% veya RSI<20 olursa kalanını azalt; THYAO RSI 80+ ise %30 sat; USDTRY 51 üstü tut, 49 altı azalt; BTC yeşil gün+RSI<30 ise 200 TL ekle; NVDA/SMH fırsatını izle.",
+ "sonraki_tura_mesaj": "Çarşamba 17:45: QQQ -5%/RSI<20 ise azalt, THYAO RSI80+ %30 sat, USDTRY 51 üstü tut 49 altı azalt, BTC yeşil+RSI<30 ise 200 TL ekle; XLP'yi QQQ'ya çevirdim, NVDA/SMH fırsatını izle.",
  "izleme_listesi": [
   "QQQ",
   "THYAO.IS",
-  "XLP",
+  "USDTRY=X",
+  "BTC-USD",
   "SPY",
   "NVDA",
-  "AAPL"
+  "AAPL",
+  "SMH"
  ],
- "son_yorum": "ABD'de teknoloji hisseleri hafif toparlanıyor, VIX geriliyor; BIST 100 banka baskısına rağmen günü artıda geçiyor. USDTRY aşırı alım bölgesinde, BTC hâlâ zayıf. Net bir teyit olmadığı için bekleme taraftarıyım.",
+ "son_yorum": "ABD teknolojisinde haftalık +7.9% ile toparlanma sürüyor, QQQ RSI 46 ve 20g ort. üzerinde; BIST yatay, THYAO güçlü, USDTRY aşırı alım ama trend yukarı, BTC hâlâ zayıf.",
  "kurgu": {
   "metin": "Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-11-30 17:45"
+  "SATILDI: XLP 0.214231 adet (%100), birim 4655.2462 TL, eline geçen 995.31 TL, kâr/zarar -6.69 TL",
+  "ALINDI: QQQ 0.0298264 adet, birim 33359.6940 TL, tutar 995.00 TL + komisyon 1.99 TL",
+  "Sonraki kontrol: 2026-12-02 17:45"
  ]
 }

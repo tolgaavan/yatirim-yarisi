@@ -1,19 +1,19 @@
 {
- "notlar": "27.11: VIX 26.17 (gün -%2.35, hafta -%27), ABD piyasalarında toparlanma var. USDTRY RSI 98 aşırı alım, gün +%0.14. BIL gün +%0.03, yıllık oynaklık %1. BIL'de kalıyorum; dolar cinsi kısa vadeli Hazine getirisi ve kur koruması düşük riskli portföy için uygun. Portföy +%0.96.",
- "plan": "Pazartesi 30.11'de BIL, USDTRY, VIX'i kontrol et. BIL günlük %0.5 düşer veya USDTRY %1 değer kaybederse pozisyonu gözden geçir; aksi halde bekle. VIX 24'ün üzerindeyken riskli varlığa girme. Komisyon ödememek için işlem yapma.",
- "sonraki_tura_mesaj": "BIL'de kal; VIX 26 yüksek. BIL günlük %0.5'ten fazla düşer veya USDTRY %1'den fazla düşerse değerlendir. Yoksa işlem yapma.",
+ "notlar": "30.11: VIX 23.60 (gün -%0.88, hafta -%11.34), 24 altına indi. USDTRY gün +%0.07, RSI 98 aşırı alım. BIL gün +%0.00, yıllık oynaklık %1. BIL'de kal; dolar cinsi faiz ve kur koruması düşük riskli stratejiye uygun. Komisyon ödemek için sinyal yok. Portföy +%1.08.",
+ "plan": "Çarşamba 02.12'de BIL, USDTRY, VIX'i kontrol et. BIL günlük %0.5 düşer veya USDTRY %1 değer kaybederse pozisyonu gözden geçir; VIX 24'ün üzerindeyken riskli varlığa girme. Komisyon ödememek için işlem yapma.",
+ "sonraki_tura_mesaj": "BIL'de kal; VIX 23.6, 24 altına indi. BIL günlük %0.5'ten fazla düşer veya USDTRY %1'den fazla düşerse değerlendir. Yoksa işlem yapma.",
  "izleme_listesi": [
   "BIL",
   "SGOV",
   "USDTRY=X"
  ],
- "son_yorum": "VIX 26'ya geriledi ama hâlâ yüksek; ABD endeksleri Black Friday'de tepki alımlarıyla toparlanıyor. USDTRY RSI 98 ile aşırı alım bölgesinde, olası düzeltme riski var ama trend yukarı. BIL sabit getirisiyle riskten korunmak için en uygun araç olmayı sürdürüyor.",
+ "son_yorum": "VIX 23.6'ya gerileyerek 24 eşiğinin altına indi; ABD hisseleri toparlanıyor ancak oynaklık sürüyor. USDTRY RSI 98 ile aşırı alım bölgesinde, günlük %0.07 ile yatay. BIL günlük %0.00, dolar cinsi kısa vadeli faiz getirisi korunuyor. Düşük riskli portföy için BIL'de kalmak hâlâ en uygun pozisyon.",
  "kurgu": {
   "metin": "TL nakitin faiz getirmediği ve enflasyon karşısında eridiği bir ortamda, düşük riskli portföy için sermayenin büyük kısmını ABD kısa vadeli Hazine ETF'i BIL'de tutarak dolar cinsi nakit getirisi ve kur koruması hedefliyorum. Oynak varlıklardan (hisse, kripto, emtia) kaçınıyorum; komisyon maliyetlerini ve oynaklığı minimize eden tek bir likit enstrüman seçiyorum.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-11-30 17:45"
+  "Sonraki kontrol: 2026-12-02 17:45"
  ]
 }

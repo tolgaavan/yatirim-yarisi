@@ -1,32 +1,27 @@
 {
  "baslangic": "2026-11-12T20:38:12+00:00",
- "nakit_tl": 282.21146336164793,
+ "nakit_tl": 280.5267740205045,
  "pozisyonlar": {
   "QQQ": {
-   "adet": 0.07599135097916637,
-   "maliyet_tl": 2630.25,
-   "son_fiyat_tl": 33333.18600181327
+   "adet": 0.10581776366707304,
+   "maliyet_tl": 3627.24,
+   "son_fiyat_tl": 33359.69398704893
   },
   "USDTRY=X": {
    "adet": 62.64831956772142,
    "maliyet_tl": 3166.3199999999997,
-   "son_fiyat_tl": 50.80929946899414
+   "son_fiyat_tl": 50.80759811401367
   },
   "THYAO.IS": {
    "adet": 7.77000777000777,
    "maliyet_tl": 2505.0,
-   "son_fiyat_tl": 317.0
+   "son_fiyat_tl": 316.75
   },
   "BTC-USD": {
    "adet": 6.256087300167433e-05,
    "maliyet_tl": 200.4,
-   "son_fiyat_tl": 3016625.315792516
-  },
-  "XLP": {
-   "adet": 0.21423140098692123,
-   "maliyet_tl": 1002.0,
-   "son_fiyat_tl": 4695.2875499989605
+   "son_fiyat_tl": 3014741.47308293
   }
  },
- "odenen_komisyon_tl": 28.0605440147528
+ "odenen_komisyon_tl": 32.04514383571243
 }
