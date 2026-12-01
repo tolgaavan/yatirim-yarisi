@@ -1,24 +1,22 @@
 {
- "notlar": "01.12 10:01 BTC 2000 TL alındı, USD 60464, gün RSI 32, 15dk RSI 63, hacim 1.3x. Stop %2 (USD ~59250) veya 15dk RSI>75 çık. Kural: BTC için gün RSI<35 + 15dk RSI>60 + hacim>1; bankalar için de aynı. Teyitsiz işlem yapma.",
- "plan": "BTC stop %2 veya 15dk RSI>75 çık. 11:00 kontrol. BIST açılış verisi gelirse AKBNK/YKBNK aynı şartlara bak. SPY/GC=F 15dk RSI>60 + hacim>1.5x olursa küçük pozisyon. Aksi halde bekle.",
- "sonraki_tura_mesaj": "BTC 2000 TL alındı; stop %2 (USD ~59250) veya 15dk RSI>75 çık. 11:00 kontrol et. BIST verisi gelirse AKBNK/YKBNK gün RSI<35+15dk RSI>60+hacim>1 ara.",
+ "notlar": "BTC 2000 TL alındı 10:01 @60464, stop %2 (59250 USD) veya 15dk RSI>75 çık. 11:01 BTC 60641, 15dk RSI 67, hacim 0.8x; stop/RSI sinyali yok. Banka şartı: gün RSI<35 + 15dk RSI>60 + hacim>1. AKBNK gün RSI 29, 15dk RSI 52, hacim 1.3x -> 15dk RSI yetersiz. YKBNK gün RSI 33, 15dk RSI 51, hacim 1.2x -> yetersiz. Teyitsiz işlem yapma.",
+ "plan": "BTC stop %2 (59250 USD) veya 15dk RSI>75 olursa sat. Sonraki kontrolde bankalarda 15dk RSI>60 ve hacim>1 olursa al. SPY/GC=F 15dk RSI>60 + hacim>1.5x olursa küçük pozisyon. Aksi halde bekle.",
+ "sonraki_tura_mesaj": "BTC stop %2 veya 15dk RSI>75 çık. 12:00 kontrol. Bankalar için 15dk RSI>60+hacim>1 ara.",
  "izleme_listesi": [
   "AKBNK.IS",
   "YKBNK.IS",
   "ASTOR.IS",
   "BIMAS.IS",
-  "SPY",
   "GC=F",
-  "BTC-USD"
+  "SPY"
  ],
- "son_yorum": "BIST açılış verisi henüz yok; BTC aşırı satım bölgesinde (RSI 32) ve 15dk momentum yukarı döndü, hacim 1.3x. Altın hacim teyidi zayıf. ABD endeksleri Kasım düzeltmesi sonrası toparlanma çabasında.",
+ "son_yorum": "BTC aşırı satım bölgesinden tepkisini sürdürüyor ancak hacim zayıf, 15dk RSI 67 ile henüz çıkış sinyali vermedi. BIST 100 pozitif açılışa rağmen banka hisselerinde günlük RSI aşırı satımda olsa da 15dk RSI teyidi yetersiz. SPY kapalı, emtia hacmi düşük; teyitsiz işlem yok.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "ALINDI: BTC-USD 0.000650725 adet, birim 3073493.8033 TL, tutar 2000.00 TL + komisyon 4.00 TL",
-  "Sonraki kontrol: 2026-12-01 11:00"
+  "Sonraki kontrol: 2026-12-01 12:00"
  ]
 }
