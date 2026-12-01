@@ -84,16 +84,16 @@
 }
 },
 "ASTOR.IS": {
-"tarih": "2026-11-30",
+"tarih": "2026-12-01",
 "v": {
 "ad": "ASTOR ENERJI",
-"fk": 35.9,
+"fk": 33.8,
 "fk_tur": "son 12 ay",
 "para_birimi": "TRY",
-"pddd": 4.02,
-"piyasa_degeri": 164370595840,
+"pddd": 3.78,
+"piyasa_degeri": 154689994752,
 "sektor": "Industrials",
-"temettu_%": 1.36,
+"temettu_%": 1.41,
 "tur": "EQUITY"
 }
 },
