@@ -16,8 +16,8 @@
   "neden": "Haftalık kapanışta BIL ve USDTRY sinyallerini, VIX seyrini kontrol etmek için uygun."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-02T18:00:00+03:00",
-  "neden": "ABD seansı açıldıktan sonra SPY fırsatı ve BTC stop seviyesini kontrol etmek için."
+  "sonraki": "2026-12-02T20:00:00+03:00",
+  "neden": "GC pozisyonunu ve ABD seansındaki SPY fırsatını kontrol etmek için."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
@@ -40,23 +40,23 @@
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_riskli": {
-  "sonraki": "2026-12-02T15:01:04+00:00",
+  "sonraki": "2026-12-02T15:31:17+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_risksiz": {
-  "sonraki": "2026-12-02T15:01:04+00:00",
+  "sonraki": "2026-12-02T15:31:17+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_riskli": {
-  "sonraki": "2026-12-02T15:01:04+00:00",
+  "sonraki": "2026-12-02T15:31:17+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_risksiz": {
-  "sonraki": "2026-12-02T15:01:04+00:00",
+  "sonraki": "2026-12-02T15:31:17+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/kisa": {
-  "sonraki": "2026-12-02T15:01:04+00:00",
+  "sonraki": "2026-12-02T15:31:17+00:00",
   "neden": "hata, yeniden denenecek"
  }
 }
