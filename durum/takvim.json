@@ -16,8 +16,8 @@
   "neden": "Pazartesi-Çarşamba-Cuma rutini: BIL ve USDTRY hareketlerini kontrol edip gerekirse işlem yapmak için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-02T12:00:00+03:00",
-  "neden": "BIST verileri oturur ve banka/altın teyitleri netleşir; BTC stopu gün içinde izlenir."
+  "sonraki": "2026-12-02T14:00:00+03:00",
+  "neden": "BIST seans ortasında banka/emtia sinyallerini ve BTC stopunu kontrol etmek için."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
@@ -40,23 +40,23 @@
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_riskli": {
-  "sonraki": "2026-12-02T09:01:03+00:00",
+  "sonraki": "2026-12-02T09:31:12+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_risksiz": {
-  "sonraki": "2026-12-02T09:01:03+00:00",
+  "sonraki": "2026-12-02T09:31:12+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_riskli": {
-  "sonraki": "2026-12-02T09:01:03+00:00",
+  "sonraki": "2026-12-02T09:31:12+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_risksiz": {
-  "sonraki": "2026-12-02T09:01:03+00:00",
+  "sonraki": "2026-12-02T09:31:12+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/kisa": {
-  "sonraki": "2026-12-02T09:01:03+00:00",
+  "sonraki": "2026-12-02T09:31:12+00:00",
   "neden": "hata, yeniden denenecek"
  }
 }
