@@ -1,23 +1,24 @@
 {
- "notlar": "BTC 0.000650725 adet, maliyet 2004 TL, stop 59250 USD, 15dk RSI>75 olursa sat. Şu an BTC 59966 USD, 15dk RSI 50, hacim 1.7x -> sinyal yok. Banka şartı: 15dk RSI>60 + hacim>1; AKBNK RSI 47 hacim 0.4, YKBNK RSI 44 hacim 0.5 -> yok. GC=F 15dk RSI 62 hacim 0.7 -> şart yok. TUPRS izle (15dk RSI 71 aşırı alım, hacim 0.9). Teyitsiz işlem yapma.",
- "plan": "BTC stop 59250 veya 15dk RSI>75 olursa sat. Bankalarda 15dk RSI>60 + hacim>1 olursa al. GC=F 15dk RSI>60 + hacim>1.5 olursa küçük poz. TUPRS düzeltme sonrası hacimli dönüş izle. Aksi halde bekle.",
- "sonraki_tura_mesaj": "BTC 15dk RSI 50, hacim 1.7; stop 59250 USD; RSI>75 olursa sat. Banka şartı: 15dk RSI>60 + hacim>1. GC=F: 15dk RSI>60 + hacim>1.5. 14:00'te BIST ve BTC'yi kontrol et.",
+ "notlar": "BTC 0.000650725 adet, maliyet 2004 TL, stop 59250 USD; şu an 59573 USD, 15dk RSI 39, hacim 0.7. 15dk RSI>75 olursa sat. Banka şartı: 15dk RSI>60 + hacim>1; AKBNK RSI52 hacim0.4, YKBNK RSI45 hacim0.5 -> yok. GC=F 15dk RSI67 hacim0.5 -> hacim şartı yok. TUPRS 15dk RSI57 hacim0.7 -> hacimli dönüş yok. SPY'ı izlemeye ekledim.",
+ "plan": "BTC stop 59250 USD veya 15dk RSI>75 olursa sat. Bankalarda 15dk RSI>60 + hacim>1 olursa al. GC=F 15dk RSI>60 + hacim>1.5 olursa küçük pozisyon. TUPRS 15dk RSI>55 + hacim>1 olursa al. SPY açılış sonrası 15dk RSI>55 + hacim>1.5 değerlendir. Aksi halde bekle.",
+ "sonraki_tura_mesaj": "BTC stop 59250 veya 15dk RSI>75 sat. Banka/GC/TUPRS şartlarına bak. SPY ABD açılışında izle. 18:00'de kontrol et.",
  "izleme_listesi": [
+  "BTC-USD",
+  "GC=F",
   "AKBNK.IS",
   "YKBNK.IS",
+  "TUPRS.IS",
   "ASTOR.IS",
   "BIMAS.IS",
-  "TUPRS.IS",
-  "GC=F",
-  "SI=F"
+  "SPY"
  ],
- "son_yorum": "BIST 100 gün içi %0.2 artıda, ancak bankalarda hacim düşük (0.4-0.5x) ve 15dk RSI 44-47; alım koşulu yok. BTC 60 bin çevresinde konsolide, 15dk RSI 50, hacim 1.7x; stopa uzak. Altın/gümüş günlük pozitif fakat hacim (0.7x) teyit vermiyor.",
+ "son_yorum": "BTC 60k altında zayıf, 15dk RSI 39 ve hacim 0.7; stop 59250 henüz kırılmadı. BIST gün ortasında negatif, bankalarda alım koşulu (15dk RSI>60 + hacim>1) yok. Altın ve gümüşte 15dk RSI yükseliyor ama hacim teyidi zayıf. ABD seansı henüz kapalı, bekleyip teyit aramak uygun.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-02 14:00"
+  "Sonraki kontrol: 2026-12-02 18:00"
  ]
 }
