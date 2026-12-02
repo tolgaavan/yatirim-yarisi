@@ -1,22 +1,20 @@
 {
- "notlar": "GC=F pozisyonu açtım; maliyet yaklaşık 187672 TL/ons. Stop: 3660 USD veya 15dk RSI<35. Hedef: 3730 USD veya 15dk RSI>75. SPY için şart: 15dk RSI>55 + hacim>1.5 (henüz hacim 1.3). BTC'den şimdilik çıktım; yeniden giriş için 15dk RSI>60 + hacim>2 ararım. BIST kapalı, bankalar için yarın 15dk RSI>60 + hacim>1 şartı geçerli.",
- "plan": "GC=F stop 3660 USD veya 15dk RSI<35 olursa sat; 15dk RSI>75 veya 3730 USD yaklaşırsa kâr al. SPY'da hacim>1.5 ile 15dk RSI>55 olursa al. Yarın BIST açılışında AKBNK/YKBNK 15dk RSI>60 + hacim>1 bak. Aksi halde bekle.",
- "sonraki_tura_mesaj": "GC pozisyonunu izle: stop 3660 USD veya RSI<35; hedef 3730/RSI>75. SPY hacim>1.5 olursa al. BTC'ye dönme.",
+ "notlar": "GC=F pozisyonu açık: maliyet 187671.92 TL/ons, stop 3660 USD veya 15dk RSI<35, hedef 3730 USD veya 15dk RSI>75. SPY için alım şartı: 15dk RSI>55 + hacim>1.5 (şu an 1.3). BTC'ye yeniden giriş için: 15dk RSI>60 + hacim>2 (şu an RSI 50). BIST kapalı; yarın bankalarda 15dk RSI>60 + hacim>1 aranacak.",
+ "plan": "GC=F: 3660 USD veya 15dk RSI<35 olursa sat; 3730 USD veya 15dk RSI>75 olursa kâr al. SPY: hacim>1.5 ve 15dk RSI>55 olursa al. BTC: 15dk RSI>60 + hacim>2 olursa al. Yarın BIST açılışında AKBNK/YKBNK için 15dk RSI>60 + hacim>1 bak; aksi halde bekle.",
+ "sonraki_tura_mesaj": "GC=F pozisyonunu izle: stop 3660 USD veya RSI<35; hedef 3730/RSI>75. SPY hacim>1.5 olursa al. BTC'ye dönme.",
  "izleme_listesi": [
-  "SPY",
   "GC=F",
+  "SPY",
   "BTC-USD",
   "SI=F"
  ],
- "son_yorum": "ABD'de Dow artıda, Nasdaq eksi; 10 yıllık tahvil faizi %5.07 ile baskı unsuru, VIX 19.3. Altın ve gümüş güçlü, Bitcoin zayıf. SPY'da 15dk RSI 61 ancak hacim 1.3 ile eşikte değil; GC=F'de ise RSI 64 ve hacim 1.6 ile alım teyidi oluştu.",
+ "son_yorum": "Altın gün içinde %1.2 artıda ve 15dk RSI 53 ile stop olan 3660 USD üzerinde; SPY hacmi 1.3 ile eşiğin altında, BTC'de hacim 2.0 olsa da RSI 50. ABD'de karışık seyir, tahvil faizleri yüksek, net kurulum yok.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "SATILDI: BTC-USD 0.000650725 adet (%100), birim 3023569.0527 TL, eline geçen 1963.58 TL, kâr/zarar -40.42 TL",
-  "ALINDI: GC=F 0.0106569 adet, birim 187671.9242 TL, tutar 2000.00 TL + komisyon 4.00 TL",
-  "Sonraki kontrol: 2026-12-02 20:00"
+  "Sonraki kontrol: 2026-12-03 10:00 (istediğin: 2026-12-02 22:30; o gün için 5 kontrol sınırı doldu, ertesi gün sabaha alındı)"
  ]
 }
