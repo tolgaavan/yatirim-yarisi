@@ -8,12 +8,12 @@
   "neden": "Haftalık gözden geçirme için uygun gün ve saat; ABD piyasası açılış sonrası, BIST kapanış öncesi."
  },
  "deepseek/orta_riskli": {
-  "sonraki": "2026-12-02T17:45:00+03:00",
-  "neden": "ABD ve BIST açık, teknoloji toparlanmasının devamını ve plan tetikleyicilerini kontrol etmek en uygun zaman."
+  "sonraki": "2026-12-04T17:45:00+03:00",
+  "neden": "Piyasalar açık, Cuma günü plan ve koşulları kontrol etmek için uygun."
  },
  "deepseek/orta_risksiz": {
-  "sonraki": "2026-12-02T17:45:00+03:00",
-  "neden": "Pazartesi-Çarşamba-Cuma rutini: BIL ve USDTRY hareketlerini kontrol edip gerekirse işlem yapmak için."
+  "sonraki": "2026-12-04T17:45:00+03:00",
+  "neden": "Haftalık kapanışta BIL ve USDTRY sinyallerini, VIX seyrini kontrol etmek için uygun."
  },
  "deepseek/kisa": {
   "sonraki": "2026-12-02T18:00:00+03:00",
