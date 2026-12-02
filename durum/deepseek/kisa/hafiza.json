@@ -1,22 +1,23 @@
 {
- "notlar": "BTC 0.000650725 adet, maliyet 2004 TL, stop 59250 USD veya 15dk RSI>75 çık. Şu an BTC 60898 USD, 15dk RSI 65, hacim 3.0x -> sinyal yok. Banka şartı: 15dk RSI>60 + hacim>1. AKBNK 15dk RSI 39, hacim 0.4; YKBNK 15dk RSI 38, hacim 0.3 -> yetersiz. GC=F 15dk RSI 59, hacim 0.3 -> şart yok. TUPRS güçlü gün +%3.01, izlemede. Teyitsiz işlem yapma.",
- "plan": "BTC 15dk RSI>75 veya stop 59250 olursa sat. Bankalarda 15dk RSI>60 + hacim>1 olursa al. GC=F 15dk RSI>60 + hacim>1.5 olursa küçük pozisyon. TUPRS 15dk göstergeleri netleşirse değerlendir. Aksi halde bekle.",
- "sonraki_tura_mesaj": "BTC 15dk RSI 65, stop 59250 USD; RSI>75 olursa sat. Banka alım şartı 15dk RSI>60 + hacim>1; GC=F 15dk RSI>60 + hacim>1.5. TUPRS'ı da izle. Teyitsiz işlem yapma.",
+ "notlar": "BTC 0.000650725 adet, maliyet 2004 TL, stop 59250 USD, 15dk RSI>75 çık. Şu an BTC 59803 USD, 15dk RSI 46, hacim 0.7x -> sinyal yok. Banka şartı: 15dk RSI>60 + hacim>1. AKBNK/YKBNK verisi şu an yok. GC=F 15dk RSI 59, hacim 0.5 -> şart yok. TUPRS izle. Teyitsiz işlem yapma.",
+ "plan": "BTC stop 59250 veya 15dk RSI>75 olursa sat. Bankalarda 15dk RSI>60 + hacim>1 olursa al. GC=F 15dk RSI>60 + hacim>1.5 olursa küçük pos. SI=F güçlü gün, 15dk veri gelirse değerlendir. Aksi halde bekle.",
+ "sonraki_tura_mesaj": "BTC 15dk RSI 46, hacim 0.7; stop 59250 USD; RSI>75 olursa sat. Banka şartı: 15dk RSI>60 + hacim>1. GC=F: 15dk RSI>60 + hacim>1.5. BIST verisini 12:00'de kontrol et.",
  "izleme_listesi": [
   "AKBNK.IS",
   "YKBNK.IS",
   "ASTOR.IS",
   "BIMAS.IS",
+  "TUPRS.IS",
   "GC=F",
-  "TUPRS.IS"
+  "SI=F"
  ],
- "son_yorum": "BIST 100 yukarı devre kesiciyle gün +%1.19, TUPRS/ALARK öncülüğünde güçlü; BTC 60.9k dolarda toparlanma çabasında ancak 15dk RSI 65, banka ve altın sinyalleri ise hem RSI hem hacim olarak yetersiz. Planlı teyit oluşmadığı için bekliyorum.",
+ "son_yorum": "BIST güne yükselişle başladı, dolar yatay; BTC günlük RSI 30 ile aşırı satım bölgesinde ancak 15dk RSI 46 ve hacim 0.7x ile kısa vadeli teyit yok. Altında 15dk RSI 59, hacim düşük. Teyitsiz işlem yapmıyorum.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-02 10:00 (istediğin: 2026-12-01 14:01; o gün için 5 kontrol sınırı doldu, ertesi gün sabaha alındı)"
+  "Sonraki kontrol: 2026-12-02 12:00"
  ]
 }
