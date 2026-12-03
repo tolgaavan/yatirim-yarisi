@@ -1,22 +1,22 @@
 {
- "notlar": "GC=F: maliyet 187671.92 TL/ons, miktar 0.0106569, stop 3660 USD veya 15dk RSI<35; hedef 3730 USD veya 15dk RSI>75. Gümüş güçlü ama takipte. BTC şartı 15dk RSI>60 + hacim>2 (şu an 29/4.1). SPY şartı 15dk RSI>55 + hacim>1.5. BIST banka şartı 15dk RSI>60 + hacim>1.",
- "plan": "GC=F: 3660 veya RSI<35 olursa sat; 3730 veya RSI>75 olursa kâr al. SPY/BTC/BIST şartları sağlanırsa al; aksi halde bekle.",
- "sonraki_tura_mesaj": "GC=F stop 3660/hedef 3730; SPY alım: RSI>55+hacim>1.5; BTC: RSI>60+hacim>2; BIST banka: RSI>60+hacim>1. Gümüşü izle.",
+ "notlar": "Pozisyon yok. SPY alım koşulu: 15dk RSI>55 + hacim>1.5. BTC alım koşulu: 15dk RSI>60 + hacim>2. BIST banka koşulu: 15dk RSI>60 + hacim>1. Gümüş güçlü, 15dk RSI>55 + hacim>2 olursa al. Yeni pozisyon için en fazla 2000 TL ayır.",
+ "plan": "Nakitte bekle. SPY: RSI>55 + hacim>1.5 olursa al. BTC: RSI>60 + hacim>2 olursa al. BIST banka: RSI>60 + hacim>1 olursa al. Gümüş: 15dk RSI>55 + hacim>2 olursa al. Hiçbiri olmazsa işlem yapma.",
+ "sonraki_tura_mesaj": "Altın satıldı, nakitteyim. SPY/BTC/BIST koşulları ile gümüşü izle.",
  "izleme_listesi": [
-  "GC=F",
+  "SPY",
   "BTC-USD",
   "SI=F",
-  "SPY",
   "AKBNK.IS",
   "YKBNK.IS"
  ],
- "son_yorum": "Altın 3704 ile toparlanıyor (15dk RSI 63), gümüş güçlü; BTC sert düşüşte; BIST açılış yükselişli. ABD işgücü verisi öncesi temkinliyim; altın hedefi olan 3730'a yaklaşmadan veya teyit gelmeden pozisyon eklemem.",
+ "son_yorum": "Altın, Fed faiz indirimi beklentisi ve kripto çöküşüyle 3790 seviyesine yükseldi; SPY zayıf, kripto aşırı satımda olduğu için yeni pozisyon için acele etmiyorum.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-03 18:00"
+  "SATILDI: GC=F 0.0106569 adet (%100), birim 192870.3284 TL, eline geçen 2051.29 TL, kâr/zarar +47.29 TL",
+  "Sonraki kontrol: 2026-12-03 21:00"
  ]
 }
