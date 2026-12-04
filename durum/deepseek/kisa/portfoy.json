@@ -1,12 +1,6 @@
 {
  "baslangic": "2026-11-12T20:38:12+00:00",
- "nakit_tl": 7738.029903194376,
- "pozisyonlar": {
-  "SI=F": {
-   "adet": 0.8625837836893293,
-   "maliyet_tl": 2004.0,
-   "son_fiyat_tl": 2320.8144095481257
-  }
- },
- "odenen_komisyon_tl": 71.61929840319515
+ "nakit_tl": 9740.13233027869,
+ "pozisyonlar": {},
+ "odenen_komisyon_tl": 75.63152771598936
 }

@@ -1,23 +1,22 @@
 {
- "notlar": "Gümüş pozisyonu açtım, maliyet yaklaşık 2318 TL/birim. Satış koşulu: 15dk RSI>70 veya kâr>%0.5 ise sat; -%1 altına düşerse zarar kes. SPY satıldı. BTC RSI14 17 zayıf, alım sinyali yok. Altın RSI15dk 74 ama gümüşü tercih ettim.",
- "plan": "Gümüş için 15dk RSI>70 veya kâr>%0.5 olursa sat; -%1 altına düşerse zarar kes. BTC ancak 15dk RSI>60 + hacim>2 olursa al. Piyasa kapalıyken işlem yapma.",
- "sonraki_tura_mesaj": "Gümüş pozisyonunu değerlendir: 15dk RSI>70 veya kâr>%0.5 ise sat; -%1 altına düşerse sat. SPY/altın fırsatına bak.",
+ "notlar": "Gümüşten RSI 15dk>70 kuralıyla çıktım. BTC için alım sinyali: 15dk RSI>60 + hacim>2. SPY aşırı satımda, 15dk RSI 30 altında; 20 bar ortalamasına dönene kadar long açmam. XLP güçlü ama RSI 75, geri çekilme beklerim.",
+ "plan": "SPY 15dk RSI 30 üzerine çıkıp fiyat 20 bar ortalamasını geçerse 2000 TL al, hedef +%0.5, stop -%1. BTC 15dk RSI>60 ve hacim>2 olursa 2000 TL al. Başka fırsat yoksa nakitte.",
+ "sonraki_tura_mesaj": "SPY'nin 15dk RSI'ı 30 altında mı, toparlanma var mı? BTC için 15dk RSI>60 ve hacim>2 koşulu sağlandı mı?",
  "izleme_listesi": [
-  "SI=F",
   "SPY",
-  "BTC-USD",
   "GC=F",
-  "XLP"
+  "BTC-USD",
+  "XLP",
+  "SI=F"
  ],
- "son_yorum": "ABD'de işsizlik verisi sonrası Nasdaq sert satışta, VIX %8.9 yükseldi; SPY 15dk RSI 28 ile zayıf. Buna karşın gümüş ve altın gün içi dipden dönerek hacimli yükselişte, gümüş RSI 73 ve hacim 2.7x ile alım sinyalimi tetikledi. Enflasyon ve dolar etkisiyle emtia görece güçlü.",
+ "son_yorum": "ABD'de teknoloji öncülüğünde sert satış var, VIX %13 yükseldi; SPY 15dk RSI 28 aşırı satım, hacim 7.2 kat ama düşüş ivmesi sürüyor. Gümüş ve altın aşırı alım bölgesinde. Nakitte kalmak riski azaltır.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "SATILDI: SPY 0.0531364 adet (%100), birim 37334.4470 TL, eline geçen 1979.85 TL, kâr/zarar -24.15 TL",
-  "ALINDI: SI=F 0.862584 adet, birim 2318.6153 TL, tutar 2000.00 TL + komisyon 4.00 TL",
-  "Sonraki kontrol: 2026-12-04 19:00"
+  "SATILDI: SI=F 0.862584 adet (%100), birim 2325.7041 TL, eline geçen 2002.10 TL, kâr/zarar -1.90 TL",
+  "Sonraki kontrol: 2026-12-04 20:00"
  ]
 }
