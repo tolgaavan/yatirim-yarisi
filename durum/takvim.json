@@ -16,8 +16,8 @@
   "neden": "Pazartesi ABD piyasası açılışında BIL ve USDTRY verilerini güncel görüp haftalık sinyal aramak için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-04T20:00:00+03:00",
-  "neden": "ABD seansı devam ederken SPY aşırı satım tepkisinin teyidini görmek için."
+  "sonraki": "2026-12-04T22:00:00+03:00",
+  "neden": "ABD seansı kapanışına doğru SPY'nin aşırı satıma düşüp düşmediğini ve savunmacı ETF'lerde geri çekilme fırsatı olup olmadığını görmek için."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",

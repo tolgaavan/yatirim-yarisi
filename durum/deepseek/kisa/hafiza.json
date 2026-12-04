@@ -1,22 +1,22 @@
 {
- "notlar": "Gümüşten RSI 15dk>70 kuralıyla çıktım. BTC için alım sinyali: 15dk RSI>60 + hacim>2. SPY aşırı satımda, 15dk RSI 30 altında; 20 bar ortalamasına dönene kadar long açmam. XLP güçlü ama RSI 75, geri çekilme beklerim.",
- "plan": "SPY 15dk RSI 30 üzerine çıkıp fiyat 20 bar ortalamasını geçerse 2000 TL al, hedef +%0.5, stop -%1. BTC 15dk RSI>60 ve hacim>2 olursa 2000 TL al. Başka fırsat yoksa nakitte.",
- "sonraki_tura_mesaj": "SPY'nin 15dk RSI'ı 30 altında mı, toparlanma var mı? BTC için 15dk RSI>60 ve hacim>2 koşulu sağlandı mı?",
+ "notlar": "04.12: SPY 15dk RSI 41 ve fiyat 20 bar ort. %0.3 altında; BTC RSI 42 (koşullar sağlanmadı). Altın/gümüş 15dk RSI 76/79 aşırı alım, kovalamam. XLP savunmacı güçlü ama hacim düşük; geri çekilme izle. Disiplin: teyitsiz işlem yok, stop ve komisyonu unutma.",
+ "plan": "SPY 15dk RSI 30 altına sarkıp fiyat 20 bar ortalamasını yukarı keserse 2000 TL long, hedef +%0.5, stop -%1. BTC 15dk RSI>60 ve hacim>2 olursa 2000 TL long. XLP 15dk RSI 45-50'ye çekilir ve fiyat 20 bar ort. üzerinde kalırsa 2000 TL al. Başka fırsat yoksa nakitte.",
+ "sonraki_tura_mesaj": "SPY 15dk RSI 30 altına düştü mü ve 20 bar ortalamasını kesti mi? BTC RSI>60/hacim>2 mi? XLP geri çekildi mi?",
  "izleme_listesi": [
   "SPY",
-  "GC=F",
-  "BTC-USD",
   "XLP",
-  "SI=F"
+  "XLV",
+  "GC=F",
+  "SI=F",
+  "BTC-USD"
  ],
- "son_yorum": "ABD'de teknoloji öncülüğünde sert satış var, VIX %13 yükseldi; SPY 15dk RSI 28 aşırı satım, hacim 7.2 kat ama düşüş ivmesi sürüyor. Gümüş ve altın aşırı alım bölgesinde. Nakitte kalmak riski azaltır.",
+ "son_yorum": "ABD'de risk iştahı zayıf: Nasdaq %1.8 düşerken VIX 20.4'e çıktı; savunmacı XLP/XLV güçlü. Altın/gümüş 15dk RSI 76/79 ile aşırı alımda, SPY ve BTC alım sinyallerim yok.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "SATILDI: SI=F 0.862584 adet (%100), birim 2325.7041 TL, eline geçen 2002.10 TL, kâr/zarar -1.90 TL",
-  "Sonraki kontrol: 2026-12-04 20:00"
+  "Sonraki kontrol: 2026-12-04 22:00"
  ]
 }
