@@ -1,7 +1,7 @@
 {
- "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. QQQ tut, RSI 48, teknoloji zayıf ama haftalık +%4; THYAO tut, RSI 57, F/K 4.4; USDTRY RSI 98 aşırı alım ama 50.86, izle; BTC RSI 28 zayıf, yeşil gün bekle. Nakit 280 TL. NVDA/SMH düşüşünü izle, koşul oluşmadan alım yapma.",
- "plan": "Cuma 17:45: QQQ günlük -5% veya RSI<20 ise azalt; THYAO RSI 80+ ise %30 sat; USDTRY 49 altına sarkarsa azalt, 51 üstü güçlenirse tut; BTC yeşil gün + RSI<30 ise 200 TL ekle; NVDA RSI<25 veya toparlanma sinyali gelirse SMH/NVDA alımını değerlendir.",
- "sonraki_tura_mesaj": "Cuma 17:45: QQQ -5%/RSI<20 ise azalt; THYAO RSI80+ %30 sat; USDTRY 49 altı azalt, 51 üstü tut; BTC yeşil+RSI<30 ise 200 TL ekle; NVDA/SMH dip fırsatını izle.",
+ "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. 04.12 BTC satıldı (düşüş + RSI 17 ancak yeşil sinyal yok). Kalan: QQQ %37, USDTRY %33, THYAO %26, nakit %4. QQQ RSI 47, 20g ortalamaya yakın, 50g altı -5.8; THYAO RSI 58, 20g -0.3, 50g +8.1; USDTRY RSI 98 aşırı alım ama 50.99, 51 üstü tut. NVDA RSI 35, SMH RSI 43 zayıf; koşulsuz alım yok. Komisyon toplam 32.4 TL, işlemleri sınırlı tut.",
+ "plan": "07.12 17:45: QQQ günlük -5% veya RSI<20 ise azalt; THYAO RSI 80+ ise %30 sat; USDTRY 49 altı azalt, 51 üstü tut; BTC yeşil+RSI<30 olursa 200 TL ile yeniden al; NVDA RSI<25 veya toparlanma sinyali gelirse SMH/NVDA al. Aksi halde bekle.",
+ "sonraki_tura_mesaj": "Pazartesi 17:45: QQQ -5%/RSI<20, THYAO RSI80+, USDTRY 49 altı, BTC yeşil+RSI<30, NVDA RSI<25 kontrol et. Bugün BTC satıldı, nakit ~440 TL.",
  "izleme_listesi": [
   "QQQ",
   "THYAO.IS",
@@ -9,18 +9,19 @@
   "BTC-USD",
   "NVDA",
   "SMH",
-  "GC=F",
-  "SI=F",
   "SPY",
-  "AAPL"
+  "AAPL",
+  "GC=F",
+  "XLP"
  ],
- "son_yorum": "ABD'de teknoloji baskı altında, Nasdaq gün -0.7%; 10 yıllık tahvil faizi 5.08 ile yüksek, büyüme hisselerini sınırlıyor. BIST 100 gün -0.6%, THYAO bilanço sonrası -1.2%. USDTRY RSI 98 aşırı alımda ama trend yukarı, şu an 50.86. BTC RSI 28 aşırı satımda fakat bugün kırmızı. Altın +1.3% ve gümüş +4.2% güçlü momentum gösteriyor.",
+ "son_yorum": "ABD'de AI endişeleriyle Nasdaq zayıf, QQQ günlük -%1.88 fakat haftalık +%1.31. USDTRY 50.99 ile güçlü, BIST hafif pozitif, THYAO dirençli. BTC sert düşüşte, RSI 17 ama yeşil sinyal yok; koşullar oluşmadığından sadece BTC çıkarıldı.",
  "kurgu": {
   "metin": "Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-04 17:45"
+  "SATILDI: BTC-USD 6.25609e-05 adet (%100), birim 2605937.0609 TL, eline geçen 162.70 TL, kâr/zarar -37.70 TL",
+  "Sonraki kontrol: 2026-12-07 17:45"
  ]
 }

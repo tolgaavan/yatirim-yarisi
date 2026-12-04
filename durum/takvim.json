@@ -8,12 +8,12 @@
   "neden": "Haftalık kontrol; piyasalar açık ve veriler değerlendirilebilir."
  },
  "deepseek/orta_riskli": {
-  "sonraki": "2026-12-04T17:45:00+03:00",
-  "neden": "Piyasalar açık, Cuma günü plan ve koşulları kontrol etmek için uygun."
+  "sonraki": "2026-12-07T17:45:00+03:00",
+  "neden": "Pazartesi tüm piyasalar açık, koşulları değerlendirmek için uygun."
  },
  "deepseek/orta_risksiz": {
-  "sonraki": "2026-12-04T17:45:00+03:00",
-  "neden": "Haftalık kapanışta BIL ve USDTRY sinyallerini, VIX seyrini kontrol etmek için uygun."
+  "sonraki": "2026-12-07T17:45:00+03:00",
+  "neden": "Pazartesi ABD piyasası açılışında BIL ve USDTRY verilerini güncel görüp haftalık sinyal aramak için."
  },
  "deepseek/kisa": {
   "sonraki": "2026-12-04T18:00:00+03:00",
@@ -40,23 +40,23 @@
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_riskli": {
-  "sonraki": "2026-12-04T14:46:01+00:00",
+  "sonraki": "2026-12-04T15:15:58+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_risksiz": {
-  "sonraki": "2026-12-04T14:46:01+00:00",
+  "sonraki": "2026-12-04T15:15:58+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_riskli": {
-  "sonraki": "2026-12-04T14:46:01+00:00",
+  "sonraki": "2026-12-04T15:15:58+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_risksiz": {
-  "sonraki": "2026-12-04T14:46:01+00:00",
+  "sonraki": "2026-12-04T15:15:58+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/kisa": {
-  "sonraki": "2026-12-04T14:46:01+00:00",
+  "sonraki": "2026-12-04T15:15:58+00:00",
   "neden": "hata, yeniden denenecek"
  }
 }

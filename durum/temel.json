@@ -1,13 +1,13 @@
 {
 "AAPL": {
-"tarih": "2026-12-02",
+"tarih": "2026-12-04",
 "v": {
 "ad": "Apple Inc.",
-"fk": 39.3,
+"fk": 39.4,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 45.4,
-"piyasa_degeri": 5088588857344,
+"pddd": 45.37,
+"piyasa_degeri": 5085246521344,
 "sektor": "Technology",
 "temettu_%": 0.31,
 "tur": "EQUITY"
