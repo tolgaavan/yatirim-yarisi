@@ -16,8 +16,8 @@
   "neden": "Pazartesi ABD piyasası açılışında BIL ve USDTRY verilerini güncel görüp haftalık sinyal aramak için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-04T22:30:00+03:00",
-  "neden": "ABD seansı kapanmadan önce SPY/XLP/BTC tetiklerini kontrol edip net kurulum varsa girmek için."
+  "sonraki": "2026-12-07T18:00:00+03:00",
+  "neden": "ABD piyasası açılışı sonrası SPY/XLP kurulumlarını değerlendirmek için; hafta sonu kapalı."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
