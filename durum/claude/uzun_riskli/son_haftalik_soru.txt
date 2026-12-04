@@ -22,14 +22,14 @@ Cevabını SADECE şu biçimde, geçerli tek bir JSON nesnesi olarak ver:
 -----
 
 PORTFÖY: Uzun vade · riskli
-DÖNEM: 21.11 00:15 - 28.11 00:45 (İstanbul saati)
+DÖNEM: 21.11 00:15 - 05.12 00:15 (İstanbul saati)
 
 === GERÇEK SONUÇ (program hesapladı) ===
 Dönem başı değer: 9,422.21 TL
-Dönem sonu değer: 9,567.75 TL
-Değişim: +145.54 TL (+1.54%)
-Başlangıçtan bu yana: -4.32%
-Aynı dönemde kıyaslar (al ve bekle): BIST 100 -1.36%, S&P 500 +5.87%, Altın +4.54%, Bitcoin +2.93%, Dolar +0.28%
+Dönem sonu değer: 9,622.71 TL
+Değişim: +200.50 TL (+2.13%)
+Başlangıçtan bu yana: -3.77%
+Aynı dönemde kıyaslar (al ve bekle): BIST 100 -1.88%, S&P 500 +6.34%, Altın +8.96%, Bitcoin -16.54%, Dolar +0.82%
 Şu anki varlıklar: QQQ, SPY, THYAO.IS, USDTRY=X, XU030.IS
 
 === BAŞLANGIÇ KURGUN ===

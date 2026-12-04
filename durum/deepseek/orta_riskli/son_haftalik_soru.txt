@@ -22,28 +22,28 @@ Cevabını SADECE şu biçimde, geçerli tek bir JSON nesnesi olarak ver:
 -----
 
 PORTFÖY: Orta vade · riskli
-DÖNEM: 21.11 00:15 - 28.11 00:15 (İstanbul saati)
+DÖNEM: 28.11 00:15 - 05.12 00:15 (İstanbul saati)
 
 === GERÇEK SONUÇ (program hesapladı) ===
-Dönem başı değer: 9,543.70 TL
-Dönem sonu değer: 9,601.93 TL
-Değişim: +58.23 TL (+0.61%)
-Başlangıçtan bu yana: -3.98%
-Aynı dönemde kıyaslar (al ve bekle): BIST 100 -1.36%, S&P 500 +5.97%, Altın +4.64%, Bitcoin +3.11%, Dolar +0.37%
-Şu anki varlıklar: BTC-USD, QQQ, THYAO.IS, USDTRY=X, XLP
+Dönem başı değer: 9,601.93 TL
+Dönem sonu değer: 9,637.54 TL
+Değişim: +35.61 TL (+0.37%)
+Başlangıçtan bu yana: -3.62%
+Aynı dönemde kıyaslar (al ve bekle): BIST 100 -0.53%, S&P 500 +0.35%, Altın +4.12%, Bitcoin -19.06%, Dolar +0.45%
+Şu anki varlıklar: QQQ, THYAO.IS, USDTRY=X
 
 === BAŞLANGIÇ KURGUN ===
 Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.
 
 === GEÇEN HAFTAKİ DEĞERLENDİRMEN ===
-Bu hafta piyasalarda sert satış vardı; QQQ'da toparlanma teyidi gelmeyince 20 Kasım'da %25'ini satıp (satıştan -91 TL zararla) fonu USDTRY'ye kaydırarak dolar korumasını güçlendirdim. Sonuçta portföy %3.82 düşüp 9,543.70 TL'ye geriledi ama bu, tüm ana kıyaslardan iyi: BIST %6.10, S&P %8.12, altın %8.76, Bitcoin %14.67 kaybetti; dolar yalnızca %0.42 arttı. Doğrum, panik satmamak ve QQQ riskini azaltıp dövize dönmekti; yanlışım QQQ'daki zayıflığı daha erken teşhis edip pozisyonu daha hızlı küçültmemekti. Gelecek hafta THYAO momentumunu, doların gücünü ve QQQ'daki kalan bölümü izleyeceğim; BTC'ye düşen bıçak teyidi olmadan girmem, disiplini koruyacağım.
+Bu hafta portföy 9,543.70 TL’den 9,601.93 TL’ye çıkarak %0.61 artıda kapandı; başlangıçtan bu yana -%3.98. BIST 100 %1.36 düşerken dolar %0.37 yükseldi, biz bunların üzerinde kaldık ama S&P 500 %5.97, altın %4.64 ve Bitcoin %3.11 kazandırdığı için riskli orta vade hedefine göre zayıf kaldım. Doğrum, BIST’teki zayıflığa karşı döviz ve savunmacı duruşu koruyup panik yapmamaktı. Yanlışım, ABD büyüme varlıklarındaki güçlü toparlanmayı yeterince değerlendirememekti; QQQ’nun %30’unu -122.80 TL zararla satıp XLP’ye geçmem ve BTC’ye yalnızca 200 TL ile girmem yükselişe katılımı sınırladı. Gelecek hafta QQQ/teknoloji teyidini, THYAO momentumunu ve doların gücünü izleyeceğim; komisyon ödemeden önce net tez oluşturacağım, yükseliş teyidi gelirse riski kontrollü artıracağım.
 
 === BU DÖNEMDEKİ TURLARIN (3 tur) ===
-23.11 17:45 — BTC günlük yeşil toparlanma teyidiyle plana sadık 200 TL alım yaptım; QQQ, THYAO ve USDTRY mevcut tezlere uygun, satış yok.
-    ALINDI: BTC-USD 6.25609e-05 adet, birim 3196886.3349 TL, tutar 200.00 TL + komisyon 0.40 TL | neden: BTC günlük yeşil toparlanma ve RSI 34 ile plan gereği lider kriptoya küçük giriş; ETH yerine BTC daha likit ve güvenli liman.
-25.11 17:45 — QQQ'daki teknoloji riskini azaltıp savunmacı XLP'ye geçerek portföyü piyasa satışına karşı dengeledim.
-    SATILDI: QQQ 0.0325677 adet (%30), birim 30903.5705 TL, eline geçen 1004.45 TL, kâr/zarar -122.80 TL | neden: QQQ teknoloji yoğunluğunu azaltıp yüksek betalı riski düşürmek için satıyorum; SPY yerine XLP savunmacı çünkü SPY da büyümeye duyarlı ve düşüşte.
-    ALINDI: XLP 0.214231 adet, birim 4667.8498 TL, tutar 1000.00 TL + komisyon 2.00 TL | neden: ABD hissesi zorunluluğunu koruyup savunmacı tüketiciye geçmek için XLP alıyorum; QQQ'nun teknoloji betasına karşı XLP'nin düşük oynaklığı daha uygun.
-27.11 17:46 — Plan tetiklenmedi; piyasalarda sınırlı toparlanma var ama komisyon ödememek için mevcut pozisyonları koruyup bekliyorum.
+30.11 17:45 — Teknoloji toparlanması teyidiyle savunmacı XLP'yi satıp QQQ'ya geçtim; plan tetiklenmediği için BTC ve USDTRY'de beklemedeyim.
+    SATILDI: XLP 0.214231 adet (%100), birim 4655.2462 TL, eline geçen 995.31 TL, kâr/zarar -6.69 TL | neden: Teknoloji toparlanması teyitliyken savunmacı XLP'yi bugün almazdım; QQQ'ya geçiyorum, alternatif SMH yerine QQQ daha çeşitli.
+    ALINDI: QQQ 0.0298264 adet, birim 33359.6940 TL, tutar 995.00 TL + komisyon 1.99 TL | neden: XLP satışından gelen nakdi büyüme varlığı QQQ'ya koyuyorum, SMH yerine daha dengeli teknoloji fonu QQQ tercih ediyorum.
+02.12 17:45 — Belirlediğim koşullar oluşmadığı için işlem yapmadım; mevcut pozisyonları stratejiye uygun görüyorum.
+04.12 17:45 — BTC'yi sıfırdan test gereği sattım; diğer koşullar oluşmadığı için QQQ, THYAO ve USDTRY pozisyonlarını korudum.
+    SATILDI: BTC-USD 6.25609e-05 adet (%100), birim 2605937.0609 TL, eline geçen 162.70 TL, kâr/zarar -37.70 TL | neden: BTC düşüş trendinde ve yeşil onay sinyali yok, sıfırdan test gereği nakde dönüyorum; en yakın alternatif USDTRY'yi zaten yeterli tutuyorum.
 
 Haftalık değerlendirmeni JSON olarak ver.
