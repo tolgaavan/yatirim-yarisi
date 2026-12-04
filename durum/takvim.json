@@ -1,11 +1,11 @@
 {
  "deepseek/uzun_riskli": {
-  "sonraki": "2026-12-04T17:30:00+03:00",
-  "neden": "Haftalık kontrol; BIST ve ABD piyasalarının birlikte açık olduğu saatte sinyalleri değerlendirip gerekirse işlem yapmak için."
+  "sonraki": "2026-12-11T17:30:00+03:00",
+  "neden": "Haftalık kontrol; BIST ve ABD piyasaları açık, kapanış öncesi verilerle karar almak için uygun zaman."
  },
  "deepseek/uzun_risksiz": {
-  "sonraki": "2026-12-04T17:30:00+03:00",
-  "neden": "Haftalık gözden geçirme için uygun gün ve saat; ABD piyasası açılış sonrası, BIST kapanış öncesi."
+  "sonraki": "2026-12-11T17:30:00+03:00",
+  "neden": "Haftalık kontrol; piyasalar açık ve veriler değerlendirilebilir."
  },
  "deepseek/orta_riskli": {
   "sonraki": "2026-12-04T17:45:00+03:00",

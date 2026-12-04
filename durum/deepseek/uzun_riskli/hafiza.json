@@ -1,19 +1,25 @@
 {
- "notlar": "Pozisyonlar: QQQ 2842 TL, USDTRY 1513 TL, XU030 3294 TL, nakit 1855 TL; toplam 9503 TL (-4.97%). Strateji: TL riskini USD, ABD ve BIST hissesiyle dengele. Ders: aşırı satım tek başına alım sebebi değil; önce trendin dönüşünü bekle. USDTRY RSI 98 üzeri yeni alım yapma; 50.0 altına geri çekilirse ekle. QQQ 6 ay dibine yaklaşırsa azaltmayı değerlendir. XU030 20g altındayken ekleme yapma.",
- "plan": "4 Aralık kontrolüne kadar: QQQ 20g üzerinde günlük kapanış yaparsa küçük ekleme değerlendir; XU030 6 ay dibini korursa tut, kırılırsa yarısını sat; THYAO 20g üzerinde kaldıkça XU030'un alternatifi olarak izle; USDTRY 50.0 altına sarkmadıkça yeni alım yapma; BTC 66 bin üzerine toparlanırsa ancak o zaman küçük alım düşün.",
- "sonraki_tura_mesaj": "ABD toparlanması teyit bekliyor; QQQ 20g üzerinde kapanışta ekleme, XU030 6ay dibini kırarsa azalt, USD 50 altına sarkmadan ekleme, BTC 66k üzeri değilse uzak dur.",
+ "notlar": "Pozisyonlar: QQQ ~2926 TL, USDTRY ~1519 TL, THYAO ~3280 TL, nakit ~1854 TL; toplam ~9579 TL. Strateji: TL riskini USD, ABD ve güçlü BIST hissesiyle dengele. Ders: zayıf endeksten güçlü hisseye geçişte komisyon ödenir ama fırsat maliyeti daha önemlidir. USDTRY RSI 98 üzeri yeni alım yapma; 50.0 altına çekilirse ekle. QQQ 20g altında günlük kapanış yaparsa azaltmayı değerlendir. BTC 66k üzeri değilse uzak dur. THYAO 20g üzerinde kaldıkça tut.",
+ "plan": "THYAO 20g üzerinde kaldıkça tut; 20g altında kapanış yaparsa XU030'dan zaten çıktığımız için Türk piyasası riskini azalt. QQQ günlük 20g altında kapanırsa yarısını satıp SPY veya nakit/dövize geçmeyi değerlendir. USDTRY 50.0 altına sarkarsa ekle, RSI 98 üzeri yeni alım yapma. BTC yalnızca 66k üzerine toparlanırsa küçük al.",
+ "sonraki_tura_mesaj": "THYAO 20g üzerinde kalmalı; QQQ 20g altında kapanırsa azalt, USD 50 altına çekilmeden ekleme, BTC 66k üzeri değilse uzak dur.",
  "izleme_listesi": [
   "THYAO.IS",
+  "XU030.IS",
+  "QQQ",
+  "USDTRY=X",
   "SPY",
-  "BTC-USD"
+  "BTC-USD",
+  "GC=F"
  ],
- "son_yorum": "ABD borsaları açılışta teknoloji öncülüğünde toparlanıyor; QQQ +%1.6 ile 20 günlük ortalamasına yaklaşıyor fakat henüz trend dönüş sinyali yok. BIST günü +%2 yükseliyor, XU030 6 ay dibine yakın destek arıyor. USDTRY RSI 98 ile aşırı alım bölgesinde; TL'de kısa vadeli düzeltme olabilir, bu yüzden yeni döviz alımı için erken. Nakit ve pozisyonları koruyarak teyit beklemek uygun.",
+ "son_yorum": "ABD'de zayıf istihdam faiz artışı korkusunu azaltırken OpenAI gelir endişesi teknolojide satış yaratıyor; Nasdaq düşerken Dow savunmacı. BIST pozitif fakat bankalar zayıf; THYAO görece güçlü. USDTRY aşırı alım bölgesinde (RSI 98), QQQ 20g üzerinde tutunmaya çalışıyor; küresel risk iştahı karışık.",
  "kurgu": {
   "metin": "Portföyü TL değer kaybına karşı ABD hissesi, döviz ve BIST endeksiyle dengeli kurup kriptoyla riski artırıyorum. Enflasyon ve faiz indirimi beklentisi nedeniyle TL'de kalmak yerine USD cinsi varlıkları ağırlıklandırıyorum. BIST'te endeks fonu, ABD'de QQQ ile büyüme, BTC ile küçük oynaklık alıyorum. Disiplinli haftalık kontrolle komisyonu düşük tutacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-04 17:30"
+  "SATILDI: XU030.IS 0.239656 adet (%100), birim 13736.7197 TL, eline geçen 3285.50 TL, kâr/zarar -221.50 TL",
+  "ALINDI: THYAO.IS 10.3226 adet, birim 317.7500 TL, tutar 3280.00 TL + komisyon 6.56 TL",
+  "Sonraki kontrol: 2026-12-11 17:30"
  ]
 }
