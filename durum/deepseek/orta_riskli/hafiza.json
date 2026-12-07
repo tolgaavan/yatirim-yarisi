@@ -1,27 +1,26 @@
 {
- "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. 04.12 BTC satıldı (düşüş + RSI 17 ancak yeşil sinyal yok). Kalan: QQQ %37, USDTRY %33, THYAO %26, nakit %4. QQQ RSI 47, 20g ortalamaya yakın, 50g altı -5.8; THYAO RSI 58, 20g -0.3, 50g +8.1; USDTRY RSI 98 aşırı alım ama 50.99, 51 üstü tut. NVDA RSI 35, SMH RSI 43 zayıf; koşulsuz alım yok. Komisyon toplam 32.4 TL, işlemleri sınırlı tut.",
- "plan": "07.12 17:45: QQQ günlük -5% veya RSI<20 ise azalt; THYAO RSI 80+ ise %30 sat; USDTRY 49 altı azalt, 51 üstü tut; BTC yeşil+RSI<30 olursa 200 TL ile yeniden al; NVDA RSI<25 veya toparlanma sinyali gelirse SMH/NVDA al. Aksi halde bekle.",
- "sonraki_tura_mesaj": "Pazartesi 17:45: QQQ -5%/RSI<20, THYAO RSI80+, USDTRY 49 altı, BTC yeşil+RSI<30, NVDA RSI<25 kontrol et. Bugün BTC satıldı, nakit ~440 TL.",
+ "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. 07.12 BTC 200 TL alındı (RSI24, gün+0.54). Kalan: QQQ %36.6, USDTRY %33.5, THYAO %25.2, BTC %2.1, nakit %2.5. QQQ RSI43, 20g -2, 50g -7.4; THYAO RSI51, 20g -2.8, 50g +5.4; USDTRY RSI98 aşırı. NVDA RSI31, SMH RSI40 zayıf. Komisyon toplam 32.8 TL, işlemleri sınırlı tut.",
+ "plan": "09.12 17:45: BTC RSI>50 veya -5% stop düşün; QQQ günlük -5% veya RSI<20 ise azalt; THYAO RSI80+ ise %30 sat; USDTRY 49 altı azalt, 51 üstü tut; NVDA RSI<25 veya toparlanma sinyali gelirse SMH/NVDA al. Aksi halde bekle.",
+ "sonraki_tura_mesaj": "09.12 17:45: BTC RSI>50 veya -5% değerlendir; QQQ -5%/RSI<20; THYAO RSI80+; USDTRY 49 altı; NVDA RSI<25 kontrol. META/MSFT gücü devam ediyor mu?",
  "izleme_listesi": [
-  "QQQ",
-  "THYAO.IS",
-  "USDTRY=X",
-  "BTC-USD",
   "NVDA",
   "SMH",
   "SPY",
   "AAPL",
+  "XLP",
   "GC=F",
-  "XLP"
+  "BTC-USD",
+  "ETH-USD",
+  "TCELL.IS"
  ],
- "son_yorum": "ABD'de AI endişeleriyle Nasdaq zayıf, QQQ günlük -%1.88 fakat haftalık +%1.31. USDTRY 50.99 ile güçlü, BIST hafif pozitif, THYAO dirençli. BTC sert düşüşte, RSI 17 ama yeşil sinyal yok; koşullar oluşmadığından sadece BTC çıkarıldı.",
+ "son_yorum": "BIST %2 düşüşle zayıf; ABD'de VIX 22 ve 10 yıllık tahvil faizi %5 ile riskli varlıklar baskılı, ancak META ve MSFT güçlü ayrışıyor. USDTRY 51 üstünde aşırı alım bölgesinde, TL değer kaybı sürüyor. BTC haftalık %21 düşüş sonrası RSI 24 ile aşırı satımda, gün içi hafif toparlanma var.",
  "kurgu": {
   "metin": "Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "SATILDI: BTC-USD 6.25609e-05 adet (%100), birim 2605937.0609 TL, eline geçen 162.70 TL, kâr/zarar -37.70 TL",
-  "Sonraki kontrol: 2026-12-07 17:45"
+  "ALINDI: BTC-USD 8.40255e-05 adet, birim 2380228.9830 TL, tutar 200.00 TL + komisyon 0.40 TL",
+  "Sonraki kontrol: 2026-12-09 17:45"
  ]
 }
