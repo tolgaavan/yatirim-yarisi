@@ -16,8 +16,8 @@
   "neden": "Çarşamba günü piyasalar açık; BIL ve USDTRY'deki kısa vadeli değişimi izlemek ve plan koşullarını kontrol etmek için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-07T23:00:00+03:00",
-  "neden": "ABD piyasası açıkken 15dk toparlanma kesişlerini ve emtia/altın dönüş sinyallerini kontrol etmek için."
+  "sonraki": "2026-12-08T18:00:00+03:00",
+  "neden": "ABD seansı 17:30'da açılır; 18:00'de ilk yarım saatlik fiyat ve hacim verisiyle kısa vadeli sinyal daha net görülür, BIST kapanışı da yansımış olur."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
@@ -40,23 +40,23 @@
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_riskli": {
-  "sonraki": "2026-12-07T20:03:38+00:00",
+  "sonraki": "2026-12-07T20:31:23+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_risksiz": {
-  "sonraki": "2026-12-07T20:03:38+00:00",
+  "sonraki": "2026-12-07T20:31:23+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_riskli": {
-  "sonraki": "2026-12-07T20:03:38+00:00",
+  "sonraki": "2026-12-07T20:31:23+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_risksiz": {
-  "sonraki": "2026-12-07T20:03:38+00:00",
+  "sonraki": "2026-12-07T20:31:23+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/kisa": {
-  "sonraki": "2026-12-07T20:03:38+00:00",
+  "sonraki": "2026-12-07T20:31:23+00:00",
   "neden": "hata, yeniden denenecek"
  }
 }

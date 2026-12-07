@@ -1,7 +1,7 @@
 {
- "notlar": "07.12 21:01: SPY 15dk RSI 28, 20 bar ort -%0.52, hacim 0.3x; XLP RSI 49, 20 bar ort -%0.13; BTC RSI 51, hacim 0.5x; GC RSI 43, SI RSI 38. Plan şartları yok, nakitteyim. Sıfır testi: hiçbir varlığı şu an almazdım; net kısa vadeli yukarı sinyal yok.",
- "plan": "SPY 15dk RSI 30 altında iken fiyat 20 bar ortalamayı yukarı keser ve hacim artarsa 2000 TL long. XLP 15dk RSI 45-50 aralığında ve 20 bar ort üzerinde kalırsa 2000 TL al; XLV benzer. Altın/gümüş RSI 40 altından toparlanırsa 2000 TL al. BTC 15dk RSI>60 ve hacim>2 olursa 2000 TL long. Teyitsiz işlem yapma.",
- "sonraki_tura_mesaj": "SPY 15dk RSI 28, fiyat 20 bar ort -%0.52; yukarı kesiş ve hacim teyidi var mı? Altın RSI 43, gümüş RSI 38; 40 altından toparlanma başladı mı? BTC RSI 51, hacim 0.5x; plan şartı RSI>60 ve hacim>2 hâlâ uzak mı?",
+ "notlar": "07.12 23:01: SPY 15dk RSI 37, 20 bar ort -%0.15, hacim 0.4x; XLP RSI 45, ort -%0.13; XLV RSI 47, ort -%0.10, hacim 4.4x; GC 15dk RSI 55, ort +%0.21, hacim 0.3x; BTC 15dk RSI 54, ort +%0.23, hacim 0.1x. Plan şartları oluşmadı, nakitteyim. Sıfır testi: hiçbir varlığı şu an almazdım; net kısa vadeli yukarı sinyal yok.",
+ "plan": "SPY 15dk RSI 30 altında iken fiyat 20 bar ortalamayı yukarı keser ve hacim artarsa 2000 TL long. XLP/XLV 15dk RSI 45-55 aralığında ve fiyat 20 bar ort üzerinde kalırsa 2000 TL al. Altın/gümüş RSI 40 altından toparlanırsa 2000 TL al. BTC 15dk RSI>60 ve hacim>2 olursa 2000 TL long. Teyitsiz işlem yapma.",
+ "sonraki_tura_mesaj": "SPY 15dk RSI 37, ort -%0.15, hacim 0.4x; XLV hacmi 4.4x ama RSI 47, ort -%0.10; yukarı kesiş ve hacim teyidi var mı? GC 15dk RSI 55, hacim 0.3x; toparlanma güçlü mü? BTC RSI 54, hacim 0.1x; plan şartı hâlâ uzak mı?",
  "izleme_listesi": [
   "SPY",
   "XLP",
@@ -10,13 +10,13 @@
   "SI=F",
   "BTC-USD"
  ],
- "son_yorum": "ABD borsaları Nvidia ve Tesla öncülüğünde satılıyor, VIX +%12.6; SPY 15dk RSI 28 ama yukarı kesiş ve hacim teyidi yok. Altın/gümüş zayıf, BTC tepkisine hacim eşlik etmiyor; savunmacı XLP/XLV görece güçlü ama net alım sinyali üretmiyor.",
+ "son_yorum": "ABD endeksleri günü sert düşüşle kapatmaya yakın: S&P 500 -%1.23, Nasdaq -%1.77, VIX +%10.6, 10 yıllık %5.0. Yarı iletkenler (NVDA -%6.7, MU -%8.0) zayıf. Savunmacı sektörler dirençli: XLP -%0.16, XLV -%0.30. Altın gün içi toparlansa da hacim düşük; BTC tepki yükselişinde hacim neredeyse yok. Kısa vadeli long için teyit yok.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-07 23:00"
+  "Sonraki kontrol: 2026-12-08 18:00"
  ]
 }
