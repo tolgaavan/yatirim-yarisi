@@ -1,7 +1,7 @@
 {
- "notlar": "04.12 22:31: SPY 15dk RSI 38 / 20 bar ort -%0.09; XLP RSI 47 / 20 bar ort -%0.51; BTC RSI 35 / hacim 1.1; plan şartı yok. Haftalık performans başlangıca göre -2.60%, S&P haftalık +0.16, altın +4.74. Teyitsiz işlem yapmıyorum, komisyonu önemsiyorum.",
- "plan": "SPY 15dk RSI 30 altı + 20 bar ort yukarı keserse 2000 TL long, hedef +%0.5 stop -%1. XLP 15dk RSI 45-50 + 20 bar ort üzerinde 2000 TL al. BTC 15dk RSI>60 + hacim>2 2000 TL long. Altın/gümüş 15dk RSI 40 altına çekilip toparlanırsa 2000 TL al; aşırı alımken kovalama. Hafta sonu kripto dışı işlem yapma.",
- "sonraki_tura_mesaj": "SPY 15dk RSI 30 altına düşüp 20 bar ortalamasını yukarı kesti mi? XLP RSI 45-50 + 20 bar ort üzerinde mi? BTC RSI>60/hacim>2 mi? Altın/gümüş RSI 40 altı toparlanma var mı?",
+ "notlar": "07.12 18:01: SPY 15dk RSI 30, fiyat 20 bar ort -%0.59, hacim 1.9x; XLP RSI 66, 20 bar ort +%0.56; BTC RSI 39, hacim 0.3x; altın RSI 58, gümüş RSI 43. Plan şartları yok, nakitteyim. Komisyonu koruyorum.",
+ "plan": "SPY 15dk RSI 30 altına düşüp fiyat 20 barlık ortalamayı yukarı keserse 2000 TL long, hedef +%0.5 stop -%1. XLP 15dk RSI 45-50 aralığına çekilip 20 bar ort üzerinde kalırsa 2000 TL al. BTC 15dk RSI>60 ve hacim>2 olursa 2000 TL long. Altın/gümüş 15dk RSI 40 altına çekilip toparlanırsa 2000 TL al; aşırı alımken kovalama.",
+ "sonraki_tura_mesaj": "SPY 15dk RSI 30'da, fiyat 20 bar ortalamanın -%0.59 altında; yukarı kesiş ve hacim teyidi var mı? XLP RSI 66 aşırı alımdan döndü mü? BTC RSI 39, hacim 0.3; altın RSI 58, gümüş 43.",
  "izleme_listesi": [
   "SPY",
   "XLP",
@@ -10,13 +10,13 @@
   "SI=F",
   "BTC-USD"
  ],
- "son_yorum": "ABD'de satış baskısı sürüyor: Nasdaq -%2.19, VIX +%10.4, savunmacı XLP/XLV pozitif. SPY 15dk RSI 38, XLP 20 bar ort. altında, BTC RSI 35 ve hacim zayıf; plan şartları yok. Altın/gümüş aşırı alım bölgesinde, kovalamak riskli.",
+ "son_yorum": "ABD borsalarında risk iştahı zayıf: Nasdaq -%1.16, VIX 22.5 ve 10 yıllık tahvil faizi %5.03. Nvidia belirsizliği ve Tesla düşüşü teknolojiyi baskılıyor. SPY 15dk RSI 30'da, hacim 1.9 kat ama fiyat 20 barlık ortalamanın altında; kesiş onayı yok. Altın günlük +%0.48 toparlansa da alım kurulumum oluşmadı.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-07 18:00"
+  "Sonraki kontrol: 2026-12-07 21:00"
  ]
 }

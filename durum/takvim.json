@@ -16,8 +16,8 @@
   "neden": "Çarşamba günü piyasalar açık; BIL ve USDTRY'deki kısa vadeli değişimi izlemek ve plan koşullarını kontrol etmek için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-07T18:00:00+03:00",
-  "neden": "ABD piyasası açılışı sonrası SPY/XLP kurulumlarını değerlendirmek için; hafta sonu kapalı."
+  "sonraki": "2026-12-07T21:00:00+03:00",
+  "neden": "ABD seansı ilerledikçe SPY'nin 20 barlık ortalamayı kesip kesmediğini ve hacim teyidini görmek için."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
