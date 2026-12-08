@@ -80,10 +80,10 @@ Satışlar alışlardan önce yapılır. Türkçe yaz.
 
 -----
 
-ŞU AN: 07.12.2026 Pazartesi 23:01 (İstanbul saati). Portföyün başlangıcından bu yana 24 gün geçti.
+ŞU AN: 08.12.2026 Salı 18:01 (İstanbul saati). Portföyün başlangıcından bu yana 25 gün geçti.
 
 === GEÇEN TURDAN KENDİNE MESAJ ===
-SPY 15dk RSI 28, fiyat 20 bar ort -%0.52; yukarı kesiş ve hacim teyidi var mı? Altın RSI 43, gümüş RSI 38; 40 altından toparlanma başladı mı? BTC RSI 51, hacim 0.5x; plan şartı RSI>60 ve hacim>2 hâlâ uzak mı?
+SPY 15dk RSI 37, ort -%0.15, hacim 0.4x; XLV hacmi 4.4x ama RSI 47, ort -%0.10; yukarı kesiş ve hacim teyidi var mı? GC 15dk RSI 55, hacim 0.3x; toparlanma güçlü mü? BTC RSI 54, hacim 0.1x; plan şartı hâlâ uzak mı?
 
 === BAŞLANGIÇ KURGUN ===
 Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.
@@ -93,20 +93,20 @@ Portföy 9,759 TL -> 9,740 TL (-0.20%).
 Bu hafta nakitte kalma disiplinini koruyarak yalnızca dört küçük işlem açtım: BTC'de -40.42 TL, altında +47.29 TL, SPY'da -24.15 TL ve gümüşte -1.90 TL ile dönemi -19.18 TL (-0.20%) zararla 9,740.13 TL'de kapattım. Aynı dönemde altın +4.12%, S&P 500 +0.35%, Dolar +0.45% getirirken BIST 100 -0.53%, Bitcoin -19.06% oldu. Doğru yaptığım, planlı teyitlere bağlı kalmak ve stop disiplinini bozmamaktı; yanlışım, BTC'de erken aşırı satım tepkisine ve SPY'da zayıf momentuma küçük de olsa pozisyon açıp stop yemek oldu, ayrıca altındaki güçlü yükselişin yalnızca küçük kısmını yakaladım. Gelecek hafta daha net trend ve hacim teyidi olmadan işlem yapmayacak, komisyonu boşa harcamadan S&P 500 ve altın gibi güçlü alternatiflerde fırsat maliyetini azaltmaya odaklanacağım.
 
 === NOTLARIN ===
-07.12 21:01: SPY 15dk RSI 28, 20 bar ort -%0.52, hacim 0.3x; XLP RSI 49, 20 bar ort -%0.13; BTC RSI 51, hacim 0.5x; GC RSI 43, SI RSI 38. Plan şartları yok, nakitteyim. Sıfır testi: hiçbir varlığı şu an almazdım; net kısa vadeli yukarı sinyal yok.
+07.12 23:01: SPY 15dk RSI 37, 20 bar ort -%0.15, hacim 0.4x; XLP RSI 45, ort -%0.13; XLV RSI 47, ort -%0.10, hacim 4.4x; GC 15dk RSI 55, ort +%0.21, hacim 0.3x; BTC 15dk RSI 54, ort +%0.23, hacim 0.1x. Plan şartları oluşmadı, nakitteyim. Sıfır testi: hiçbir varlığı şu an almazdım; net kısa vadeli yukarı sinyal yok.
 
 === PLANIN ===
-SPY 15dk RSI 30 altında iken fiyat 20 bar ortalamayı yukarı keser ve hacim artarsa 2000 TL long. XLP 15dk RSI 45-50 aralığında ve 20 bar ort üzerinde kalırsa 2000 TL al; XLV benzer. Altın/gümüş RSI 40 altından toparlanırsa 2000 TL al. BTC 15dk RSI>60 ve hacim>2 olursa 2000 TL long. Teyitsiz işlem yapma.
+SPY 15dk RSI 30 altında iken fiyat 20 bar ortalamayı yukarı keser ve hacim artarsa 2000 TL long. XLP/XLV 15dk RSI 45-55 aralığında ve fiyat 20 bar ort üzerinde kalırsa 2000 TL al. Altın/gümüş RSI 40 altından toparlanırsa 2000 TL al. BTC 15dk RSI>60 ve hacim>2 olursa 2000 TL long. Teyitsiz işlem yapma.
 
 === GEÇEN TURUN SONUÇLARI ===
-Sonraki kontrol: 2026-12-07 23:00
+Sonraki kontrol: 2026-12-08 18:00
 
 === PORTFÖY ===
 Toplam değer: 9,740.13 TL (başlangıç 10,000 TL, -2.60%)
 Nakit: 9,740.13 TL | Ödenen toplam komisyon: 75.63 TL
 
 === PORTFÖY DEĞERİ GEÇMİŞİ ===
-02.12 20:01=9,705, 03.12 10:01=9,724, 03.12 18:01=9,766, 03.12 21:01=9,762, 03.12 23:30=9,759, 04.12 18:01=9,738, 04.12 19:01=9,740, 04.12 20:01=9,740, 04.12 21:55=9,740, 04.12 22:31=9,740, 07.12 18:01=9,740, 07.12 21:01=9,740
+03.12 10:01=9,724, 03.12 18:01=9,766, 03.12 21:01=9,762, 03.12 23:30=9,759, 04.12 18:01=9,738, 04.12 19:01=9,740, 04.12 20:01=9,740, 04.12 21:55=9,740, 04.12 22:31=9,740, 07.12 18:01=9,740, 07.12 21:01=9,740, 07.12 23:01=9,740
 
 === SON İŞLEMLERİN ===
 01.12 10:01 ALINDI: BTC-USD 0.000650725 adet, birim 3073493.8033 TL, tutar 2000.00 TL + komisyon 4.00 TL
@@ -119,94 +119,89 @@ Nakit: 9,740.13 TL | Ödenen toplam komisyon: 75.63 TL
 04.12 19:01 SATILDI: SI=F 0.862584 adet (%100), birim 2325.7041 TL, eline geçen 2002.10 TL, kâr/zarar -1.90 TL
 
 === ENDEKSLER (açık piyasalar) ===
-^GSPC: 7207.5000 puan | gün -1.23% hafta -1.87% ay -1.99% 3ay -6.07% | yalnızca bilgi, alınamaz
-^IXIC: 23758.0371 puan | gün -1.77% hafta -2.95% ay -2.29% 3ay -10.08% | yalnızca bilgi, alınamaz
-^DJI: 50369.5703 puan | gün -0.77% hafta -0.89% ay -2.24% 3ay -4.58% | yalnızca bilgi, alınamaz
-^VIX: 23.9700 puan (oynaklık endeksi) | gün +10.61% hafta +9.15% ay -6.51% 3ay +45.63% | yalnızca bilgi, alınamaz
-^TNX: 5.0100 % (ABD 10 yıllık tahvil faizi) | gün -0.24% hafta +1.77% ay +3.58% 3ay +4.24% | yalnızca bilgi, alınamaz
+^GSPC: 7242.4902 puan | gün +0.28% hafta -2.18% ay -1.82% 3ay -5.16% | yalnızca bilgi, alınamaz
+^IXIC: 23941.6348 puan | gün +0.49% hafta -3.46% ay -2.59% 3ay -8.81% | yalnızca bilgi, alınamaz
+^DJI: 50512.5117 puan | gün +0.18% hafta -0.83% ay -1.51% 3ay -3.57% | yalnızca bilgi, alınamaz
+^VIX: 22.0000 puan (oynaklık endeksi) | gün -5.42% hafta +14.23% ay +10.44% 3ay +23.32% | yalnızca bilgi, alınamaz
+^TNX: 4.9960 % (ABD 10 yıllık tahvil faizi) | gün -0.16% hafta -1.15% ay +2.82% 3ay +3.29% | yalnızca bilgi, alınamaz
 
 === EMTIA (açık piyasalar) ===
-GC=F: 3793.6001 USD (= 193495.2253 TL) | gün +0.27% hafta +3.49% ay -7.78% 3ay -14.54%
-SI=F: 45.1800 USD (= 2304.4375 TL) | gün -1.10% hafta +5.27% ay -13.50% 3ay -31.85%
-CL=F: 81.4600 USD (= 4154.9242 TL) | gün -2.03% hafta -1.14% ay -10.01% 3ay -12.44%
-HG=F: 5.5635 USD (= 283.7702 TL) | gün -0.26% hafta +1.86% ay -10.97% 3ay -17.44%
+GC=F: 3801.7000 USD (= 194037.1737 TL) | gün +0.45% hafta +4.80% ay -6.70% 3ay -14.77%
+SI=F: 45.4100 USD (= 2317.7074 TL) | gün +1.74% hafta +6.10% ay -12.34% 3ay -33.16%
+CL=F: 81.8700 USD (= 4178.6107 TL) | gün +0.34% hafta -5.25% ay -9.86% 3ay -14.76%
+HG=F: 5.5770 USD (= 284.6478 TL) | gün +1.97% hafta +1.33% ay -10.31% 3ay -18.03%
 
 === DÖVIZ (açık piyasalar) ===
-EURUSD=X: 1.0875 USD (= 55.4711 TL) | gün +0.58% hafta -0.53% ay -3.14% 3ay -6.47%
+EURUSD=X: 1.0854 USD (= 55.3995 TL) | gün +0.30% hafta -0.26% ay -2.63% 3ay -6.70%
 
 === KRIPTO (açık piyasalar) ===
-BTC-USD: 47681.6016 USD (= 2432033.4247 TL) | gün +2.74% hafta -19.00% ay -26.48% 3ay -44.42%
-ETH-USD: 1454.5300 USD (= 74189.3211 TL) | gün +1.62% hafta -11.58% ay -20.05% 3ay -46.35%
-SOL-USD: 59.5800 USD (= 3038.9196 TL) | gün -2.73% hafta -15.42% ay -16.68% 3ay -50.66%
-BNB-USD: 451.4100 USD (= 23024.4828 TL) | gün -1.58% hafta -19.14% ay -23.58% 3ay -42.63%
-XRP-USD: 0.7902 USD (= 40.3047 TL) | gün +2.61% hafta -14.68% ay -17.23% 3ay -47.58%
+BTC-USD: 46770.2695 USD (= 2387134.9741 TL) | gün -1.34% hafta -11.35% ay -27.93% 3ay -45.33%
+ETH-USD: 1419.0300 USD (= 72426.6985 TL) | gün -1.60% hafta -11.91% ay -22.16% 3ay -47.39%
+SOL-USD: 59.0100 USD (= 3011.8456 TL) | gün -0.40% hafta -14.22% ay -21.43% 3ay -51.15%
+BNB-USD: 439.2000 USD (= 22416.5847 TL) | gün -2.52% hafta -15.46% ay -26.31% 3ay -43.66%
+XRP-USD: 0.7885 USD (= 40.2447 TL) | gün +0.08% hafta -7.31% ay -19.78% 3ay -47.34%
 
 === PORTFÖYÜN VE İZLEME LİSTEN (açık piyasalar) ===
-SPY: 719.6100 USD (= 36704.2104 TL) | gün -1.16% hafta -1.82% ay -1.83% 3ay -6.05%
-XLP: 92.4700 USD (= 4716.4971 TL) | gün -0.16% hafta +1.38% ay +1.34% 3ay +10.06%
-XLV: 184.8300 USD (= 9427.3835 TL) | gün -0.30% hafta +0.83% ay -0.04% 3ay +10.59%
+SPY: 723.0900 USD (= 36906.2122 TL) | gün +0.27% hafta -2.16% ay -1.66% 3ay -5.16%
+XLP: 92.0650 USD (= 4698.9592 TL) | gün -0.42% hafta +1.71% ay +2.20% 3ay +10.85%
+XLV: 185.2100 USD (= 9453.0412 TL) | gün -0.07% hafta +2.44% ay +0.22% 3ay +11.18%
 
 === ANALİZ: PORTFÖYÜN VE İZLEME LİSTEN ===
 SPY (State Street SPDR S&P 500 ETF T)
-  teknik: RSI14 41 | 20 günlük ortalamaya göre -2.00% | 50 günlük ortalamaya göre -4.50% | 6 ay zirvesine -7.60%, dibine +4.30% | yıllık oynaklık %28
-  temel: F/K 22.1 (son 12 ay) | PD/DD 1.7 | fon büyüklüğü 783.6 mlr USD | temettü verimi %1.03
-  15dk son 4 saat: 720.33 720.42 721.48 722.06 719.96 719.94 719.15 720.94 720.73 721.21 719.59 720.4 719.6 719.5 719.02 719.61 | bugün açılış 724.81, yüksek 725.64, düşük 718.92 | RSI(15dk) 37 | 15dk 20 çubuk ortalamasına göre -0.15% | son 1 saat hacmi normalin 0.4 katı
-  haber: [07.12 21:47] Cisco Has Raised Its Dividend 62% Since 2017. Here’s What $1,000 Invested Then Would Be Worth Today (24/7 Wall St.)
-  haber: [07.12 21:28] Is DIA's Smaller Fall Worth $120,000 Of Gains? (Trefis)
+  teknik: RSI14 43 | 20 günlük ortalamaya göre -1.40% | 50 günlük ortalamaya göre -4.00% | 6 ay zirvesine -7.20%, dibine +4.80% | yıllık oynaklık %28
+  temel: F/K 21.9 (son 12 ay) | PD/DD 1.68 | fon büyüklüğü 783.6 mlr USD | temettü verimi %1.03
+  15dk son 4 saat: 719.15 720.94 720.73 721.21 719.59 720.4 719.6 719.5 719.02 720.26 719.89 720.35 721.11 724.41 722.86 723.09 | bugün açılış 722.79, yüksek 725.82, düşük 722.05 | RSI(15dk) 53 | 15dk 20 çubuk ortalamasına göre +0.32% | son 1 saat hacmi normalin 1.5 katı
+  haber: [08.12 17:21] S&P 500 Today: What Investors Need to Know Before the Stock Market Opens (24/7 Wall St.)
+  haber: [08.12 17:15] Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell (24/7 Wall St.)
 XLP (State Street Consumer Staples S)
-  teknik: RSI14 59 | 20 günlük ortalamaya göre +1.20% | 50 günlük ortalamaya göre +5.10% | 6 ay zirvesine -0.20%, dibine +15.10% | yıllık oynaklık %15
-  temel: F/K 26.6 (son 12 ay) | PD/DD 1.36 | fon büyüklüğü 16.1 mlr USD | temettü verimi %2.41
-  15dk son 4 saat: 92.635 92.535 92.69 92.63 92.605 92.57 92.63 92.65 92.61 92.58 92.395 92.408 92.415 92.485 92.44 92.47 | bugün açılış 93.47, yüksek 93.61, düşük 92.36 | RSI(15dk) 45 | 15dk 20 çubuk ortalamasına göre -0.13% | son 1 saat hacmi normalin 0.2 katı
+  teknik: RSI14 57 | 20 günlük ortalamaya göre +0.60% | 50 günlük ortalamaya göre +4.40% | 6 ay zirvesine -0.70%, dibine +14.60% | yıllık oynaklık %15
+  temel: F/K 26.5 (son 12 ay) | PD/DD 1.36 | fon büyüklüğü 16.1 mlr USD | temettü verimi %2.41
+  15dk son 4 saat: 92.63 92.65 92.61 92.58 92.395 92.408 92.415 92.485 92.445 92.345 92.275 92.455 92.41 92.195 92.07 92.065 | bugün açılış 91.96, yüksek 92.28, düşük 91.865 | RSI(15dk) 34 | 15dk 20 çubuk ortalamasına göre -0.41% | son 1 saat hacmi normalin 1.8 katı
+  haber: [07.12 23:42] Sector Update: Consumer Stocks Decline Late Afternoon (MT Newswires)
   haber: [07.12 21:35] Sector Update: Consumer Stocks Lower Monday Afternoon (MT Newswires)
-  haber: [07.12 19:59] AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did (BeInCrypto)
 XLV (State Street Health Care Select)
-  teknik: RSI14 54 | 20 günlük ortalamaya göre +0.30% | 50 günlük ortalamaya göre +3.20% | 6 ay zirvesine -2.50%, dibine +23.70% | yıllık oynaklık %21
-  temel: F/K 31.7 (son 12 ay) | fon büyüklüğü 47.4 mlr USD | temettü verimi %1.39
-  15dk son 4 saat: 184.73 184.77 185.25 185.25 185.13 184.89 185.1 185.35 185.24 185.0 184.77 184.84 184.78 185.02 184.75 184.83 | bugün açılış 186.4, yüksek 186.54, düşük 184.57 | RSI(15dk) 47 | 15dk 20 çubuk ortalamasına göre -0.10% | son 1 saat hacmi normalin 4.4 katı
+  teknik: RSI14 55 | 20 günlük ortalamaya göre +0.50% | 50 günlük ortalamaya göre +3.20% | 6 ay zirvesine -2.30%, dibine +24.00% | yıllık oynaklık %21
+  temel: F/K 31.7 (son 12 ay) | PD/DD 1.46 | fon büyüklüğü 47.4 mlr USD | temettü verimi %1.39
+  15dk son 4 saat: 185.1 185.35 185.24 185.0 184.77 184.84 184.78 185.02 184.75 184.98 184.87 185.27 185.34 185.46 185.26 185.21 | bugün açılış 185.13, yüksek 185.93, düşük 184.7 | RSI(15dk) 53 | 15dk 20 çubuk ortalamasına göre +0.07% | son 1 saat hacmi normalin 1.5 katı
+  haber: [07.12 23:51] Sector Update: Healthcare Stocks Ease Late Afternoon (MT Newswires)
   haber: [07.12 21:52] Sector Update: Healthcare Stocks Lower in Afternoon Trading (MT Newswires)
-  haber: [04.12 23:45] Sector Update: Healthcare Stocks Gain Late Afternoon (MT Newswires)
 GC=F
-  teknik: RSI14 48 | 20 günlük ortalamaya göre +0.40% | 50 günlük ortalamaya göre -4.80% | 6 ay zirvesine -19.20%, dibine +7.90% | yıllık oynaklık %34
-  15dk son 4 saat: 3781.8 3783.6 3786.1 3781.8 3785.4 3773.9 3777.4 3775.0 3778.2 3784.9 3791.3 3782.7 3787.4 3788.2 3790.2 3793.6 | bugün açılış 3792.0, yüksek 3823.1, düşük 3771.6 | RSI(15dk) 55 | 15dk 20 çubuk ortalamasına göre +0.21% | son 1 saat hacmi normalin 0.3 katı
-  haber: [07.12 22:36] Poland outbuys China for gold in 2026 as Russia and Turkey sell (IntelliNews)
-  haber: [07.12 22:36] Romania’s FX reserves climb to €61bn on borrowed money as €2.9bn debt bill falls due (IntelliNews)
+  teknik: RSI14 49 | 20 günlük ortalamaya göre +1.00% | 50 günlük ortalamaya göre -4.30% | 6 ay zirvesine -19.10%, dibine +8.10% | yıllık oynaklık %34
+  15dk son 4 saat: 3810.0 3809.2 3807.2 3807.9 3801.1 3798.7 3794.4 3796.9 3794.5 3784.2 3790.4 3793.6 3798.1 3808.1 3803.7 3801.7 | bugün açılış 3800.1, yüksek 3826.3, düşük 3781.5 | RSI(15dk) 51 | 15dk 20 çubuk ortalamasına göre +0.01% | son 1 saat hacmi normalin 1.7 katı
+  haber: [08.12 17:32] Canada’s trade surplus shrinks as aircraft and gold exports drive October decline (Investing.com)
+  haber: [08.12 17:21] Energy minister invites international gold mining companies to invest in Turkey (IntelliNews)
 SI=F
-  teknik: RSI14 44 | 20 günlük ortalamaya göre -1.70% | 50 günlük ortalamaya göre -13.90% | 6 ay zirvesine -36.10%, dibine +12.80% | yıllık oynaklık %60
-  15dk son 4 saat: 45.045 45.0 45.005 44.97 45.055 44.77 44.855 44.8 44.89 45.045 45.2 44.995 45.145 45.11 45.15 45.18 | bugün açılış 45.92, yüksek 46.37, düşük 44.74 | RSI(15dk) 50 | 15dk 20 çubuk ortalamasına göre +0.32% | son 1 saat hacmi normalin 0.2 katı
-  haber: [07.12 21:11] Golds Jobs Report Rally Looks Different Inside These Mining Funds (Simply Wall St.)
-  haber: [07.12 21:07] Bank of America revamps silver price target for 2027 (TheStreet)
+  teknik: RSI14 45 | 20 günlük ortalamaya göre -0.40% | 50 günlük ortalamaya göre -12.90% | 6 ay zirvesine -35.80%, dibine +13.40% | yıllık oynaklık %60
+  15dk son 4 saat: 45.78 45.76 45.76 45.795 45.64 45.59 45.56 45.61 45.415 45.195 45.235 45.35 45.29 45.44 45.48 45.41 | bugün açılış 45.97, yüksek 46.175, düşük 45.08 | RSI(15dk) 41 | 15dk 20 çubuk ortalamasına göre -0.35% | son 1 saat hacmi normalin 1.8 katı
+  haber: [08.12 17:11] Aya Gold & Silver (TSX:AYA) Is Transferring Its Azegour Project (Simply Wall St.)
+  haber: [08.12 15:27] Silver prices today, Tuesday, December 8, 2026: Silver prices open lower as Fed meeting kicks off today (Yahoo Personal Finance)
 BTC-USD
-  teknik: RSI14 26 | 20 günlük ortalamaya göre -17.50% | 50 günlük ortalamaya göre -31.00% | 6 ay zirvesine -44.90%, dibine +10.80% | yıllık oynaklık %73
-  15dk son 4 saat: 47407.0 47503.0 47465.0 47484.0 47242.0 47517.0 47308.0 47770.0 48129.0 47861.0 47452.0 47600.0 47595.0 47736.0 47632.0 47682.0 | bugün açılış 47477.0, yüksek 48721.0, düşük 46076.0 | RSI(15dk) 54 | 15dk 20 çubuk ortalamasına göre +0.23% | son 1 saat hacmi normalin 0.1 katı
-  haber: [07.12 12:28] Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes (Yahoo Finance)
-  haber: [07.12 21:30] Trump Media hit with margin call on bitcoin-backed loan (Yahoo Finance Video)
+  teknik: RSI14 25 | 20 günlük ortalamaya göre -17.90% | 50 günlük ortalamaya göre -31.70% | 6 ay zirvesine -46.00%, dibine +8.70% | yıllık oynaklık %74
+  15dk son 4 saat: 47872.0 47888.0 47845.0 47943.0 47829.0 47779.0 47613.0 47442.0 47421.0 47670.0 47621.0 47595.0 47524.0 47055.0 46694.0 46770.0 | bugün açılış 47274.0, yüksek 48124.0, düşük 46633.0 | RSI(15dk) 32 | 15dk 20 çubuk ortalamasına göre -1.61% | son 1 saat hacmi normalin 0.1 katı
+  haber: [08.12 12:14] Stock market today: Dow, S&P 500, Nasdaq move higher as chip stocks recover, Fed meeting looms (Yahoo Finance)
+  haber: [08.12 14:00] Strategy is more than $20 billion underwater on bitcoin: Chart of the Day (Yahoo Finance)
 
 === FIRSAT TABLOSU: günün öne çıkanları (açık piyasalar) ===
 ABD büyük şirketler:
-  günün en iyileri: META gün +4.01% hafta +2.74% ay +7.56% RSI 55; DIS gün +2.05% hafta +3.19% ay +13.20% RSI 74; NFLX gün +1.72% hafta -4.23% ay -10.04% RSI 41; MA gün +1.14% hafta +1.79% ay +3.01% RSI 64
-  günün en kötüleri: TSLA gün -10.65% hafta -11.32% ay +6.75% RSI 43; MU gün -8.02% hafta -3.14% ay +1.89% RSI 43; NVDA gün -6.70% hafta -15.10% ay -28.68% RSI 31; AMD gün -5.79% hafta -0.64% ay +5.10% RSI 42
+  günün en iyileri: PLTR gün +4.03% hafta +2.30% ay +15.17% RSI 58; MSFT gün +2.76% hafta -0.89% ay -11.19% RSI 40; CRM gün +2.53% hafta -4.99% ay -13.51% RSI 35; NFLX gün +2.08% hafta -1.34% ay -5.05% RSI 46
+  günün en kötüleri: TSLA gün -3.04% hafta -15.91% ay -0.36% RSI 40; AMD gün -2.17% hafta -9.56% ay -6.60% RSI 42; INTC gün -1.59% hafta -12.45% ay -2.71% RSI 39; MU gün -1.03% hafta -8.26% ay -2.73% RSI 43
 ABD sektör fonları:
-  günün en iyileri: XLC gün +1.81% hafta +0.67% ay +5.41% RSI 57; XLRE gün -0.10% hafta +1.43% ay +0.03% RSI 58; XLP gün -0.16% hafta +1.38% ay +1.34% RSI 59; XLF gün -0.27% hafta -1.01% ay -2.10% RSI 47
-  günün en kötüleri: SMH gün -4.38% hafta -6.18% ay -5.87% RSI 40; XLK gün -2.73% hafta -3.36% ay -3.67% RSI 40; XLI gün -2.25% hafta -0.08% ay +2.67% RSI 49; XLY gün -2.05% hafta -2.33% ay -0.13% RSI 48
+  günün en iyileri: XLK gün +1.25% hafta -3.84% ay -3.37% RSI 43; XLC gün +1.06% hafta +0.17% ay +6.00% RSI 60; SMH gün +0.26% hafta -9.14% ay -8.52% RSI 40; XLF gün +0.04% hafta -1.00% ay -1.56% RSI 47
+  günün en kötüleri: XLB gün -0.91% hafta -0.87% ay -1.35% RSI 49; XLI gün -0.81% hafta -2.62% ay +1.78% RSI 47; XLU gün -0.79% hafta -0.18% ay +1.58% RSI 53; XLY gün -0.51% hafta -3.85% ay -0.72% RSI 46
 Kripto:
-  günün en iyileri: BTC-USD gün +2.74% hafta -19.00% ay -26.48% RSI 26; XRP-USD gün +2.61% hafta -14.68% ay -17.23% RSI 29; ETH-USD gün +1.62% hafta -11.58% ay -20.05% RSI 30; ADA-USD gün +0.33% hafta -9.86% ay -15.34% RSI 32
-  günün en kötüleri: SOL-USD gün -2.73% hafta -15.42% ay -16.68% RSI 30; BNB-USD gün -1.58% hafta -19.14% ay -23.58% RSI 27; LINK-USD gün -1.04% hafta -15.40% ay -18.07% RSI 29; AVAX-USD gün -0.69% hafta -11.55% ay -20.69% RSI 30
+  günün en iyileri: AVAX-USD gün +1.33% hafta -9.47% ay -22.36% RSI 32; LTC-USD gün +0.26% hafta -12.45% ay -22.35% RSI 32; XRP-USD gün +0.08% hafta -7.31% ay -19.78% RSI 29; DOT-USD gün -0.22% hafta -17.95% ay -29.04% RSI 25
+  günün en kötüleri: BNB-USD gün -2.52% hafta -15.46% ay -26.31% RSI 25; ETH-USD gün -1.60% hafta -11.91% ay -22.16% RSI 28; BTC-USD gün -1.34% hafta -11.35% ay -27.93% RSI 25; LINK-USD gün -1.25% hafta -14.77% ay -21.23% RSI 28
 
 === HABER BAŞLIKLARI ===
 ABD ve dünya piyasaları:
-  [07.12 12:28] Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes (Yahoo Finance)
-  [07.12 22:27] Analysts Grow Optimistic About S&P 500 Earnings, But It's Mostly Just One Sector (Investor's Business Daily)
-  [07.12 22:25] My Top 5 Stocks to Buy Before 2026 Ends (Motley Fool)
-  [07.12 22:24] Wall Street Analysts Are Very Bullish on 2027. Will They Be Right? (Motley Fool)
-Borsa İstanbul:
-  [07.12 22:08] Borsa İstanbul haftaya düşüşle başladı (EKOTÜRK)
-  [07.12 21:36] BIST 100 günü sert düşüşle tamamladı: Endeks 10.692,37 puana geriledi (Haber Gündemim)
-  [07.12 21:33] SPK’den sermaye piyasası suçlarına daha ağır ceza hazırlığı (EKOTÜRK)
-  [07.12 21:24] Borsa İstanbul haftaya düşüşle başladı (Haberhergün)
+  [08.12 12:14] Stock market today: Dow, S&P 500, Nasdaq move higher as chip stocks recover, Fed meeting looms (Yahoo Finance)
+  [08.12 17:43] Stock Market Today: Dow Rises As Fed Meeting Starts; Tesla Continues To Sell Off (Live Coverage) (Investor's Business Daily)
+  [08.12 17:23] Is Cencora Stock Increasing Your Market Risk? (Trefis)
+  [08.12 17:21] S&P 500 Today: What Investors Need to Know Before the Stock Market Opens (24/7 Wall St.)
 Türkiye ekonomisi:
-  [07.12 21:16] BoC faiz artırımı Kanada Doları rallisini uzatacak mı? (FXStreet)
-  [07.12 21:15] Altın fiyatlarında Aralık 2026 beklentileri: Fed, ABD enflasyonu ve banka tahminleri (Sabır Gazetesi)
-  [07.12 18:36] Kanada Merkez Bankası: Aralık ayında faiz oranının %2,75'e yükseltilmesi bekleniyor - TD Securities (FXStreet)
-  [07.12 17:44] FED FAİZ KARARI ARALIK 2026 NE ZAMAN AÇIKLANACAK? 2026 Yılının Son FED Faiz Kararı Ne Olacak? Altın, Dolar ve Bitcoin Beklemede (CNN Türk)
+  [08.12 17:20] ALTIN VE DOLAR İÇİN KRİTİK 48 SAAT! Peş peşe 3 önemli açıklama yapılacak: Piyasaları neler bekliyor? (Gazete Vatan)
+  [08.12 16:25] Fed faiz kararı yarın açıklanacak! Gram altın, dolar ve gümüş fiyatları nasıl etkilenebilir? (Haberton)
+  [08.12 14:46] FED FAİZ KARARI ARALIK 2026! Amerikan Merkez Bankası (FED) toplantısı ne zaman, faiz kararı hangi gün saat kaçta açıklanacak? (Uzmanpara)
+  [08.12 11:53] Küresel piyasalar Fed kararı öncesinde toparlanıyor (hibya.com)
 
 Kararını JSON olarak ver.
