@@ -1,22 +1,23 @@
 {
- "notlar": "08.12 22:31 XLV 0.2116 adet @185.21, güncel 185.66, stop: 15dk kapanış <185.08 veya RSI45 altı, hedef 187.50 üstü. Fed yarın, teyitsiz işlem yok. SPY yalnızca RSI30 altından hacimli toparlanırsa, GC RSI40 altından dönerse, BTC RSI>60 ve hacim>2 olursa 2000 TL long. XLV düşük hacimli, Fed öncesi savunmacı pozisyon olarak tutuluyor; komisyonu boşa harcamıyorum.",
- "plan": "XLV: 15dk kapanış 185.08 altına iner veya RSI45 altına bozulursa sat; 187.50 üstüne hacimle çıkarsa satıp kâr al. Fed kararı açıklanana kadar teyitsiz yeni işlem yok. SPY RSI30 altından hacimli dönüş, GC RSI40 altından toparlanma, BTC RSI>60 ve hacim>2 koşullarını izlemeye devam.",
- "sonraki_tura_mesaj": "XLV stop 185.08 altı 15dk kapanış veya RSI45, hedef 187.50; Fed yarın, teyitsiz işlem yok.",
+ "notlar": "08.12 23:01 XLV 0.2116 adet @185.21, güncel 185.74, stop: 15dk kapanış <185.08 veya RSI45 altı, hedef 187.50 üstü. Fed yarın 22:00, teyitsiz işlem yok. SPY RSI30 altından hacimli dönüş, GC RSI40 altından toparlanma, BTC RSI>60 ve hacim>2 koşulları geçerli. XLC güçlü sektör olarak izlemeye alındı.",
+ "plan": "XLV: 15dk kapanış 185.08 altı veya RSI45 altı sat; 187.50 üstü hacimli sat. Fed kararı açıklanana kadar yeni işlem yok. Yarın 17:30 ABD açılışında XLV'yi değerlendir; Fed öncesi riski azaltmak için hedefe yaklaşırsa sat. SPY RSI30, GC RSI40, BTC RSI>60 ve hacim>2 sinyallerini izle.",
+ "sonraki_tura_mesaj": "XLV stop 185.08 altı 15dk kapanış veya RSI45 altı; hedef 187.50. Fed 22:00, karar öncesi teyitsiz işlem yok. BTC ancak RSI>60 ve hacim>2 olursa long.",
  "izleme_listesi": [
   "XLV",
   "SPY",
   "XLP",
   "GC=F",
   "SI=F",
-  "BTC-USD"
+  "BTC-USD",
+  "XLC"
  ],
- "son_yorum": "ABD endeksleri Fed toplantısı başlarken hafif toparlıyor ama VIX 21.56 ve 10 yıllık tahvil faizi %5 ile risk iştahı zayıf. XLV savunmacı sektörde düşük hacimle yatay seyrediyor; Fed kararı yarın olduğu için büyük pozisyon açmaya gerek yok.",
+ "son_yorum": "ABD hisseleri Fed öncesi toparlanıyor ancak hacim düşük; XLV savunmacı yapısıyla stop bölgesinden uzakta tutuluyor. BTC, altın ve SPY'da beklediğim kurulumlar oluşmadı, düşük hacimli harekette komisyon ödemek anlamsız.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-08 23:01 (istediğin: 2026-12-08 23:01; en az 30 dakika sonrası olmalı)"
+  "Sonraki kontrol: 2026-12-09 17:30"
  ]
 }

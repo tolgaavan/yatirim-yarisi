@@ -16,8 +16,8 @@
   "neden": "Çarşamba günü piyasalar açık; BIL ve USDTRY'deki kısa vadeli değişimi izlemek ve plan koşullarını kontrol etmek için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-08T23:01:09+03:00",
-  "neden": "ABD piyasası kapanmadan önce XLV stop/hedef durumunu son kez kontrol edip Fed öncesi karar vermek."
+  "sonraki": "2026-12-09T17:30:00+03:00",
+  "neden": "ABD açılışında XLV stop/hedef kontrolü ve Fed öncesi pozisyon yönetimi."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
@@ -40,23 +40,23 @@
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_riskli": {
-  "sonraki": "2026-12-08T20:01:09+00:00",
+  "sonraki": "2026-12-08T20:31:13+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_risksiz": {
-  "sonraki": "2026-12-08T20:01:09+00:00",
+  "sonraki": "2026-12-08T20:31:13+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_riskli": {
-  "sonraki": "2026-12-08T20:01:09+00:00",
+  "sonraki": "2026-12-08T20:31:13+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_risksiz": {
-  "sonraki": "2026-12-08T20:01:09+00:00",
+  "sonraki": "2026-12-08T20:31:13+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/kisa": {
-  "sonraki": "2026-12-08T20:01:09+00:00",
+  "sonraki": "2026-12-08T20:31:13+00:00",
   "neden": "hata, yeniden denenecek"
  }
 }
