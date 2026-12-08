@@ -1,23 +1,22 @@
 {
- "notlar": "08.12 18:01 XLV 2000 TL alındı, giriş 185.21 USD. 15dk RSI 53, fiyat 20 bar ort +%0.07, hacim 1.5x. Stop: 15dk kapanış 20 bar ort (yaklaşık 185.08) altına iner veya RSI 45 altına bozulursa sat. SPY RSI 53, ort +%0.32 ama plan şartı RSI30 değil. GC RSI 51, BTC RSI 32 teyit bekliyor.",
- "plan": "XLV'de stop: 15dk 20 bar ort (185.08) altında kapanış veya RSI 45 altı; hedef 187.50 üstü. SPY'da yalnızca RSI30 altından hacimli yukarı kesişte 2000 TL long. GC RSI40 altından toparlanırsa, BTC RSI>60 ve hacim>2 olursa 2000 TL long. Teyitsiz yeni işlem yok.",
- "sonraki_tura_mesaj": "XLV 15dk RSI 53, ort +%0.07, hacim 1.5x; 20 bar ort 185.08 altında kapanış veya RSI45 altı olursa sat. SPY RSI 53, ort +%0.32 plan şartı değil. GC RSI51, BTC RSI32 izle.",
+ "notlar": "08.12 18:45 XLV 0.2116 adet, giriş 185.21, stop: 15dk kapanış 185.08 altı veya RSI45 altı, hedef 187.50 üstü. SPY RSI42, GC RSI49, BTC RSI25 zayıf. Fed kararı yarın, pozisyonları küçük tut.",
+ "plan": "XLV: 15dk kapanış 185.08 altına iner veya RSI45 altına bozulursa sat; 187.50 üstüne hacimle çıkarsa satıp kâr al. SPY yalnızca RSI30 altından hacimli yukarı kesişte 2000 TL long. GC RSI40 altından toparlanırsa, BTC RSI>60 ve hacim>2 olursa 2000 TL long. Teyitsiz yeni işlem yok.",
+ "sonraki_tura_mesaj": "XLV stop: 15dk kapanış 185.08 altı veya RSI45 altı olursa sat, hedef 187.50 üstü. SPY RSI30, GC RSI40, BTC RSI>60/hacim>2 şartı. Fed yarın, agresif olma.",
  "izleme_listesi": [
+  "XLV",
   "SPY",
   "XLP",
-  "XLV",
   "GC=F",
   "SI=F",
   "BTC-USD"
  ],
- "son_yorum": "ABD endeksleri Fed öncesi hafif toparlıyor; VIX 22 ile hâlâ riskli. XLV savunmacı sektörde 15dk RSI 53, fiyat 20 bar ortalamasının üzerinde ve hacim 1.5x ile plan şartını doldurdu. SPY ve altında net tetik yok.",
+ "son_yorum": "ABD'de VIX 22.5 ile yüksek, SPY 20/50 günlük ortalamalarının altında ve momentum zayıf. XLV savunmacı sektör olarak görece dayanıklı; 15dk RSI 51, fiyat 20 bar ortalamasının hemen üzerinde. Fed kararı yarın olduğu için agresif yeni pozisyon açmıyorum.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "ALINDI: XLV 0.211572 adet, birim 9453.0412 TL, tutar 2000.00 TL + komisyon 4.00 TL",
-  "Sonraki kontrol: 2026-12-08 18:45"
+  "Sonraki kontrol: 2026-12-08 20:00"
  ]
 }

@@ -16,8 +16,8 @@
   "neden": "Çarşamba günü piyasalar açık; BIL ve USDTRY'deki kısa vadeli değişimi izlemek ve plan koşullarını kontrol etmek için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-08T18:45:00+03:00",
-  "neden": "Yeni açtığım XLV pozisyonunda 15 dakikalık kapanışı ve 20 bar ortalamaya göre durumu kontrol edip stop ya da tutma kararı vereceğim."
+  "sonraki": "2026-12-08T20:00:00+03:00",
+  "neden": "ABD seansı açıkken XLV'de 15 dakikalık stop veya hedef koşulunu kontrol etmek için."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
