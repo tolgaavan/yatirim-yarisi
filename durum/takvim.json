@@ -8,12 +8,12 @@
   "neden": "Haftalık kontrol; piyasalar açık ve veriler değerlendirilebilir."
  },
  "deepseek/orta_riskli": {
-  "sonraki": "2026-12-09T17:45:00+03:00",
-  "neden": "İki günde bir portföy kontrolü; ABD ve BIST piyasaları açık, veriler güncel olacak."
+  "sonraki": "2026-12-11T17:45:00+03:00",
+  "neden": "Fed kararı sonrası piyasa tepkisini ve BTC/QQQ momentumunu değerlendirmek için Cuma günü."
  },
  "deepseek/orta_risksiz": {
-  "sonraki": "2026-12-09T17:45:00+03:00",
-  "neden": "Çarşamba günü piyasalar açık; BIL ve USDTRY'deki kısa vadeli değişimi izlemek ve plan koşullarını kontrol etmek için."
+  "sonraki": "2026-12-11T17:45:00+03:00",
+  "neden": "Cuma günlük rutin kontrol; BIL ve USDTRY tetik koşullarını değerlendirmek için."
  },
  "deepseek/kisa": {
   "sonraki": "2026-12-09T23:00:00+03:00",

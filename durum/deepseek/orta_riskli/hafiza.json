@@ -1,7 +1,7 @@
 {
- "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. 07.12 BTC 200 TL alındı (RSI24, gün+0.54). Kalan: QQQ %36.6, USDTRY %33.5, THYAO %25.2, BTC %2.1, nakit %2.5. QQQ RSI43, 20g -2, 50g -7.4; THYAO RSI51, 20g -2.8, 50g +5.4; USDTRY RSI98 aşırı. NVDA RSI31, SMH RSI40 zayıf. Komisyon toplam 32.8 TL, işlemleri sınırlı tut.",
- "plan": "09.12 17:45: BTC RSI>50 veya -5% stop düşün; QQQ günlük -5% veya RSI<20 ise azalt; THYAO RSI80+ ise %30 sat; USDTRY 49 altı azalt, 51 üstü tut; NVDA RSI<25 veya toparlanma sinyali gelirse SMH/NVDA al. Aksi halde bekle.",
- "sonraki_tura_mesaj": "09.12 17:45: BTC RSI>50 veya -5% değerlendir; QQQ -5%/RSI<20; THYAO RSI80+; USDTRY 49 altı; NVDA RSI<25 kontrol. META/MSFT gücü devam ediyor mu?",
+ "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. 07.12 BTC 200 TL alındı (RSI24). Kalan: QQQ %36.6, USDTRY %33.5, THYAO %25.2, BTC %2.1, nakit %2.5. QQQ RSI45, 20g -0.8, 50g -6.1; THYAO RSI50, 20g -2.9, 50g +4.9; USDTRY RSI98 aşırı. NVDA RSI33, SMH RSI42 zayıf. Fed bugün, VIX 21.9 yüksek. Komisyon toplam 32.8 TL, işlemleri sınırlı tut.",
+ "plan": "11.12 Cuma: Fed sonrası QQQ günlük -5% veya RSI<20 ise azalt; BTC RSI>50 veya -5% stop düşün; USDTRY 49 altı azalt, 51 üstü tut; THYAO RSI80+ ise sat; NVDA RSI<25 veya toparlanma sinyali gelirse SMH/NVDA al. Diğer fırsatlar: MU, ASELS.",
+ "sonraki_tura_mesaj": "Fed kararı sonrası QQQ'yu değerlendir; BTC RSI>50 veya -5% stop; USDTRY 49 altı, 51 üstü; THYAO RSI80+; NVDA 10-Q ve RSI; MU/ASELS fırsatlarını incele.",
  "izleme_listesi": [
   "NVDA",
   "SMH",
@@ -9,18 +9,18 @@
   "AAPL",
   "XLP",
   "GC=F",
-  "BTC-USD",
   "ETH-USD",
-  "TCELL.IS"
+  "TCELL.IS",
+  "MU",
+  "ASELS.IS"
  ],
- "son_yorum": "BIST %2 düşüşle zayıf; ABD'de VIX 22 ve 10 yıllık tahvil faizi %5 ile riskli varlıklar baskılı, ancak META ve MSFT güçlü ayrışıyor. USDTRY 51 üstünde aşırı alım bölgesinde, TL değer kaybı sürüyor. BTC haftalık %21 düşüş sonrası RSI 24 ile aşırı satımda, gün içi hafif toparlanma var.",
+ "son_yorum": "ABD'de Fed faiz kararı beklenirken VIX 21.9 yüksek, teknoloji hisseleri toparlanma çabasında ama belirsizlik sürüyor. Türkiye'de dolar 51'in üzerinde güçlü, TCMB öncesi enflasyon endişeleri var; BIST ise gün içinde toparlandı.",
  "kurgu": {
   "metin": "Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "ALINDI: BTC-USD 8.40255e-05 adet, birim 2380228.9830 TL, tutar 200.00 TL + komisyon 0.40 TL",
-  "Sonraki kontrol: 2026-12-09 17:45"
+  "Sonraki kontrol: 2026-12-11 17:45"
  ]
 }
