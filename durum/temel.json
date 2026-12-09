@@ -517,6 +517,20 @@
 "tur": "EQUITY"
 }
 },
+"XLC": {
+"tarih": "2026-12-09",
+"v": {
+"ad": "State Street Communication Serv",
+"fk": 17.8,
+"fk_tur": "son 12 ay",
+"para_birimi": "USD",
+"pddd": null,
+"piyasa_degeri": 22505758720,
+"sektor": null,
+"temettu_%": 1.26,
+"tur": "ETF"
+}
+},
 "XLE": {
 "tarih": "2026-11-20",
 "v": {

@@ -1,12 +1,6 @@
 {
  "baslangic": "2026-11-12T20:38:12+00:00",
- "nakit_tl": 7736.13233027869,
- "pozisyonlar": {
-  "XLV": {
-   "adet": 0.21157212358830516,
-   "maliyet_tl": 2004.0,
-   "son_fiyat_tl": 9449.092928260681
-  }
- },
- "odenen_komisyon_tl": 79.63152771598936
+ "nakit_tl": 9720.700912342392,
+ "pozisyonlar": {},
+ "odenen_komisyon_tl": 83.60861906281042
 }
