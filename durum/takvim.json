@@ -16,8 +16,8 @@
   "neden": "Cuma günlük rutin kontrol; BIL ve USDTRY tetik koşullarını değerlendirmek için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-09T23:00:00+03:00",
-  "neden": "Fed kararı ve Powell sonrası ilk 30 dakikalık tepkinin görülmesi, olası sinyal teyidi için."
+  "sonraki": "2026-12-10T17:30:00+03:00",
+  "neden": "ABD piyasası açılışında Fed sonrası ilk fiyat oluşumunu ve hacim teyidini görmek için."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
@@ -40,23 +40,23 @@
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_riskli": {
-  "sonraki": "2026-12-09T20:00:59+00:00",
+  "sonraki": "2026-12-09T20:31:15+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_risksiz": {
-  "sonraki": "2026-12-09T20:00:59+00:00",
+  "sonraki": "2026-12-09T20:31:15+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_riskli": {
-  "sonraki": "2026-12-09T20:00:59+00:00",
+  "sonraki": "2026-12-09T20:31:15+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_risksiz": {
-  "sonraki": "2026-12-09T20:00:59+00:00",
+  "sonraki": "2026-12-09T20:31:15+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/kisa": {
-  "sonraki": "2026-12-09T20:00:59+00:00",
+  "sonraki": "2026-12-09T20:31:15+00:00",
   "neden": "hata, yeniden denenecek"
  }
 }

@@ -1,7 +1,7 @@
 {
- "notlar": "09.12 17:31 XLV satıldı (stop: 15dk kapanış 184.04 < 185.08 ve RSI 32). Nakitte bekle. Fed 22:00, öncesi işlem yok. İzlenecek sinyaller: SPY RSI30 altından hacimli dönüş, GC RSI40 altı toparlanma, BTC RSI>60 ve hacim>2. XLC güçlü sektör, XLP savunmacı. Disiplin: teyitsiz işlem yok.",
- "plan": "Fed sonrası 23:00'te değerlendir: yalnızca net sinyal ve hacim teyidiyle en fazla 1-2 pozisyon aç. SPY 30dk kapanış RSI30 altı dönüş, GC RSI40 altı toparlanma, BTC RSI>60 ve hacim>2; sinyal yoksa nakitte kal. Komisyonu düşün, sık al-sat yapma.",
- "sonraki_tura_mesaj": "XLV satıldı, nakittesin. Fed 22:00, sinyalsiz işlem yok. 23:00'te sinyalleri kontrol et.",
+ "notlar": "09.12 23:01 Fed 25bp artırdı, 2027'de iki artış sinyali verdi; SPY -0.61%, VIX 21.97. Nakitteyim, toplam değer 9720.70 TL (-2.79%). Plan: SPY 15dk kapanış RSI<30 ve hacim teyidiyle dönüş, GC RSI<40 ve hacim teyidiyle toparlanma, BTC RSI>60 ve hacim>2; bu sinyaller yoksa girmem. Önceki işlemlerden çıkarım: teyitsiz erken girişler (SPY -24, XLV -19) zarar getirdi; komisyonlar 83.61 TL. Disiplin: en fazla 1-2 pozisyon, sinyalsiz işlem yok.",
+ "plan": "10.12 17:30 ABD açılışında değerlendir. SPY 15dk RSI<30 + hacim>1.5x dönüş al; GC=F 15dk RSI<40 + hacim>2x toparlanma al; BTC-USD 15dk RSI>60 + hacim>2x al. Fed sonrası piyasa sindirene kadar agresif olma; sinyal yoksa nakitte kal.",
+ "sonraki_tura_mesaj": "Fed şahin; nakittesin. ABD açılışında SPY/GC/BTC sinyallerini kontrol et, teyitsiz işlem yapma.",
  "izleme_listesi": [
   "SPY",
   "XLP",
@@ -10,14 +10,13 @@
   "SI=F",
   "BTC-USD"
  ],
- "son_yorum": "ABD endeksleri Fed öncesi hafif ekside, VIX 21.8 yüksek; XLV 15dk kapanış 184.04 ile stop altına indi ve RSI 32. BTC %5 artıda ama günlük RSI 33 ve hacim teyidi yok. Fed kararına kadar nakitte kalmak en temiz risk yönetimi.",
+ "son_yorum": "Fed 25 baz puan artırdı ve 2027'de iki artış daha sinyali verdi; S&P 500 -%0.61, VIX 21.97, risk iştahı zayıf. Altın sert dalgalandı (7.6x hacim) ama toparlayamadı, BTC +%5.33 ancak RSI hâlâ 33. İzlenecek hiçbir kurulumun teyidi yok; komisyon ve fırsat maliyeti nedeniyle beklemek doğru.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "SATILDI: XLV 0.211572 adet (%100), birim 9398.9021 TL, eline geçen 1984.57 TL, kâr/zarar -19.43 TL",
-  "Sonraki kontrol: 2026-12-09 23:00"
+  "Sonraki kontrol: 2026-12-10 17:30"
  ]
 }
