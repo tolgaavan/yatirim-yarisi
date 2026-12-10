@@ -1,7 +1,7 @@
 {
- "notlar": "10.12 17:31 kontrol: SPY 15dk RSI 47/hacim 2.0x, GC 46/hacim 4.0x, BTC 59/hacim 0.7x; sinyal yok, nakitte kal. Toplam 9720.70 TL, komisyon 83.61 TL. Ders: teyitsiz erken giriş zarar getirdi; sinyalsiz işlem yok. Strateji: SPY RSI<30+hacim>1.5, GC RSI<40+hacim>2, BTC RSI>60+hacim>2 ile al; en fazla 1-2 pozisyon.",
- "plan": "ABD seansında SPY 15dk RSI<30 ve hacim>1.5x dönüş al; GC=F 15dk RSI<40 ve hacim>2x toparlanma al; BTC-USD 15dk RSI>60 ve hacim>2x al. Sinyal yoksa nakitte kal. Bir sonraki kontrolde 15dk RSI ve hacmi tekrar değerlendir.",
- "sonraki_tura_mesaj": "ABD açılışında sinyal yoktu: SPY RSI 47, GC RSI 46, BTC RSI 59/hacim 0.7. Teyitsiz işlem yapma; sinyaller oluşursa al.",
+ "notlar": "10.12 18:31 kontrol: SPY 15dk RSI 34 h1.1x, GC 42 h3.1x, BTC 33 h1.2x; sinyal yok. Nakitte kal. Toplam 9720.70 TL, komisyon 83.61 TL. Ders: dip avı yapma; sinyalsiz işlem yok. Strateji: SPY RSI<30+hacim>1.5, GC RSI<40+hacim>2, BTC RSI>60+hacim>2 ile al; en fazla 1-2 pozisyon.",
+ "plan": "ABD seansında SPY 15dk RSI<30 ve hacim>1.5x dönüş al; GC=F 15dk RSI<40 ve hacim>2x toparlanma al; BTC-USD 15dk RSI>60 ve hacim>2x al. Sinyal yoksa nakitte kal. Sonraki kontrol 19:30'da 15dk RSI ve hacmi tekrar değerlendir.",
+ "sonraki_tura_mesaj": "SPY 15dk RSI 34/hacim 1.1, GC 42/hacim 3.1, BTC 33/hacim 1.2; sinyal oluşmadan işlem yapma. Sinyal teyidi bekle.",
  "izleme_listesi": [
   "SPY",
   "GC=F",
@@ -9,13 +9,13 @@
   "XLP",
   "XLC"
  ],
- "son_yorum": "Fed faiz artışı sonrası risk iştahı zayıf: S&P 500 -%0.59, VIX 22.07, Dow -%1.12. ABD 10y tahvil faizi %4.95. BTC günlük -%3.65, altın -%0.19. Sinyaller oluşmadı, teyitsiz pozisyon açmıyorum.",
+ "son_yorum": "ABD'de CPI sonrası satış sürüyor; VIX 21.88, 10y faiz 4.949. SPY 15dk RSI 34/hacim 1.1, GC RSI 42/hacim 3.1, BTC RSI 33/hacim 1.2; planımdaki hiçbir teyit oluşmadığı için işlem yok.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-10 18:30"
+  "Sonraki kontrol: 2026-12-10 19:30"
  ]
 }
