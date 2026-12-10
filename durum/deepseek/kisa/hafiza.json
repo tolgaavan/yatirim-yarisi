@@ -1,22 +1,21 @@
 {
- "notlar": "09.12 23:01 Fed 25bp artırdı, 2027'de iki artış sinyali verdi; SPY -0.61%, VIX 21.97. Nakitteyim, toplam değer 9720.70 TL (-2.79%). Plan: SPY 15dk kapanış RSI<30 ve hacim teyidiyle dönüş, GC RSI<40 ve hacim teyidiyle toparlanma, BTC RSI>60 ve hacim>2; bu sinyaller yoksa girmem. Önceki işlemlerden çıkarım: teyitsiz erken girişler (SPY -24, XLV -19) zarar getirdi; komisyonlar 83.61 TL. Disiplin: en fazla 1-2 pozisyon, sinyalsiz işlem yok.",
- "plan": "10.12 17:30 ABD açılışında değerlendir. SPY 15dk RSI<30 + hacim>1.5x dönüş al; GC=F 15dk RSI<40 + hacim>2x toparlanma al; BTC-USD 15dk RSI>60 + hacim>2x al. Fed sonrası piyasa sindirene kadar agresif olma; sinyal yoksa nakitte kal.",
- "sonraki_tura_mesaj": "Fed şahin; nakittesin. ABD açılışında SPY/GC/BTC sinyallerini kontrol et, teyitsiz işlem yapma.",
+ "notlar": "10.12 17:31 kontrol: SPY 15dk RSI 47/hacim 2.0x, GC 46/hacim 4.0x, BTC 59/hacim 0.7x; sinyal yok, nakitte kal. Toplam 9720.70 TL, komisyon 83.61 TL. Ders: teyitsiz erken giriş zarar getirdi; sinyalsiz işlem yok. Strateji: SPY RSI<30+hacim>1.5, GC RSI<40+hacim>2, BTC RSI>60+hacim>2 ile al; en fazla 1-2 pozisyon.",
+ "plan": "ABD seansında SPY 15dk RSI<30 ve hacim>1.5x dönüş al; GC=F 15dk RSI<40 ve hacim>2x toparlanma al; BTC-USD 15dk RSI>60 ve hacim>2x al. Sinyal yoksa nakitte kal. Bir sonraki kontrolde 15dk RSI ve hacmi tekrar değerlendir.",
+ "sonraki_tura_mesaj": "ABD açılışında sinyal yoktu: SPY RSI 47, GC RSI 46, BTC RSI 59/hacim 0.7. Teyitsiz işlem yapma; sinyaller oluşursa al.",
  "izleme_listesi": [
   "SPY",
-  "XLP",
-  "XLC",
   "GC=F",
-  "SI=F",
-  "BTC-USD"
+  "BTC-USD",
+  "XLP",
+  "XLC"
  ],
- "son_yorum": "Fed 25 baz puan artırdı ve 2027'de iki artış daha sinyali verdi; S&P 500 -%0.61, VIX 21.97, risk iştahı zayıf. Altın sert dalgalandı (7.6x hacim) ama toparlayamadı, BTC +%5.33 ancak RSI hâlâ 33. İzlenecek hiçbir kurulumun teyidi yok; komisyon ve fırsat maliyeti nedeniyle beklemek doğru.",
+ "son_yorum": "Fed faiz artışı sonrası risk iştahı zayıf: S&P 500 -%0.59, VIX 22.07, Dow -%1.12. ABD 10y tahvil faizi %4.95. BTC günlük -%3.65, altın -%0.19. Sinyaller oluşmadı, teyitsiz pozisyon açmıyorum.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-10 17:30"
+  "Sonraki kontrol: 2026-12-10 18:30"
  ]
 }

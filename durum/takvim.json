@@ -16,8 +16,8 @@
   "neden": "Cuma günlük rutin kontrol; BIL ve USDTRY tetik koşullarını değerlendirmek için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-10T17:30:00+03:00",
-  "neden": "ABD piyasası açılışında Fed sonrası ilk fiyat oluşumunu ve hacim teyidini görmek için."
+  "sonraki": "2026-12-10T18:30:00+03:00",
+  "neden": "ABD açılışının ilk saatini ve planlı sinyal oluşumunu değerlendirmek."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
