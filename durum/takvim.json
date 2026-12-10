@@ -16,8 +16,8 @@
   "neden": "Cuma günlük rutin kontrol; BIL ve USDTRY tetik koşullarını değerlendirmek için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-10T20:30:00+03:00",
-  "neden": "ABD seansı açık; GC sinyalinin 15dk kapanışla teyidini görmek ve SPY/BTC'de olası sinyalleri değerlendirmek için."
+  "sonraki": "2026-12-10T22:30:00+03:00",
+  "neden": "ABD seansı devam ediyor; SPY aşırı satım tetiklenirse değerlendirilecek, oluşmazsa nakitte kalınacak."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
