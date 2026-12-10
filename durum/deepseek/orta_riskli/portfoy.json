@@ -15,12 +15,12 @@
   "THYAO.IS": {
    "adet": 7.77000777000777,
    "maliyet_tl": 2505.0,
-   "son_fiyat_tl": 316.0
+   "son_fiyat_tl": 316.75
   },
   "BTC-USD": {
    "adet": 8.402552923694514e-05,
    "maliyet_tl": 200.4,
-   "son_fiyat_tl": 2442831.0724643767
+   "son_fiyat_tl": 2460283.3343711793
   }
  },
  "odenen_komisyon_tl": 32.771203230748455
