@@ -1,15 +1,15 @@
 {
 "AAPL": {
-"tarih": "2026-12-09",
+"tarih": "2026-12-11",
 "v": {
 "ad": "Apple Inc.",
-"fk": 38.7,
+"fk": 38.0,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 45.65,
-"piyasa_degeri": 5116636168192,
+"pddd": 44.19,
+"piyasa_degeri": 4953221365760,
 "sektor": "Technology",
-"temettu_%": 0.31,
+"temettu_%": 0.32,
 "tur": "EQUITY"
 }
 },
@@ -279,6 +279,20 @@
 "tur": "EQUITY"
 }
 },
+"MU": {
+"tarih": "2026-12-11",
+"v": {
+"ad": "Micron Technology, Inc.",
+"fk": 9.9,
+"fk_tur": "son 12 ay",
+"para_birimi": "USD",
+"pddd": 6.0,
+"piyasa_degeri": 833160871936,
+"sektor": "Technology",
+"temettu_%": 0.08,
+"tur": "EQUITY"
+}
+},
 "NVDA": {
 "tarih": "2026-12-11",
 "v": {
@@ -434,16 +448,16 @@
 }
 },
 "TCELL.IS": {
-"tarih": "2026-12-09",
+"tarih": "2026-12-11",
 "v": {
 "ad": "TURKCELL",
-"fk": 7.6,
+"fk": 7.7,
 "fk_tur": "son 12 ay",
 "para_birimi": "TRY",
-"pddd": 0.49,
-"piyasa_degeri": 165083168768,
+"pddd": 0.5,
+"piyasa_degeri": 167259619328,
 "sektor": "Communication Services",
-"temettu_%": 4.91,
+"temettu_%": 5.07,
 "tur": "EQUITY"
 }
 },

@@ -84,10 +84,10 @@ Satışlar alışlardan önce yapılır. Türkçe yaz.
 
 -----
 
-ŞU AN: 09.12.2026 Çarşamba 17:45 (İstanbul saati). Portföyün başlangıcından bu yana 26 gün geçti.
+ŞU AN: 11.12.2026 Cuma 17:45 (İstanbul saati). Portföyün başlangıcından bu yana 28 gün geçti.
 
 === GEÇEN TURDAN KENDİNE MESAJ ===
-09.12 17:45: BTC RSI>50 veya -5% değerlendir; QQQ -5%/RSI<20; THYAO RSI80+; USDTRY 49 altı; NVDA RSI<25 kontrol. META/MSFT gücü devam ediyor mu?
+Fed kararı sonrası QQQ'yu değerlendir; BTC RSI>50 veya -5% stop; USDTRY 49 altı, 51 üstü; THYAO RSI80+; NVDA 10-Q ve RSI; MU/ASELS fırsatlarını incele.
 
 === BAŞLANGIÇ KURGUN ===
 Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.
@@ -97,28 +97,27 @@ Portföy 9,602 TL -> 9,638 TL (+0.37%).
 Bu hafta portföy 9,601.93 TL'den 9,637.54 TL'ye çıkarak %0.37 artıda kapandı; başlangıçtan bu yana -%3.62. Kıyaslara bakınca altın %4.12 kazanırken biz %0.37'de kaldık, bu riskli orta vade hedefim için yetersiz. Doğru olan, paniğe kapılmadan QQQ ve THYAO'yu korumaktı. Yanlışım, BTC'yi 162.70 TL'ye satıp 37.70 TL zarar etmekti; sıfırdan test gereği satmak yerine daha erken çıkmalıydım. Ayrıca XLP'yi satıp QQQ'ya geçişim teknoloji toparlanması teyidiyle oldu ama getirisi sınırlı kaldı. Gelecek hafta QQQ momentumunu, doların gücünü ve altının alternatif maliyetini izleyeceğim; komisyon ödemeden önce net tez oluşturacağım.
 
 === NOTLARIN ===
-Strateji: riskli 1 ay, zorunlu çeşitlilik tam. 07.12 BTC 200 TL alındı (RSI24, gün+0.54). Kalan: QQQ %36.6, USDTRY %33.5, THYAO %25.2, BTC %2.1, nakit %2.5. QQQ RSI43, 20g -2, 50g -7.4; THYAO RSI51, 20g -2.8, 50g +5.4; USDTRY RSI98 aşırı. NVDA RSI31, SMH RSI40 zayıf. Komisyon toplam 32.8 TL, işlemleri sınırlı tut.
+Strateji: riskli 1 ay, zorunlu çeşitlilik tam. 07.12 BTC 200 TL alındı (RSI24). Kalan: QQQ %36.6, USDTRY %33.5, THYAO %25.2, BTC %2.1, nakit %2.5. QQQ RSI45, 20g -0.8, 50g -6.1; THYAO RSI50, 20g -2.9, 50g +4.9; USDTRY RSI98 aşırı. NVDA RSI33, SMH RSI42 zayıf. Fed bugün, VIX 21.9 yüksek. Komisyon toplam 32.8 TL, işlemleri sınırlı tut.
 
 === PLANIN ===
-09.12 17:45: BTC RSI>50 veya -5% stop düşün; QQQ günlük -5% veya RSI<20 ise azalt; THYAO RSI80+ ise %30 sat; USDTRY 49 altı azalt, 51 üstü tut; NVDA RSI<25 veya toparlanma sinyali gelirse SMH/NVDA al. Aksi halde bekle.
+11.12 Cuma: Fed sonrası QQQ günlük -5% veya RSI<20 ise azalt; BTC RSI>50 veya -5% stop düşün; USDTRY 49 altı azalt, 51 üstü tut; THYAO RSI80+ ise sat; NVDA RSI<25 veya toparlanma sinyali gelirse SMH/NVDA al. Diğer fırsatlar: MU, ASELS.
 
 === GEÇEN TURUN SONUÇLARI ===
-ALINDI: BTC-USD 8.40255e-05 adet, birim 2380228.9830 TL, tutar 200.00 TL + komisyon 0.40 TL
-Sonraki kontrol: 2026-12-09 17:45
+Sonraki kontrol: 2026-12-11 17:45
 
 === PORTFÖY ===
-Toplam değer: 9,583.49 TL (başlangıç 10,000 TL, -4.17%)
+Toplam değer: 9,667.89 TL (başlangıç 10,000 TL, -3.32%)
 Nakit: 242.83 TL | Ödenen toplam komisyon: 32.77 TL
-- QQQ: 0.105818 adet, değer 3,524.75 TL, maliyet 3,627.24 TL, kâr/zarar -102.49 TL (-2.83%) | piyasası AÇIK
-- USDTRY=X: 62.6483 adet, değer 3,199.27 TL, maliyet 3,166.32 TL, kâr/zarar +32.95 TL (+1.04%) | piyasası AÇIK
-- THYAO.IS: 7.77001 adet, değer 2,400.93 TL, maliyet 2,505.00 TL, kâr/zarar -104.07 TL (-4.15%) | piyasası AÇIK
-- BTC-USD: 8.40255e-05 adet, değer 215.70 TL, maliyet 200.40 TL, kâr/zarar +15.30 TL (+7.64%) | piyasası AÇIK
+- QQQ: 0.105818 adet, değer 3,428.44 TL, maliyet 3,627.24 TL, kâr/zarar -198.80 TL (-5.48%) | piyasası AÇIK
+- USDTRY=X: 62.6483 adet, değer 3,207.86 TL, maliyet 3,166.32 TL, kâr/zarar +41.54 TL (+1.31%) | piyasası AÇIK
+- THYAO.IS: 7.77001 adet, değer 2,591.30 TL, maliyet 2,505.00 TL, kâr/zarar +86.30 TL (+3.45%) | piyasası AÇIK
+- BTC-USD: 8.40255e-05 adet, değer 197.46 TL, maliyet 200.40 TL, kâr/zarar -2.94 TL (-1.47%) | piyasası AÇIK
 
 === ZORUNLU ÇEŞİTLİLİK ===
 Tamam: üç grup da var.
 
 === PORTFÖY DEĞERİ GEÇMİŞİ ===
-12.11 23:38=9,990, 13.11 17:01=9,998, 16.11 17:31=9,872, 18.11 17:45=9,776, 20.11 17:45=9,677, 23.11 17:45=9,696, 25.11 17:45=9,435, 27.11 17:46=9,539, 30.11 17:45=9,643, 02.12 17:45=9,683, 04.12 17:45=9,658, 07.12 17:45=9,534
+13.11 17:01=9,998, 16.11 17:31=9,872, 18.11 17:45=9,776, 20.11 17:45=9,677, 23.11 17:45=9,696, 25.11 17:45=9,435, 27.11 17:46=9,539, 30.11 17:45=9,643, 02.12 17:45=9,683, 04.12 17:45=9,658, 07.12 17:45=9,534, 09.12 17:45=9,583
 
 === SON İŞLEMLERİN ===
 20.11 17:45 ALINDI: USDTRY=X 22.9377 adet, birim 50.5717 TL, tutar 1160.00 TL + komisyon 2.32 TL
@@ -131,127 +130,139 @@ Tamam: üç grup da var.
 07.12 17:45 ALINDI: BTC-USD 8.40255e-05 adet, birim 2380228.9830 TL, tutar 200.00 TL + komisyon 0.40 TL
 
 === ENDEKSLER (açık piyasalar) ===
-XU100.IS: 10789.7900 TRY | gün +1.17% hafta -2.86% ay -7.48% 3ay -25.04%
-XU030.IS: 13593.4502 TRY | gün +1.33% hafta -2.63% ay -6.94% 3ay -20.48%
-^GSPC: 7276.5400 puan | gün +0.27% hafta -1.69% ay -3.62% 3ay -4.15% | yalnızca bilgi, alınamaz
-^IXIC: 24070.7793 puan | gün +0.19% hafta -2.50% ay -4.68% 3ay -7.71% | yalnızca bilgi, alınamaz
-^DJI: 50888.0117 puan | gün +0.29% hafta -0.72% ay -2.87% 3ay -2.26% | yalnızca bilgi, alınamaz
-^VIX: 21.8900 puan (oynaklık endeksi) | gün +0.27% hafta +19.10% ay +12.49% 3ay +38.19% | yalnızca bilgi, alınamaz
-^TNX: 4.9750 % (ABD 10 yıllık tahvil faizi) | gün -0.58% hafta -1.99% ay +2.28% 3ay +0.63% | yalnızca bilgi, alınamaz
+XU100.IS: 10761.8896 TRY | gün -0.72% hafta -1.47% ay -8.88% 3ay -24.40%
+XU030.IS: 13571.5400 TRY | gün -0.60% hafta -1.08% ay -8.40% 3ay -20.22%
+^GSPC: 7037.2500 puan | gün -0.13% hafta -3.56% ay -7.64% 3ay -7.65% | yalnızca bilgi, alınamaz
+^IXIC: 23303.4590 puan | gün -0.13% hafta -3.65% ay -8.49% 3ay -11.01% | yalnızca bilgi, alınamaz
+^DJI: 49094.4688 puan | gün -0.11% hafta -3.28% ay -6.46% 3ay -6.35% | yalnızca bilgi, alınamaz
+^VIX: 26.0600 puan (oynaklık endeksi) | gün -0.65% hafta +20.26% ay +39.36% 3ay +51.51% | yalnızca bilgi, alınamaz
+^TNX: 4.8750 % (ABD 10 yıllık tahvil faizi) | gün -1.10% hafta -2.93% ay -2.46% 3ay -1.73% | yalnızca bilgi, alınamaz
 
 === EMTIA (açık piyasalar) ===
-GC=F: 3813.1001 USD (= 194723.9660 TL) | gün +0.42% hafta +3.63% ay -7.33% 3ay -13.48%
-SI=F: 46.1500 USD (= 2356.7468 TL) | gün +2.73% hafta +4.32% ay -12.20% 3ay -28.21%
-CL=F: 83.0700 USD (= 4242.1440 TL) | gün +0.95% hafta -4.51% ay -4.35% 3ay -18.94%
-HG=F: 5.6665 USD (= 289.3717 TL) | gün +2.98% hafta +1.39% ay -10.46% 3ay -12.38%
+GC=F: 3740.8999 USD (= 191549.7896 TL) | gün -0.13% hafta -1.12% ay -6.49% 3ay -14.04%
+SI=F: 43.4750 USD (= 2226.1025 TL) | gün -0.97% hafta -4.83% ay -16.20% 3ay -31.55%
+CL=F: 76.9200 USD (= 3938.6270 TL) | gün -6.09% hafta -7.49% ay -11.11% 3ay -24.13%
+HG=F: 5.4775 USD (= 280.4710 TL) | gün +0.05% hafta -1.80% ay -12.70% 3ay -13.47%
 
 === DÖVIZ (açık piyasalar) ===
-USDTRY=X: 51.0671 TRY | gün +0.10% hafta +0.42% ay +1.70% 3ay +5.09%
-EURTRY=X: 55.6016 TRY | gün +0.22% hafta +0.60% ay -1.32% 3ay -1.42%
-EURUSD=X: 1.0883 USD (= 55.5742 TL) | gün +0.10% hafta +0.22% ay -3.03% 3ay -6.27%
+USDTRY=X: 51.2042 TRY | gün +0.40% hafta +0.43% ay +1.89% 3ay +5.31%
+EURTRY=X: 55.3323 TRY | gün -0.64% hafta +0.34% ay -0.96% 3ay -1.47%
+EURUSD=X: 1.0801 USD (= 55.3081 TL) | gün -0.83% hafta -0.11% ay -2.65% 3ay -6.47%
 
 === KRIPTO (açık piyasalar) ===
-BTC-USD: 50269.3398 USD (= 2567109.4311 TL) | gün +6.28% hafta +10.83% ay -20.19% 3ay -39.64%
-ETH-USD: 1511.6700 USD (= 77196.6061 TL) | gün +5.80% hafta +7.03% ay -14.82% 3ay -41.26%
-SOL-USD: 62.6800 USD (= 3200.8859 TL) | gün +5.08% hafta +8.85% ay -14.86% 3ay -46.07%
-BNB-USD: 463.3200 USD (= 23660.4094 TL) | gün +3.88% hafta +8.03% ay -20.46% 3ay -40.01%
-XRP-USD: 0.8210 USD (= 41.9261 TL) | gün +4.06% hafta +11.82% ay -15.24% 3ay -42.23%
+BTC-USD: 45895.1211 USD (= 2350022.9937 TL) | gün -2.09% hafta -1.11% ay -21.95% 3ay -44.40%
+ETH-USD: 1419.3000 USD (= 72674.1246 TL) | gün -1.99% hafta -0.84% ay -12.36% 3ay -42.90%
+SOL-USD: 56.2000 USD (= 2877.6761 TL) | gün -2.90% hafta -8.24% ay -18.25% 3ay -48.51%
+BNB-USD: 435.2500 USD (= 22286.6284 TL) | gün -1.13% hafta -5.11% ay -19.25% 3ay -41.35%
+XRP-USD: 0.7622 USD (= 39.0278 TL) | gün -2.34% hafta -1.02% ay -16.21% 3ay -45.38%
 
 === PORTFÖYÜN VE İZLEME LİSTEN (açık piyasalar) ===
-QQQ: 652.2725 USD (= 33309.6664 TL) | gün +0.39% hafta -2.10% ay -3.99% 3ay -7.96%
-THYAO.IS: 309.0000 TRY | gün -0.24% hafta -2.60% ay -1.51% 3ay +3.26%
-NVDA: 132.2299 USD (= 6752.5978 TL) | gün +1.82% hafta -12.85% ay -25.99% 3ay -39.44%
-SMH: 429.8500 USD (= 21951.1935 TL) | gün +1.64% hafta -5.61% ay -11.81% 3ay -23.28%
-SPY: 726.4000 USD (= 37095.1431 TL) | gün +0.28% hafta -1.69% ay -3.49% 3ay -4.15%
-AAPL: 351.9700 USD (= 17974.0874 TL) | gün -0.59% hafta +0.29% ay +0.36% 3ay +7.78%
-XLP: 91.8000 USD (= 4687.9600 TL) | gün -0.20% hafta +0.14% ay +1.00% 3ay +10.48%
-TCELL.IS: 75.8500 TRY | gün -6.99% hafta -14.54% ay -22.40% 3ay -25.34%
+QQQ: 632.7500 USD (= 32399.4580 TL) | gün +0.02% hafta -3.31% ay -8.35% 3ay -10.78%
+THYAO.IS: 333.5000 TRY | gün +6.21% hafta +5.12% ay +4.55% 3ay +12.86%
+NVDA: 124.5326 USD (= 6376.5923 TL) | gün -0.83% hafta -10.29% ay -28.32% 3ay -40.97%
+SMH: 415.2100 USD (= 21260.4958 TL) | gün +0.42% hafta -5.80% ay -18.10% 3ay -23.32%
+SPY: 702.7800 USD (= 35985.2897 TL) | gün -0.10% hafta -3.47% ay -7.51% 3ay -7.64%
+AAPL: 340.8400 USD (= 17452.4396 TL) | gün -0.17% hafta -1.45% ay -4.16% 3ay +2.33%
+XLP: 90.6150 USD (= 4639.8685 TL) | gün +0.78% hafta -2.16% ay -0.91% 3ay +7.34%
+TCELL.IS: 76.8000 TRY | gün -2.66% hafta -9.86% ay -20.37% 3ay -25.00%
+MU: 733.8000 USD (= 37573.6419 TL) | gün +3.39% hafta +0.92% ay -9.55% 3ay -20.59%
+ASELS.IS: 348.7500 TRY | gün -0.36% hafta +3.87% ay +1.16% 3ay -6.38%
 
 === ANALİZ: PORTFÖYÜN VE İZLEME LİSTEN ===
 QQQ (Invesco QQQ Trust, Series 1)
-  teknik: RSI14 45 | 20 günlük ortalamaya göre -0.80% | 50 günlük ortalamaya göre -6.10% | 6 ay zirvesine -14.10%, dibine +7.20% | yıllık oynaklık %41
-  temel: F/K 24.4 (son 12 ay) | PD/DD 1.82 | fon büyüklüğü 462.4 mlr USD | temettü verimi %0.47
-  haber: [09.12 17:20] Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision (MT Newswires)
-  haber: [09.12 17:01] Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage) (Investor's Business Daily)
+  teknik: RSI14 40 | 20 günlük ortalamaya göre -3.20% | 50 günlük ortalamaya göre -8.40% | 6 ay zirvesine -16.70%, dibine +4.00% | yıllık oynaklık %42
+  temel: F/K 23.8 (son 12 ay) | PD/DD 1.77 | fon büyüklüğü 462.4 mlr USD | temettü verimi %0.47
+  haber: [11.12 17:15] Anthropic Stock At $116: Is The Index Buying Priced In? (Trefis)
+  haber: [11.12 17:06] Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall (MT Newswires)
 USDTRY=X
-  teknik: RSI14 98 | 20 günlük ortalamaya göre +0.90% | 50 günlük ortalamaya göre +2.10% | 6 ay zirvesine +0.00%, dibine +10.80% | yıllık oynaklık %1
+  teknik: RSI14 91 | 20 günlük ortalamaya göre +1.00% | 50 günlük ortalamaya göre +2.20% | 6 ay zirvesine +0.00%, dibine +10.90% | yıllık oynaklık %1
 THYAO.IS (TURK HAVA YOLLARI, Industrials)
-  teknik: RSI14 50 | 20 günlük ortalamaya göre -2.90% | 50 günlük ortalamaya göre +4.90% | 6 ay zirvesine -11.30%, dibine +27.60% | yıllık oynaklık %19
-  temel: F/K 4.3 (ileriye dönük) | PD/DD 18.38 | piyasa değeri 425.1 mlr TRY
-  haber: [09.12 17:06] Yabancıların kasımda net alımını THY belirledi (Borsa Gundem)
-  haber: [09.12 15:02] THYAO, PGSUS ve TAVHL için hedef fiyatlar! %51'i aşan... (Hisse.net)
+  teknik: RSI14 68 | 20 günlük ortalamaya göre +4.90% | 50 günlük ortalamaya göre +12.90% | 6 ay zirvesine -4.20%, dibine +37.70% | yıllık oynaklık %20
+  temel: F/K 4.4 (ileriye dönük) | PD/DD 18.64 | piyasa değeri 430.9 mlr TRY
+  haber: [11.12 14:55] Petrol Yüzde 5 Düştü, THY ve Pegasus Hisseleri Fırladı (Paranın Yönü)
+  haber: [11.12 14:22] 12 dev hisse için fiyat beklentileri değişiyor; FROTO, THYAO, TOASO, ARCLK… (SuperHaber)
 BTC-USD
-  teknik: RSI14 34 | 20 günlük ortalamaya göre -10.50% | 50 günlük ortalamaya göre -25.80% | 6 ay zirvesine -42.00%, dibine +16.90% | yıllık oynaklık %74
-  haber: [09.12 17:42] Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market (Yahoo Finance)
-  haber: [09.12 12:17] Stock market today: Dow, S&P 500, Nasdaq hold steady ahead of Fed interest rate decision (Yahoo Finance)
+  teknik: RSI14 29 | 20 günlük ortalamaya göre -16.50% | 50 günlük ortalamaya göre -30.80% | 6 ay zirvesine -47.00%, dibine +6.70% | yıllık oynaklık %81
+  haber: [11.12 16:54] Fed, inflation uncertainties persist after brutal sell-off (Yahoo Finance Video)
+  haber: [11.12 17:14] Bitcoin Heads For Record Losing Streak (CryptoProwl)
 NVDA (NVIDIA Corporation, Technology)
-  teknik: RSI14 33 | 20 günlük ortalamaya göre -12.90% | 50 günlük ortalamaya göre -30.70% | 6 ay zirvesine -44.70%, dibine +5.30% | yıllık oynaklık %137
-  temel: F/K 13.9 (son 12 ay) | PD/DD 11.74 | piyasa değeri 3.1 trn USD | temettü verimi %0.76
-  haber: [09.12 16:00] Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report (Yahoo Finance)
-  haber: [09.12 17:09] What happens if Nvidia misses its SEC filing deadline? (Yahoo Finance Video)
+  teknik: RSI14 31 | 20 günlük ortalamaya göre -15.70% | 50 günlük ortalamaya göre -33.40% | 6 ay zirvesine -47.90%, dibine +0.00% | yıllık oynaklık %137
+  temel: F/K 13.2 (son 12 ay) | PD/DD 11.35 | piyasa değeri 3.0 trn USD | temettü verimi %0.77
+  haber: [11.12 12:18] Stock market today: Dow, S&P 500, Nasdaq waver as falling oil prices offset AI jitters (Yahoo Finance)
+  haber: [11.12 17:15] Nvidia stock slips as chip sector attempts to stabalize (Yahoo Finance)
 SMH (VanEck Semiconductor ETF)
-  teknik: RSI14 42 | 20 günlük ortalamaya göre -5.40% | 50 günlük ortalamaya göre -16.90% | 6 ay zirvesine -35.70%, dibine +7.40% | yıllık oynaklık %86
-  temel: F/K 22.8 (son 12 ay) | fon büyüklüğü 60.1 mlr USD | temettü verimi %0.25
-  haber: [08.12 18:20] Tech Stock Sell-Off: Here Are the 2 Best ETFs to Buy On the Dip (Motley Fool)
-  haber: [08.12 18:04] Largest semiconductor ETFs by market cap (Investing.com)
+  teknik: RSI14 40 | 20 günlük ortalamaya göre -7.20% | 50 günlük ortalamaya göre -18.60% | 6 ay zirvesine -37.90%, dibine +3.80% | yıllık oynaklık %86
+  temel: F/K 22.3 (son 12 ay) | fon büyüklüğü 60.1 mlr USD | temettü verimi %0.25
+  haber: [11.12 14:11] AI, Oil Views Undergird Wall Street Pre-Bell; Asia, Europe Down (MT Newswires)
+  haber: [10.12 20:28] Chipotle Stock Just Hit Its Highest Close Since January. Time to Take Profits? (24/7 Wall St.)
 SPY (State Street SPDR S&P 500 ETF T)
-  teknik: RSI14 45 | 20 günlük ortalamaya göre -0.80% | 50 günlük ortalamaya göre -3.40% | 6 ay zirvesine -6.80%, dibine +5.30% | yıllık oynaklık %27
-  temel: F/K 22.0 (son 12 ay) | PD/DD 1.69 | fon büyüklüğü 783.6 mlr USD | temettü verimi %1.03
-  haber: [09.12 17:20] Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision (MT Newswires)
-  haber: [09.12 16:48] Coca-Cola Has Quietly Outrun AI Chip Stocks. Buy, Sell or Hold Now? (24/7 Wall St.)
+  teknik: RSI14 36 | 20 günlük ortalamaya göre -3.40% | 50 günlük ortalamaya göre -6.30% | 6 ay zirvesine -9.80%, dibine +1.90% | yıllık oynaklık %28
+  temel: F/K 21.3 (son 12 ay) | PD/DD 1.64 | fon büyüklüğü 783.6 mlr USD | temettü verimi %1.03
+  haber: [11.12 17:06] Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall (MT Newswires)
+  haber: [11.12 17:05] Why The Fed Said No To Trump: In The Nixon Era, $1M In Stocks Fell To $532,000 After Inflation (Trefis)
 AAPL (Apple Inc., Technology)
-  teknik: RSI14 53 | 20 günlük ortalamaya göre +0.10% | 50 günlük ortalamaya göre +2.00% | 6 ay zirvesine -1.80%, dibine +27.90% | yıllık oynaklık %18
-  temel: F/K 38.7 (son 12 ay) | PD/DD 45.65 | piyasa değeri 5.1 trn USD | temettü verimi %0.31
-  haber: [09.12 17:33] Apple Stock Could Be Approaching a Major Turning Point. Here’s My Price Prediction (24/7 Wall St.)
-  haber: [09.12 17:27] 2 "Magnificent Seven" Stocks to Buy Hand Over Fist Heading Into 2027 (Motley Fool)
+  teknik: RSI14 42 | 20 günlük ortalamaya göre -2.90% | 50 günlük ortalamaya göre -1.40% | 6 ay zirvesine -4.90%, dibine +23.90% | yıllık oynaklık %19
+  temel: F/K 38.0 (son 12 ay) | PD/DD 44.19 | piyasa değeri 5.0 trn USD | temettü verimi %0.32
+  haber: [11.12 17:31] Billionaire Paul Marshall’s Marshall Wace Reported a $114 Billion 13F Portfolio, and Nvidia Is Its Largest Individual Stock (24/7 Wall St.)
+  haber: [11.12 17:03] SCHD vs. DGRO: Which of America’s Favorite Dividend ETFs Is the Better Buy for 2027? (24/7 Wall St.)
 XLP (State Street Consumer Staples S)
-  teknik: RSI14 55 | 20 günlük ortalamaya göre +0.30% | 50 günlük ortalamaya göre +3.90% | 6 ay zirvesine -0.90%, dibine +14.30% | yıllık oynaklık %14
-  temel: F/K 26.4 (son 12 ay) | PD/DD 1.35 | fon büyüklüğü 16.1 mlr USD | temettü verimi %2.41
-  haber: [08.12 23:44] Sector Update: Consumer Stocks Decline Late Afternoon (MT Newswires)
-  haber: [07.12 23:42] Sector Update: Consumer Stocks Decline Late Afternoon (MT Newswires)
+  teknik: RSI14 50 | 20 günlük ortalamaya göre -0.90% | 50 günlük ortalamaya göre +2.10% | 6 ay zirvesine -2.20%, dibine +12.80% | yıllık oynaklık %16
+  temel: F/K 25.8 (son 12 ay) | PD/DD 1.32 | fon büyüklüğü 16.1 mlr USD | temettü verimi %2.41
+  haber: [11.12 17:12] Sector Update: Consumer Stocks Advance Pre-Bell Friday (MT Newswires)
+  haber: [11.12 17:06] Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall (MT Newswires)
 GC=F
-  teknik: RSI14 50 | 20 günlük ortalamaya göre +1.70% | 50 günlük ortalamaya göre -3.80% | 6 ay zirvesine -18.80%, dibine +8.50% | yıllık oynaklık %34
-  haber: [09.12 16:45] Kirkland Lake Discoveries intersects new gold shoot at Mirado South (Proactive)
-  haber: [09.12 16:45] Kirkland Lake Discoveries intersects new gold shoot at Mirado South (Proactive)
+  teknik: RSI14 45 | 20 günlük ortalamaya göre +0.50% | 50 günlük ortalamaya göre -5.30% | 6 ay zirvesine -20.40%, dibine +6.40% | yıllık oynaklık %33
+  haber: [11.12 17:17] Nine Mile Metals reports high metal recoveries in first SGS testwork (Proactive)
+  haber: [11.12 17:17] Nine Mile Metals reports high metal recoveries in first SGS testwork (Proactive)
 ETH-USD
-  teknik: RSI14 37 | 20 günlük ortalamaya göre -5.90% | 50 günlük ortalamaya göre -22.50% | 6 ay zirvesine -45.60%, dibine +13.80% | yıllık oynaklık %66
-  haber: [09.12 17:04] Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs (BeInCrypto)
-  haber: [09.12 16:08] Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down (Stocktwits)
+  teknik: RSI14 32 | 20 günlük ortalamaya göre -10.50% | 50 günlük ortalamaya göre -25.70% | 6 ay zirvesine -48.90%, dibine +6.90% | yıllık oynaklık %66
+  haber: [11.12 17:27] Ethereum’s Glamsterdam Upgrade Set For Jan 26 (CryptoProwl)
+  haber: [11.12 16:29] Tether backs Ethena's digital dollar expansion (Yahoo Finance Video)
 TCELL.IS (TURKCELL, Communication Services)
-  teknik: RSI14 23 | 20 günlük ortalamaya göre -16.00% | 50 günlük ortalamaya göre -18.80% | 6 ay zirvesine -34.60%, dibine +0.00% | yıllık oynaklık %29
-  temel: F/K 7.6 (son 12 ay) | PD/DD 0.49 | piyasa değeri 165.1 mlr TRY | temettü verimi %4.91
-  haber: [09.12 16:45] BIST 30 Hisselerinde Karışık Seyir: ASELS Yükselişte, TCELL Satışta Öne Çıktı (Para Ajansı)
-  haber: [09.12 11:45] Turkcell yatırımcısına 4 TL nakit temettü ödedi hisse fiyatı değişti (Para Ajansı)
+  teknik: RSI14 29 | 20 günlük ortalamaya göre -13.20% | 50 günlük ortalamaya göre -17.10% | 6 ay zirvesine -33.80%, dibine +0.80% | yıllık oynaklık %38
+  temel: F/K 7.7 (son 12 ay) | PD/DD 0.5 | piyasa değeri 167.3 mlr TRY | temettü verimi %5.07
+  haber: [11.12 16:53] Turkcell (TCELL) Temettü Ödemesi: Tarih Ve Tutar Belli Oldu (Finans Hattı)
+  haber: [11.12 16:44] Turkcell (TCELL) yatırımcılarına temettü duyurusu (Rota Borsa)
+MU (Micron Technology, Inc., Technology)
+  teknik: RSI14 50 | 20 günlük ortalamaya göre +4.80% | 50 günlük ortalamaya göre -11.10% | 6 ay zirvesine -39.50%, dibine +23.40% | yıllık oynaklık %124
+  temel: F/K 9.9 (son 12 ay) | PD/DD 6.0 | piyasa değeri 833.2 mlr USD | temettü verimi %0.08
+  haber: [11.12 17:15] Nvidia stock slips as chip sector attempts to stabalize (Yahoo Finance)
+  haber: [11.12 16:47] Wall St set for flat open as chip stocks rebound; rate-hike worries linger (Reuters)
+ASELS.IS (ASELSAN, Industrials)
+  teknik: RSI14 57 | 20 günlük ortalamaya göre +4.30% | 50 günlük ortalamaya göre +2.10% | 6 ay zirvesine -15.10%, dibine +11.20% | yıllık oynaklık %38
+  temel: F/K 34.9 (son 12 ay) | PD/DD 4.76 | piyasa değeri 1.6 trn TRY | temettü verimi %0.12
+  haber: [11.12 11:38] BofA'dan Aselsan (ASELS) Için Hedef Fiyat: 625 TL (Finans Hattı)
+  haber: [11.12 11:30] Aselsan (ASELS) hisseleri 12 ay içinde bu fiyatı görebilir (Rota Borsa)
 
 === FIRSAT TABLOSU: günün öne çıkanları (açık piyasalar) ===
 Borsa İstanbul büyük hisseler:
-  günün en iyileri: ASELS.IS gün +4.75% hafta +4.12% ay +3.12% RSI 56; EREGL.IS gün +3.70% hafta +1.72% ay -5.23% RSI 48; ASTOR.IS gün +2.99% hafta -0.49% ay +2.93% RSI 50; KRDMD.IS gün +2.81% hafta -4.83% ay -6.85% RSI 41
-  günün en kötüleri: TCELL.IS gün -6.99% hafta -14.54% ay -22.40% RSI 23; TAVHL.IS gün -1.33% hafta -8.09% ay -7.78% RSI 43; EKGYO.IS gün -1.33% hafta -6.68% ay -19.48% RSI 26; FROTO.IS gün -1.25% hafta -8.35% ay -16.86% RSI 35
+  günün en iyileri: PGSUS.IS gün +6.69% hafta +6.20% ay +0.76% RSI 66; THYAO.IS gün +6.21% hafta +5.12% ay +4.55% RSI 68; TAVHL.IS gün +2.12% hafta +0.00% ay -4.15% RSI 52; EKGYO.IS gün +1.34% hafta -1.24% ay -19.40% RSI 32
+  günün en kötüleri: TUPRS.IS gün -4.14% hafta -4.85% ay -10.78% RSI 40; ENKAI.IS gün -4.02% hafta -6.46% ay -8.62% RSI 39; FROTO.IS gün -3.04% hafta -9.28% ay -17.38% RSI 30; PETKM.IS gün -2.73% hafta -3.52% ay -15.07% RSI 35
 ABD büyük şirketler:
-  günün en iyileri: MU gün +6.54% hafta -1.51% ay -3.34% RSI 47; ORCL gün +2.31% hafta -7.24% ay -17.00% RSI 39; NVDA gün +1.82% hafta -12.85% ay -25.99% RSI 33; INTC gün +1.56% hafta -7.08% ay -5.31% RSI 41
-  günün en kötüleri: MSFT gün -2.57% hafta -2.50% ay -14.77% RSI 38; TSLA gün -1.59% hafta -15.47% ay -5.07% RSI 41; CRM gün -0.88% hafta -5.51% ay -15.43% RSI 32; UNH gün -0.69% hafta -0.04% ay -9.69% RSI 44
+  günün en iyileri: MU gün +3.39% hafta +0.92% ay -9.55% RSI 50; AVGO gün +2.55% hafta +4.33% ay -4.15% RSI 52; META gün +2.33% hafta +6.20% ay +5.68% RSI 58; WMT gün +1.02% hafta -0.69% ay +0.18% RSI 50
+  günün en kötüleri: XOM gün -4.53% hafta -5.29% ay -7.80% RSI 32; PLTR gün -2.97% hafta -1.36% ay +1.80% RSI 50; GOOGL gün -2.54% hafta -7.12% ay -9.67% RSI 35; CRM gün -2.08% hafta -7.95% ay -23.90% RSI 25
 ABD sektör fonları:
-  günün en iyileri: SMH gün +1.64% hafta -5.61% ay -11.81% RSI 42; XLB gün +1.35% hafta +0.50% ay -2.12% RSI 52; XLI gün +0.95% hafta -1.47% ay -0.31% RSI 52; XLF gün +0.70% hafta -0.78% ay -2.11% RSI 51
-  günün en kötüleri: XLP gün -0.20% hafta +0.14% ay +1.00% RSI 55; XLRE gün -0.07% hafta +0.57% ay -1.34% RSI 55; XLV gün +0.01% hafta +0.70% ay -1.70% RSI 55; XLC gün +0.05% hafta +1.14% ay +4.16% RSI 61
+  günün en iyileri: XLY gün +1.04% hafta -3.67% ay -4.50% RSI 44; XLB gün +0.98% hafta -4.47% ay -5.24% RSI 44; XLP gün +0.78% hafta -2.16% ay -0.91% RSI 50; XLRE gün +0.58% hafta -1.67% ay -2.18% RSI 50
+  günün en kötüleri: XLE gün -4.22% hafta -5.93% ay -6.61% RSI 33; XLF gün -0.46% hafta -3.60% ay -7.18% RSI 36; XLK gün -0.23% hafta -4.33% ay -11.77% RSI 39; XLC gün +0.19% hafta +1.58% ay +1.05% RSI 55
 Kripto:
-  günün en iyileri: BTC-USD gün +6.28% hafta +10.83% ay -20.19% RSI 34; ETH-USD gün +5.80% hafta +7.03% ay -14.82% RSI 37; SOL-USD gün +5.08% hafta +8.85% ay -14.86% RSI 37; LTC-USD gün +4.36% hafta +8.57% ay -17.26% RSI 36
-  günün en kötüleri: DOT-USD gün +2.53% hafta +6.26% ay -25.18% RSI 28; ADA-USD gün +3.74% hafta +9.42% ay -12.61% RSI 37; BNB-USD gün +3.88% hafta +8.03% ay -20.46% RSI 32; DOGE-USD gün +3.89% hafta +7.62% ay -14.25% RSI 38
+  günün en iyileri: DOT-USD gün +2.41% hafta +4.29% ay -17.59% RSI 31; LTC-USD gün +2.33% hafta +6.16% ay -9.32% RSI 38; AVAX-USD gün -0.65% hafta -2.31% ay -14.83% RSI 32; ADA-USD gün -0.66% hafta -4.40% ay -13.69% RSI 30
+  günün en kötüleri: LINK-USD gün -3.20% hafta -8.15% ay -18.67% RSI 28; SOL-USD gün -2.90% hafta -8.24% ay -18.25% RSI 30; XRP-USD gün -2.34% hafta -1.02% ay -16.21% RSI 30; BTC-USD gün -2.09% hafta -1.11% ay -21.95% RSI 29
 
 === HABER BAŞLIKLARI ===
 ABD ve dünya piyasaları:
-  [09.12 14:00] Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day (Yahoo Finance)
-  [09.12 17:42] Bitcoin races back toward $50,000, with Strategy, Coinbase, and Robinhood leading the stock market (Yahoo Finance)
-  [09.12 12:17] Stock market today: Dow, S&P 500, Nasdaq hold steady ahead of Fed interest rate decision (Yahoo Finance)
-  [09.12 17:38] Wall St opens lower after tech recovery; Fed awaited (Reuters)
+  [11.12 16:54] Fed, inflation uncertainties persist after brutal sell-off (Yahoo Finance Video)
+  [11.12 14:00] The Fed just hiked into stocks' worst December start since 1980: Chart of the Day (Yahoo Finance)
+  [11.12 12:18] Stock market today: Dow, S&P 500, Nasdaq waver as falling oil prices offset AI jitters (Yahoo Finance)
+  [11.12 17:34] Wall St opens muted as chip recovery met with AI, rate-hike risks (Reuters)
 Borsa İstanbul:
-  [09.12 17:10] BIST 100 açılıştaki kayıplarını telafi ederek yükseldi (Afyon Star Haber)
-  [09.12 15:08] Borsa İstanbul güne düşüşle başladı: İletişim hisselerinde sert kayıp (EKOTÜRK)
-  [09.12 14:52] Piyasalarda gün ortası: Borsa ve altın yükseldi, petrol geriledi (EKOTÜRK)
-  [09.12 13:52] Borsa İstanbul’da yön değişti: BIST 100 yükselişe geçti (Referans Türk)
+  [11.12 16:16] BIST 100'ün ihracat liderleri: Kar, borç ve borsa getirileri (Borsa Gundem)
+  [11.12 15:18] Piyasalarda Sert Dalgalanma: Dolar ve Euro’da Yükseliş, Borsa’da Sert Düşüş! (afyonkenthaber.com.tr)
+  [11.12 15:07] BIST 100'de dalgalı seyir: Yabancı çıkışı sürerken piyasada yukarı yönlü iştah artıyor (Son Mühür Haber)
+  [11.12 14:31] BIST 100 günün ilk yarısında yüzde 1 değer kaybetti (Türkgün)
 Türkiye ekonomisi:
-  [09.12 16:47] İsviçre Merkez Bankası faiz artışına hazırlanıyor, gözler perşembe günkü kararda (Foreks.com)
-  [09.12 16:12] TCMB Faiz Kararı Öncesi ICBC: Ücret Artışları Enflasyonu Yükseltebilir (Banka Dünyası)
-  [09.12 15:39] Asgari Ücret Görüşmeleri Başlarken ICBC'den Kritik Analiz: Sıkı Para Politikası Uzayabilir (Para Analiz)
-  [09.12 15:20] Kanada Doları: BoC faizlerinin %3,25'e ulaşacağı görülüyor - Commerzbank (FXStreet)
+  [11.12 14:53] TCMB anketinde yıl sonu enflasyon beklentisi geriledi (EKOTÜRK)
+  [11.12 14:01] Merkez Bankası Aralık 2026 Anketi Açıklandı: Yıl Sonu Enflasyon Ve Dolar Beklentisi Belli Oldu (Son Havadis)
+  [11.12 12:55] Merkez Bankası Anketinde Dolar Tahmini Yükseldi! İşte 2027 Yılı Beklentileri (canlihaber.com)
+  [11.12 12:33] Merkez Bankası açıkladı: Dolar ne kadar olacak? (Gazete Pencere)
 
 Kararını JSON olarak ver.

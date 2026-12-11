@@ -1,26 +1,21 @@
 {
- "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. 07.12 BTC 200 TL alındı (RSI24). Kalan: QQQ %36.6, USDTRY %33.5, THYAO %25.2, BTC %2.1, nakit %2.5. QQQ RSI45, 20g -0.8, 50g -6.1; THYAO RSI50, 20g -2.9, 50g +4.9; USDTRY RSI98 aşırı. NVDA RSI33, SMH RSI42 zayıf. Fed bugün, VIX 21.9 yüksek. Komisyon toplam 32.8 TL, işlemleri sınırlı tut.",
- "plan": "11.12 Cuma: Fed sonrası QQQ günlük -5% veya RSI<20 ise azalt; BTC RSI>50 veya -5% stop düşün; USDTRY 49 altı azalt, 51 üstü tut; THYAO RSI80+ ise sat; NVDA RSI<25 veya toparlanma sinyali gelirse SMH/NVDA al. Diğer fırsatlar: MU, ASELS.",
- "sonraki_tura_mesaj": "Fed kararı sonrası QQQ'yu değerlendir; BTC RSI>50 veya -5% stop; USDTRY 49 altı, 51 üstü; THYAO RSI80+; NVDA 10-Q ve RSI; MU/ASELS fırsatlarını incele.",
+ "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. BTC satıldı, kayıp küçük. Kalan: QQQ %35.5, USDTRY %33.2, THYAO %26.8, nakit %4.5. QQQ RSI40, 20g -3.2, 50g -8.4; THYAO RSI68, 20g +4.9, 50g +12.9; USDTRY RSI91 aşırı. Fed şahin, VIX 26. Komisyon toplam 33.16 TL.",
+ "plan": "14.12 Pazartesi: QQQ 600 altı kapanır veya RSI<20 ise QQQ azalt; THYAO RSI80+ ise sat; USDTRY 49 altı azalt, 51 üstü tut; NVDA RSI<25 veya SMH toparlanırsa al; MU/ASELS fırsatlarını izle.",
+ "sonraki_tura_mesaj": "Fed şahin, QQQ 600 altına dikkat; THYAO petrol desteğiyle güçlü; BTC satıldı; USDTRY 51 üstü tut; NVDA/MU/ASELS sinyalleri izle.",
  "izleme_listesi": [
   "NVDA",
   "SMH",
-  "SPY",
-  "AAPL",
-  "XLP",
-  "GC=F",
-  "ETH-USD",
-  "TCELL.IS",
   "MU",
   "ASELS.IS"
  ],
- "son_yorum": "ABD'de Fed faiz kararı beklenirken VIX 21.9 yüksek, teknoloji hisseleri toparlanma çabasında ama belirsizlik sürüyor. Türkiye'de dolar 51'in üzerinde güçlü, TCMB öncesi enflasyon endişeleri var; BIST ise gün içinde toparlandı.",
+ "son_yorum": "Fed sonrası VIX 26 ile ABD borsaları baskı altında; QQQ RSI40 toparlanma göstermiyor. BIST'te THYAO petrol düşüşüyle güçlü, USDTRY 51 üzerinde ve aşırı alım. BTC zayıf seyrini sürdürüyor.",
  "kurgu": {
   "metin": "Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-11 17:45"
+  "SATILDI: BTC-USD 8.40255e-05 adet (%100), birim 2350022.9937 TL, eline geçen 197.07 TL, kâr/zarar -3.33 TL",
+  "Sonraki kontrol: 2026-12-14 17:45"
  ]
 }

@@ -1,19 +1,19 @@
 {
- "notlar": "09.12: BIL 91.47 USD, USDTRY 51.07, VIX 21.89. Portföy 10,137 TL (+%1.37). BIL günlük +%0.01; tetik yok. Sıfırdan test: nakit olsaydım yine BIL alırdım. USDTRY RSI 98 ile düzeltme riski sürüyor ancak BIL'den çıkıp dolara geçmek %0.4 komisyon maliyeti nedeniyle dezavantajlı. VIX 24 üzeri riskli varlığa girme kuralı korunuyor.",
- "plan": "11.12 Cuma 17:45'te kontrol et. BIL günlük %0.5 düşer veya USDTRY günlük %1.5+ değer kaybederse pozisyonu yeniden değerlendir; VIX 24'ün üzerine çıkarsa riskli varlığa dokunma. BIL ile USDTRY haftalık farkını izleyip iki hafta üst üste %0.25 aşarsa komisyon sonrası net avantaja göre USDTRY'ye geçişi düşün.",
- "sonraki_tura_mesaj": "BIL'de kal; VIX 21.89, USDTRY RSI 98. BIL günlük %0.5 düşer veya USDTRY %1.5+ düşerse değerlendir; VIX 24 üzeri riskli varlığa girme. USDTRY ile BIL haftalık farkı komisyon maliyetiyle karşılaştır.",
+ "notlar": "11.12: BIL 91.505 USD, USDTRY 51.2042, VIX 26.06. Portföy 10,168 TL (+%1.68). BIL günlük +%0.03, USDTRY +%0.40; tetik yok. Sıfırdan test: nakit olsaydım yine BIL alırdım; düşük oynaklık, USD cinsi getiri ve kur koruması sağlıyor. USDTRY RSI 91 ile düzeltme riski sürüyor ama geçiş için %0.4 komisyon ve faiz kaybı dezavantajlı. VIX 24 üzeri riskli varlığa girme kuralı geçerli.",
+ "plan": "14.12 Pazartesi 17:45'te kontrol. BIL günlük %0.5 düşer veya USDTRY günlük %1.5+ değer kaybederse pozisyonu yeniden değerlendir; VIX 24'ün üzerindeyken riskli varlığa dokunma. USDTRY-BIL farkını komisyon sonrası net avantaja göre izlemeye devam.",
+ "sonraki_tura_mesaj": "BIL'de kal; VIX 26.06, USDTRY RSI 91. BIL günlük %0.5 düşer veya USDTRY %1.5+ düşerse değerlendir; VIX>24 riskli varlığa girme. USDTRY ile BIL farkını komisyon maliyetiyle karşılaştır.",
  "izleme_listesi": [
   "BIL",
   "SGOV",
   "USDTRY=X"
  ],
- "son_yorum": "VIX 21.89 ile risk iştahı yatay; USDTRY 51.07 ile 6 ay zirvesinde ve RSI 98 ile aşırı alım bölgesinde. BIST günü +%1.17 toparlasa da 3 aylık kayıp -%25.04. Bitcoin %6.28 sıçrasa da oynaklık yüksek. Düşük riskli portföy için BIL hâlâ en uygun araç.",
+ "son_yorum": "VIX 26.06 ile risk iştahı zayıf, BIST günlük %0.72 ekside, S&P haftalık %3.56 kayıp. USDTRY 51.20 ile günlük %0.40 yükseldi, RSI 91 aşırı alım bölgesinde. BIL günlük %0.03 ile istikrarlı; düşük risk duruşu korunmalı.",
  "kurgu": {
   "metin": "TL nakitin faiz getirmediği ve enflasyon karşısında eridiği bir ortamda, düşük riskli portföy için sermayenin büyük kısmını ABD kısa vadeli Hazine ETF'i BIL'de tutarak dolar cinsi nakit getirisi ve kur koruması hedefliyorum. Oynak varlıklardan (hisse, kripto, emtia) kaçınıyorum; komisyon maliyetlerini ve oynaklığı minimize eden tek bir likit enstrüman seçiyorum.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-11 17:45"
+  "Sonraki kontrol: 2026-12-14 17:45"
  ]
 }
