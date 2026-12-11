@@ -16,8 +16,8 @@
   "neden": "Cuma günlük rutin kontrol; BIL ve USDTRY tetik koşullarını değerlendirmek için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-11T10:00:00+03:00",
-  "neden": "ABD seansının son yarım saatinde olası toparlanma sinyalini görmek için."
+  "sonraki": "2026-12-11T17:35:00+03:00",
+  "neden": "ABD borsası 17:30'da açılıyor; SPY'da aşırı satım tepkisi için şartları kontrol etmek."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",

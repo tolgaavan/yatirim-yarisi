@@ -1,21 +1,21 @@
 {
- "notlar": "10.12 22:31 SPY 15dk RSI34, hacim 0.5x, fiyat 15dk 20 ort altı; GC 3728. Nakitteyim. Kurallar: SPY alımı için RSI<30 + hacim>1.5 + fiyatın 15dk 20 ort üstüne çıkması; GC için 3775 üstü kapanış + RSI>40 gerekir. Dip avı yapma; en fazla 2 pozisyon.",
- "plan": "23:30 kontrol: SPY'da RSI<30, hacim>1.5 ve fiyat 15dk 20 ort üstüne çıkarsa 2000 TL al; aksi halde nakitte kal. GC için 3775 üstü 15dk kapanış + RSI>40 olmadan alım yok.",
- "sonraki_tura_mesaj": "SPY: RSI<30 + hacim>1.5 + 15dk 20 ort üstü; GC: 3775+ kapanış + RSI>40. Şartlar yoksa nakitte kal.",
+ "notlar": "11.12 10:01 Nakit 9,720.70 TL. SPY kapalı, GC 3688 (3775 şartı yok), BTC 46,759 RSI30. Kurallar: SPY alımı için 15dk RSI<30 + hacim>1.5 + fiyat 15dk 20 ort üstü; GC alımı için 3775 üstü 15dk kapanış + RSI>40. Dip avı yapma, en fazla 2 pozisyon, komisyonu boşa harcama.",
+ "plan": "17:35 kontrol: ABD açılışında SPY 15dk RSI<30, hacim>1.5 ve fiyat 15dk 20 ort üstü olursa 2000 TL al. GC için 3775 üstü kapanış + RSI>40 gerekir, aksi halde nakitte kal. BTC için ek kural yok, dokunma.",
+ "sonraki_tura_mesaj": "SPY açılışını izle: 15dk RSI<30 + hacim>1.5 + fiyat 15dk 20 ort üstüne çıkarsa 2000 TL al. GC için 3775 üstü kapanış + RSI>40 şartı aranacak. Şartlar tutmazsa nakitte kal.",
  "izleme_listesi": [
   "SPY",
   "GC=F",
+  "BTC-USD",
   "XLP",
-  "XLC",
-  "BTC-USD"
+  "XLC"
  ],
- "son_yorum": "ABD hisselerinde sert satış sürüyor; VIX 26'ya fırladı, SPY gün -%2.46, 15dk RSI 34 ve hacim normalin altında. SPY'da alım kurulumu gerçekleşmedi, altın ise 3728 ile 3775 teyit seviyesinin altında; nakitte kalmak disiplinli duruş.",
+ "son_yorum": "ABD piyasası kapalı; BIST düşüşle başladı. Emtia ve kriptoda satış baskısı sürüyor, TCMB faiz kararı ve ABD enflasyonu öncesi risk iştahı zayıf. Altın 3688, Bitcoin 46759; kısa vade alım kurallarımı hiçbiri sağlamıyor. Nakit durmak en rasyonel pozisyon.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-11 10:00 (istediğin: 2026-12-10 23:30; o gün için 5 kontrol sınırı doldu, ertesi gün sabaha alındı)"
+  "Sonraki kontrol: 2026-12-11 17:35"
  ]
 }
