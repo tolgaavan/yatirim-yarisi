@@ -22,54 +22,42 @@ Cevabını SADECE şu biçimde, geçerli tek bir JSON nesnesi olarak ver:
 -----
 
 PORTFÖY: Kısa vade · al-sat
-DÖNEM: 28.11 00:15 - 05.12 00:15 (İstanbul saati)
+DÖNEM: 05.12 00:15 - 12.12 00:15 (İstanbul saati)
 
 === GERÇEK SONUÇ (program hesapladı) ===
-Dönem başı değer: 9,759.31 TL
-Dönem sonu değer: 9,740.13 TL
-Değişim: -19.18 TL (-0.20%)
-Başlangıçtan bu yana: -2.60%
-Aynı dönemde kıyaslar (al ve bekle): BIST 100 -0.53%, S&P 500 +0.35%, Altın +4.12%, Bitcoin -19.06%, Dolar +0.45%
+Dönem başı değer: 9,740.13 TL
+Dönem sonu değer: 9,720.70 TL
+Değişim: -19.43 TL (-0.20%)
+Başlangıçtan bu yana: -2.79%
+Aynı dönemde kıyaslar (al ve bekle): BIST 100 -1.35%, S&P 500 -2.76%, Altın -1.28%, Bitcoin -2.60%, Dolar +0.43%
 Şu anki varlıklar: yok (tamamı nakit)
 
 === BAŞLANGIÇ KURGUN ===
 Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.
 
 === GEÇEN HAFTAKİ DEĞERLENDİRMEN ===
-Bu hafta nakitte kalma disiplinini çoğunlukla korudum; ancak BTC ve altında gördüğüm aşırı satım tepkisine erken güvenip iki küçük pozisyon açtım ve ikisi de stop olarak BTC -120.70 TL, altın -45.38 TL zarar yazdı. ARCLK'da üç koşul sağlanınca +22.68 TL kâr ettim ama net sonuç -143.39 TL (-1.45%) oldu; dönemi 9,759.31 TL'de kapattım. Aynı dönemde S&P 500 +5.97%, altın +4.64%, Bitcoin +3.11% getirdi; kaçan ralliler nedeniyle hem mutlak hem göreceli olarak geride kaldım. Doğru yaptığım, teyitli ARCLK işlemi ve stop disiplinini bozmamaktı. Yanlışım, BTC/altında düşük hacimli veya erken tepkiye pozisyon alıp stop yemek oldu. Gelecek hafta yalnızca hacim ve RSI teyidinin net olduğu kurulumlara gireceğim; S&P 500 ve altın gibi güçlü alternatifleri de izleme listesine alarak fırsat maliyetini azaltacağım.
+Bu hafta nakitte kalma disiplinini koruyarak yalnızca dört küçük işlem açtım: BTC'de -40.42 TL, altında +47.29 TL, SPY'da -24.15 TL ve gümüşte -1.90 TL ile dönemi -19.18 TL (-0.20%) zararla 9,740.13 TL'de kapattım. Aynı dönemde altın +4.12%, S&P 500 +0.35%, Dolar +0.45% getirirken BIST 100 -0.53%, Bitcoin -19.06% oldu. Doğru yaptığım, planlı teyitlere bağlı kalmak ve stop disiplinini bozmamaktı; yanlışım, BTC'de erken aşırı satım tepkisine ve SPY'da zayıf momentuma küçük de olsa pozisyon açıp stop yemek oldu, ayrıca altındaki güçlü yükselişin yalnızca küçük kısmını yakaladım. Gelecek hafta daha net trend ve hacim teyidi olmadan işlem yapmayacak, komisyonu boşa harcamadan S&P 500 ve altın gibi güçlü alternatiflerde fırsat maliyetini azaltmaya odaklanacağım.
 
-=== BU DÖNEMDEKİ TURLARIN (24 tur) ===
-30.11 10:01 — BTC alım şartı sağlanmadığı ve banka verisi henüz oluşmadığı için nakitte kalıyorum.
-30.11 11:01 — Nakitte kalıyorum; banka ve BTC için belirlediğim 15 dakikalık RSI/hacim teyidi oluşmadı, erken girişle komisyon ve stop riski almıyorum.
-30.11 12:01 — 12:00 kontrolünde banka 15dk RSI>60/hacim>1x ve BTC 15dk RSI>60/hacim>1x koşulları oluşmadığı için işlem yapmadım.
-30.11 14:01 — Alım şartları oluşmadığı için nakitte kalıyorum.
-30.11 16:01 — Teyit şartları oluşmadığı için (15dk RSI ve hacim yetersiz) nakitte kalındı.
-01.12 10:01 — BTC'de gün RSI<35, 15dk RSI>60 ve hacim 1.3x şartı oluştuğu için %20 pozisyon aldım.
-    ALINDI: BTC-USD 0.000650725 adet, birim 3073493.8033 TL, tutar 2000.00 TL + komisyon 4.00 TL | neden: Gün RSI<35, 15dk RSI>60 ve hacim 1.3x ile aşırı satım tepkisi kurulumu oluştu; GC=F hacim teyidi zayıf kaldığı için tercih etmedim.
-01.12 11:01 — BTC kârda ve 15dk RSI 75 sinyaline ulaşmadığı için pozisyonu koruyorum; banka hisselerinde tetikleyici koşullar oluşmadı, beklemedeyim.
-01.12 12:01 — BTC 15dk RSI 70, satış eşiği 75'e yakın ancak sinyal oluşmadı; banka alım koşulları da sağlanmadığı için plana bağlı kalıp işlemsiz bekliyorum.
-01.12 12:31 — BTC 15dk RSI 74 ve hacim 2x ile satış eşiğine yaklaştı; plan gereği RSI>75 veya stop 59250 olmadan satmayıp bekliyorum.
-01.12 13:01 — BTC'de stop veya RSI>75 tetiklenmedi, banka ve altın sinyali zayıf; plan gereği işlemsiz bekliyorum.
-02.12 10:01 — BTC stop/RSI şartı gerçekleşmedi; banka ve altın teyitleri de yetersiz olduğu için işlem yapmadan bekliyorum.
-02.12 12:01 — BTC stop/çıkış koşulu oluşmadı, BIST ve emtiada alım sinyali yok; beklemedeyim.
-02.12 14:01 — Plan şartları oluşmadı; BTC stop seviyesinin üzerinde olduğundan mevcut pozisyon korunuyor ve yeni alım yapılmıyor.
-02.12 18:01 — BTC'yi zayıf momentum ve sıfır testi nedeniyle satıp, plan şartları oluşan GC=F altına küçük pozisyon aldım; SPY'da hacim teyidi eksik olduğu için beklemede.
-    SATILDI: BTC-USD 0.000650725 adet (%100), birim 3023569.0527 TL, eline geçen 1963.58 TL, kâr/zarar -40.42 TL | neden: BTC momentumu zayıf ve sıfır testine uymuyor; en yakın alternatif GC=F altında RSI/hacim teyidi daha net olduğu için çıkıyorum.
-    ALINDI: GC=F 0.0106569 adet, birim 187671.9242 TL, tutar 2000.00 TL + komisyon 4.00 TL | neden: GC=F'te 15dk RSI 64 ve hacim 1.6 ile plan şartı oluştu, BTC'ye kıyasla momentum daha güçlü.
-02.12 20:01 — GC=F pozisyonu stop (3660 USD) ve hedef (3730/RSI>75) koşullarına ulaşmadığı, SPY ve BTC alım şartları da gerçekleşmediği için işlem yapmadan bekliyorum.
-03.12 10:01 — İşlem yapmadım; altın hedef/stop bölgesinde değil, yeni pozisyon için teyit şartı oluşmadı.
-03.12 18:01 — Altın 3730 hedefini aştığı için planlı kâr satışı yapıp nakite geçiyorum; yeni alım koşulları oluşmadı.
-    SATILDI: GC=F 0.0106569 adet (%100), birim 192870.3284 TL, eline geçen 2051.29 TL, kâr/zarar +47.29 TL | neden: Altın 3730 hedefini aştığı için kâr alıyorum; gümüşe geçmek yerine komisyon ve aşırı hareketten kaçınıyorum.
-03.12 21:01 — SPY'da kısa vadeli alım koşulu sağlandığı için 2000 TL ile SPY aldım; BTC ve gümüş koşulları henüz sağlanmadı.
-    ALINDI: SPY 0.0531364 adet, birim 37638.9901 TL, tutar 2000.00 TL + komisyon 4.00 TL | neden: SPY'da 15dk RSI 56 ve hacim 2.3 katı ile alım koşulu sağlandı; BTC düşüşte, gümüş hacim zayıf olduğu için SPY en iyi risk/getiri alternatifi.
-03.12 23:30 — SPY taşındı: RSI15dk 52 ve kâr koşulu oluşmadı, yeni pozisyon için alım sinyali yok.
-04.12 18:01 — SPY'ı stop seviyesinden satıp gümüşte teyitli momentum alımı yaptım.
-    SATILDI: SPY 0.0531364 adet (%100), birim 37334.4470 TL, eline geçen 1979.85 TL, kâr/zarar -24.15 TL | neden: SPY -%1 stop seviyesini aştı ve RSI15dk 28 ile zayıf, bu yüzden XLP gibi savunmacı alternatifi beklemek yerine riski kesiyorum.
-    ALINDI: SI=F 0.862584 adet, birim 2318.6153 TL, tutar 2000.00 TL + komisyon 4.00 TL | neden: Gümüş 15dk RSI 73 ve hacim 2.7x ile planımdaki alım sinyalini tetikledi, altın yerine gümüşü seçtim çünkü endüstriyel talep ve yükseliş momentumu daha güçlü.
-04.12 19:01 — Gümüşü aşırı alım kuralıma göre sattım, nakitte kalıp SPY aşırı satımının teyidini bekliyorum.
-    SATILDI: SI=F 0.862584 adet (%100), birim 2325.7041 TL, eline geçen 2002.10 TL, kâr/zarar -1.90 TL | neden: RSI 15dk 73 aşırı alım kuralıma uygun, alternatif olarak altın da aşırı alımda olduğu için nakite geçiyorum.
-04.12 20:01 — SPY 15dk RSI 41, BTC 15dk RSI 42 olduğundan planımdaki alım koşulları oluşmadı; komisyon yememek için nakitte kalıyorum.
-04.12 21:55 — Kurulum tetiklenmediği için nakitte kalmayı sürdürüyorum; SPY 15dk RSI 31 ama 20 bar ortalamasını kesmedi, BTC momentum koşulu yok.
-04.12 22:31 — Plan şartları oluşmadığı için yeni pozisyon açmadan nakitte kalıyorum.
+=== BU DÖNEMDEKİ TURLARIN (18 tur) ===
+07.12 18:01 — Teyit gelmediği için nakitte kaldım; SPY 15dk RSI 30'da ama 20 barlık ortalamayı henüz yukarı kesmedi.
+07.12 21:01 — Plan şartları oluşmadığı için nakitte bekliyorum; SPY'daki aşırı satımın toparlanma kesişini ve emtia/altın toparlanmasını izleyeceğim.
+07.12 23:01 — Teyitsiz işlem yapmadım; SPY zayıf, VIX yükseliyor, altın ve BTC'de hacim teyidi yok, nakitte bekliyorum.
+08.12 18:01 — Plan şartı XLV'de oluştuğu için 2000 TL ile XLV alıyorum; SPY'nin RSI30 şartı oluşmadığı için onun yerine XLV'yi seçiyorum.
+    ALINDI: XLV 0.211572 adet, birim 9453.0412 TL, tutar 2000.00 TL + komisyon 4.00 TL | neden: XLV 15dk RSI'sı 45-55 aralığında ve fiyat 20 bar ortalamanın üzerinde hacim teyidiyle plan şartını sağladığı için alıyorum; SPY'da aynı şart oluşmadığından alternatifi değil.
+08.12 18:45 — XLV'de stop tetiklenmedi, savunmacı pozisyonu koruyarak Fed öncesi temkinli bekleyişi sürdürüyorum.
+08.12 20:01 — XLV'de stop ve hedef tetiklenmedi; Fed öncesi yeni pozisyon almadan bekliyorum.
+08.12 22:31 — XLV stop 185.08 altı kırılmadığı ve hedef 187.50 uzağında olduğu için Fed öncesi temkinli bekleyişi sürdürüyorum.
+08.12 23:01 — XLV stop bölgesinde değil ve alternatiflerde planlı sinyal oluşmadı; Fed öncesi teyitsiz işlem yapmayıp bekliyorum.
+09.12 17:31 — XLV stop tetiklendi, satıp Fed öncesi nakite döndüm.
+    SATILDI: XLV 0.211572 adet (%100), birim 9398.9021 TL, eline geçen 1984.57 TL, kâr/zarar -19.43 TL | neden: XLV 15 dakikalık kapanışı 184.04 ile 185.08 stop altına ve RSI 32 ile 45 eşiğinin altına indi; sağlık sektörü zayıf, Fed öncesi riski azaltmak için nakite dönüyorum, alternatif XLP savunmacı ama sinyal yok.
+09.12 23:01 — Fed'in şahin sürprizi sonrası net teknik sinyal oluşmadığı için nakitte kaldım.
+10.12 17:31 — ABD açılışında SPY, GC ve BTC için planlı sinyaller oluşmadığından nakitte kaldım.
+10.12 18:31 — Sinyal yok: SPY RSI 34, GC RSI 42, BTC RSI 33; nakitte kalıp komisyonu boşa harcamadım.
+10.12 19:31 — Nakitte kalıyorum; GC=F hacimli ancak fiyat 15 dakikalık ortalamanın altında olduğu için teyitsiz alım yapmıyorum.
+10.12 20:31 — GC teyidi gelmedi, SPY henüz RSI<30 tetiklemedi; nakitte kalıp aşırı satım fırsatını izliyorum.
+10.12 22:31 — SPY ve altında alım koşulları oluşmadığı için nakitte kalmaya devam ediyorum.
+11.12 10:01 — Şartlar oluşmadığı için işlem yapmayıp nakitte kaldım; ABD açılışını bekleyeceğim.
+11.12 17:31 — SPY için planladığım üç şart birlikte oluşmadığı için alım yapmadan nakitte kalıyorum.
+11.12 18:01 — SPY şartlarının üçü de oluşmadı (fiyat 15dk 20 ort altı) ve GC 3775 üstü kapanmadı; Cuma akşamı risk almayıp nakitte kalıyorum.
 
 Haftalık değerlendirmeni JSON olarak ver.

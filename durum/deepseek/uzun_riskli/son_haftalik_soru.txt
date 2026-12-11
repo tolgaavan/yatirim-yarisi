@@ -22,25 +22,24 @@ Cevabını SADECE şu biçimde, geçerli tek bir JSON nesnesi olarak ver:
 -----
 
 PORTFÖY: Uzun vade · riskli
-DÖNEM: 28.11 00:15 - 05.12 00:15 (İstanbul saati)
+DÖNEM: 05.12 00:15 - 12.12 00:15 (İstanbul saati)
 
 === GERÇEK SONUÇ (program hesapladı) ===
-Dönem başı değer: 9,531.86 TL
-Dönem sonu değer: 9,550.91 TL
-Değişim: +19.05 TL (+0.20%)
-Başlangıçtan bu yana: -4.49%
-Aynı dönemde kıyaslar (al ve bekle): BIST 100 -0.53%, S&P 500 +0.35%, Altın +4.12%, Bitcoin -19.06%, Dolar +0.45%
+Dönem başı değer: 9,550.91 TL
+Dönem sonu değer: 9,656.12 TL
+Değişim: +105.21 TL (+1.10%)
+Başlangıçtan bu yana: -3.44%
+Aynı dönemde kıyaslar (al ve bekle): BIST 100 -1.35%, S&P 500 -2.76%, Altın -1.28%, Bitcoin -2.60%, Dolar +0.43%
 Şu anki varlıklar: QQQ, THYAO.IS, USDTRY=X
 
 === BAŞLANGIÇ KURGUN ===
 Portföyü TL değer kaybına karşı ABD hissesi, döviz ve BIST endeksiyle dengeli kurup kriptoyla riski artırıyorum. Enflasyon ve faiz indirimi beklentisi nedeniyle TL'de kalmak yerine USD cinsi varlıkları ağırlıklandırıyorum. BIST'te endeks fonu, ABD'de QQQ ile büyüme, BTC ile küçük oynaklık alıyorum. Disiplinli haftalık kontrolle komisyonu düşük tutacağım.
 
 === GEÇEN HAFTAKİ DEĞERLENDİRMEN ===
-Bu hafta pozisyonları koruyarak toparlanma teyidi bekledim; portföy 9,382.98 TL'den 9,531.86 TL'ye çıktı, +148.88 TL yani +%1.59 oldu, başlangıçtan bu yana ise -%4.68. Aynı dönemde S&P 500 +%5.97, altın +%4.64, Bitcoin +%3.11, dolar +%0.37 getirdi; BIST 100 ise -%1.36 ile geride kaldı. Doğrum, panik satışı yapmamak ve USDTRY tarafını korumak oldu; yanlışım ise geçen hafta söylediğim nakit/döviz ağırlığını artırma planını uygulamayıp güçlü küresel risk rallisinin gerisinde kalmamdı. QQQ ve XU030 net dönüş sinyali vermediği için beklemek makul görünse de fırsat maliyeti yarattı. Gelecek hafta ABD teknoloji hisselerindeki gücü, BIST'te dip teyidini ve doların yönünü izleyip zayıf kalanı tutmayarak döviz ağırlığını artırmayı netleştireceğim.
+Bu hafta portföy 9,531.86 TL'den 9,550.91 TL'ye çıktı; +19.05 TL yani +%0.20 getiri sağladım, başlangıçtan bu yana ise -%4.49'dayım. Kıyaslarda BIST 100 -%0.53, S&P 500 +%0.35, dolar +%0.45 oldu; altın +%4.12 ile çok öndeyken Bitcoin -%19.06 ile sert düştü. Hafta boyunca bekleme teyidi aradım, 04.12'de XU030'u 221.50 TL zararla satıp THYAO'ya geçtim; QQQ ve doları korudum. Doğrum, XU030'daki zayıflığı görüp THYAO'ya geçmek ve ABD/döviz ağırlığını korumak oldu; yanlışım, altın rallisini tamamen kaçırmak ve geçişi haftanın son gününe bırakarak fırsat maliyeti yaratmaktı. Gelecek hafta altın ve ABD teknolojisindeki gücü, BIST'te THYAO'nun 20/50 günlük ortalamalar üzerinde kalıp kalmadığını ve doların yönünü izleyeceğim; zayıf kalanı tutmayıp döviz/altın ağırlığını artıracağım.
 
 === BU DÖNEMDEKİ TURLARIN (1 tur) ===
-04.12 17:31 — Zayıf seyreden XU030'u tamamen satıp aynı tutarı döviz gelirli ve 20g/50g üzerindeki THYAO'ya geçirdim; QQQ ve doları koruyorum.
-    SATILDI: XU030.IS 0.239656 adet (%100), birim 13736.7197 TL, eline geçen 3285.50 TL, kâr/zarar -221.50 TL | neden: XU030 20g/50g altında ve banka ağırlıklı zayıf; THYAO döviz gelirli, 20g/50g üzerinde ve F/K 4.4 ile daha güçlü, alternatifi yerine THYAO'ya geçiyorum.
-    ALINDI: THYAO.IS 10.3226 adet, birim 317.7500 TL, tutar 3280.00 TL + komisyon 6.56 TL | neden: THYAO, XU030'a göre 20g/50g üzerinde ve 3 aylık performansı pozitif olduğu için Türk piyasası riskini daha güçlü hisseye taşıyorum; SPY/QQQ alternatifine gerek yok çünkü ABD riski zaten var.
+11.12 17:31 — QQQ'nun yarısını satıp Fed sonrası ABD teknolojisindeki zayıflıkta riski azalttım, TL nakitte kalarak USD 50 altına inmeden ekleme yapmıyorum.
+    SATILDI: QQQ 0.0434236 adet (%50), birim 32488.4899 TL, eline geçen 1407.95 TL, kâr/zarar -95.05 TL | neden: QQQ 20 günlük ortalamanın altında ve Nasdaq daha oynak; SPY de zayıf olduğundan yeni ABD alımı yapmayıp riski azaltıyorum.
 
 Haftalık değerlendirmeni JSON olarak ver.

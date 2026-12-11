@@ -22,14 +22,14 @@ Cevabını SADECE şu biçimde, geçerli tek bir JSON nesnesi olarak ver:
 -----
 
 PORTFÖY: Kısa vade · al-sat
-DÖNEM: 21.11 00:15 - 05.12 00:45 (İstanbul saati)
+DÖNEM: 21.11 00:15 - 12.12 00:15 (İstanbul saati)
 
 === GERÇEK SONUÇ (program hesapladı) ===
 Dönem başı değer: 9,797.95 TL
-Dönem sonu değer: 9,863.24 TL
-Değişim: +65.29 TL (+0.67%)
-Başlangıçtan bu yana: -1.37%
-Aynı dönemde kıyaslar (al ve bekle): BIST 100 -1.88%, S&P 500 +6.33%, Altın +9.15%, Bitcoin -17.00%, Dolar +0.81%
+Dönem sonu değer: 9,898.35 TL
+Değişim: +100.40 TL (+1.02%)
+Başlangıçtan bu yana: -1.02%
+Aynı dönemde kıyaslar (al ve bekle): BIST 100 -3.21%, S&P 500 +3.40%, Altın +7.56%, Bitcoin -18.72%, Dolar +1.25%
 Şu anki varlıklar: USDTRY=X
 
 === BAŞLANGIÇ KURGUN ===
