@@ -16,8 +16,8 @@
   "neden": "Pazartesi piyasalar açık ve haftalık kontrol ritmine uygun; tetikleyicileri izlemek için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-11T18:01:03+03:00",
-  "neden": "ABD seansı açıldıktan sonra SPY şartlarının üçünün birden oluşup oluşmadığını teyit etmek; oluşmazsa pozisyon açmadan bekle."
+  "sonraki": "2026-12-14T17:35:00+03:00",
+  "neden": "ABD seansı 17:30'da açılacak; açılış sonrası 15 dakikalık şartları değerlendirmek ve hafta sonu riskinden kaçınmak için."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
