@@ -1,11 +1,11 @@
 {
  "deepseek/uzun_riskli": {
-  "sonraki": "2026-12-11T17:30:00+03:00",
-  "neden": "Haftalık kontrol; BIST ve ABD piyasaları açık, kapanış öncesi verilerle karar almak için uygun zaman."
+  "sonraki": "2026-12-18T17:30:00+03:00",
+  "neden": "Haftalık kontrol; BIST ve ABD piyasalarının kesiştiği saatte zorunlu çeşitliliği ve yeni sinyalleri değerlendirmek uygun."
  },
  "deepseek/uzun_risksiz": {
-  "sonraki": "2026-12-11T17:30:00+03:00",
-  "neden": "Haftalık kontrol; piyasalar açık ve veriler değerlendirilebilir."
+  "sonraki": "2026-12-18T17:30:00+03:00",
+  "neden": "Haftalık cuma kontrolü; piyasalar açıkken verileri görmek."
  },
  "deepseek/orta_riskli": {
   "sonraki": "2026-12-11T17:45:00+03:00",
@@ -16,8 +16,8 @@
   "neden": "Cuma günlük rutin kontrol; BIL ve USDTRY tetik koşullarını değerlendirmek için."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-11T17:35:00+03:00",
-  "neden": "ABD borsası 17:30'da açılıyor; SPY'da aşırı satım tepkisi için şartları kontrol etmek."
+  "sonraki": "2026-12-11T18:01:03+03:00",
+  "neden": "ABD seansı açıldıktan sonra SPY şartlarının üçünün birden oluşup oluşmadığını teyit etmek; oluşmazsa pozisyon açmadan bekle."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",

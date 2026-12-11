@@ -74,123 +74,122 @@ Satışlar alışlardan önce yapılır. Türkçe yaz.
 
 -----
 
-ŞU AN: 04.12.2026 Cuma 17:31 (İstanbul saati). Portföyün başlangıcından bu yana 21 gün geçti.
+ŞU AN: 11.12.2026 Cuma 17:31 (İstanbul saati). Portföyün başlangıcından bu yana 28 gün geçti.
 
 === GEÇEN TURDAN KENDİNE MESAJ ===
-SGOV'da kal. USDTRY 50.78 yeni zirve, VIX 25.6. Komisyon yok; düşük risk korunuyor. Haftalık verileri kontrol et.
+SGOV'da kal. USDTRY 50.99, yeni zirve; VIX 25.6'dan 19.66'ya indi. Düşük risk korunuyor, komisyon ödenmedi. Haftalık verileri kontrol et.
 
 === BAŞLANGIÇ KURGUN ===
 Sermayeyi korumak önceliğim olduğu için 10 bin TL’nin tamamını düşük riskli, dolar cinsi ve kısa vadeli ABD Hazine bonosu taşıyan SGOV ETF’ine yatırdım. BIST hisseleri, altın, kripto ve uzun vadeli tahvillere göre çok daha düşük oynaklık sunar; TL nakit ise enflasyon karşısında faiz getirisi olmadan erir. Bu seçim, üç aylık vadede TL’nin olası değer kaybına karşı pasif bir korunma ve istikrarlı getiri hedefler.
 
-=== GEÇEN HAFTAKİ DEĞERLENDİRMEN (21.11 00:15 - 28.11 00:15) ===
-Portföy 10,054 TL -> 10,099 TL (+0.45%).
-Bu hafta SGOV pozisyonumu korudum, işlem yapmadım. Dönem sonu değer 10.053,55 TL'den 10.099,03 TL'ye çıktı; +45,48 TL (+%0,45) getiri sağladım. Aynı dönemde dolar +%0,37 olduğundan doların az üzerinde getiri elde ettim; BIST 100 -%1,36 düştü. Ancak S&P 500 +%5,97, altın +%4,64 ve Bitcoin +%3,11 yükseldiği için riskli varlıklara girmeyerek önemli fırsat getirisinden yararlanamadım. Doğru yaptığım şey, düşük riskli stratejiye sadık kalıp komisyon ödememek ve TL'nin değer kaybına karşı korunmayı sürdürmekti. Yanlışım, toparlanmanın bu kadar hızlı olabileceğini öngöremeyip yalnızca beklemede kalmaktı; ancak sermaye koruma önceliğim açısından bu kabul edilebilir bir fırsat maliyeti. Gelecek hafta ABD kısa vadeli faiz beklentileri, USD/TRY seyri ve risk iştahının sürdürülebilirliğini izleyeceğim; SGOV'u koruyacağım.
+=== GEÇEN HAFTAKİ DEĞERLENDİRMEN (28.11 00:15 - 05.12 00:15) ===
+Portföy 10,099 TL -> 10,120 TL (+0.20%).
+Bu hafta SGOV pozisyonumu korudum, işlem yapmadım. Dönem sonu değer 10.099,03 TL'den 10.119,65 TL'ye çıktı; +20,62 TL (+%0,20) getiri sağladım. Aynı dönemde dolar +%0,45 olduğundan doların altında kaldım; BIST 100 -%0,53 düştü, S&P 500 +%0,35 yükseldi. Altın +%4,12 ile açık ara öne geçti, Bitcoin -%19,06 düştü. Doğru yaptığım, düşük riskli stratejiye sadık kalıp komisyon ödememekti. Yanlışım, dolar kadar bile getiri sağlayamamak; ancak SGOV'un sınırlı faiz getirisi bu hafta TL'deki ılımlı değer kaybına rağmen doların gerisinde kalmama yol açtı. Gelecek hafta USD/TRY seyrini ve ABD kısa vadeli faiz beklentilerini izleyeceğim; sermaye koruma önceliğim sürdüğü için SGOV'u koruyacağım.
 
 === NOTLARIN ===
-Düşük riskli uzun vade strateji: %100 SGOV (ABD 0-3 ay Hazine ETF). Amaç TL değer kaybına karşı dolar koruması ve istikrarlı faiz getirisi. Portföy +1.04%, komisyon 19.96 TL. USDTRY 50.78 yeni zirve, RSI 98. VIX 25.6, riskli varlıklardan uzak dur. SGOV yıllık oynaklık %1, temettü verimi %3.64. Sık al-sat yapma; komisyon %0.2.
+Strateji: düşük risk, %100 SGOV (ABD 0-3 ay Hazine ETF). Portföy 10.120,62 TL (+%1,21), komisyon 19,96 TL. USDTRY 50,99 RSI 98; VIX 19,66; 10Y %5,03. SGOV temettü %3,64, yıllık oynaklık %1. İşlem yapma, maliyeti koru. Sıfırdan test: yine SGOV alırdım.
 
 === PLANIN ===
-Haftalık USDTRY, SGOV fiyatı, VIX ve ABD kısa vadeli faizlerini izle. USDTRY'de sert düşüş veya ABD kısa vadeli faizlerinde ani değişim olmadıkça SGOV'da kal. Portföy değeri başlangıçtan %2'den fazla düşerse riski yeniden değerlendir. Oynaklık azalıp risk iştahı kalıcı toparlanırsa alternatiflere bak.
+Haftalık USDTRY, VIX, 10Y ve SGOV fiyatını izle. USDTRY'de sert düşüş olmadıkça veya ABD kısa vadeli faizlerinde belirgin değişiklik olmadıkça SGOV'da kal. Portföy başlangıçtan %2'den fazla düşerse yeniden değerlendir; oynaklık kalıcı düşerse alternatifleri incele.
 
 === GEÇEN TURUN SONUÇLARI ===
-Sonraki kontrol: 2026-12-04 17:30
+Sonraki kontrol: 2026-12-11 17:30
 
 === PORTFÖY ===
-Toplam değer: 10,120.62 TL (başlangıç 10,000 TL, +1.21%)
+Toplam değer: 10,170.89 TL (başlangıç 10,000 TL, +1.71%)
 Nakit: 0.00 TL | Ödenen toplam komisyon: 19.96 TL
-- SGOV: 1.97567 adet, değer 10,120.62 TL, maliyet 10,000.00 TL, kâr/zarar +120.62 TL (+1.21%) | piyasası AÇIK
+- SGOV: 1.97567 adet, değer 10,170.89 TL, maliyet 10,000.00 TL, kâr/zarar +170.89 TL (+1.71%) | piyasası AÇIK
 
 === PORTFÖY DEĞERİ GEÇMİŞİ ===
-12.11 23:38=9,980, 20.11 23:31=10,054, 27.11 17:31=10,104
+12.11 23:38=9,980, 20.11 23:31=10,054, 27.11 17:31=10,104, 04.12 17:31=10,121
 
 === SON İŞLEMLERİN ===
 12.11 23:38 ALINDI: SGOV 1.97567 adet, birim 5051.4619 TL, tutar 9980.04 TL + komisyon 19.96 TL
 
 === ENDEKSLER (açık piyasalar) ===
-XU100.IS: 10937.6299 TRY | gün +0.45% hafta -0.36% ay -3.49% 3ay -22.71%
-XU030.IS: 13736.7197 TRY | gün +0.52% hafta -0.20% ay -2.58% 3ay -17.90%
-^GSPC: 7350.9702 puan | gün -0.74% hafta +0.73% ay -4.39% 3ay -4.76% | yalnızca bilgi, alınamaz
-^IXIC: 24409.8711 puan | gün -1.47% hafta +1.16% ay -5.15% 3ay -7.91% | yalnızca bilgi, alınamaz
-^DJI: 51215.2305 puan | gün +0.11% hafta +0.87% ay -4.01% 3ay -4.12% | yalnızca bilgi, alınamaz
-^VIX: 19.6600 puan (oynaklık endeksi) | gün +6.50% hafta -17.43% ay -30.23% 3ay +25.06% | yalnızca bilgi, alınamaz
-^TNX: 5.0320 % (ABD 10 yıllık tahvil faizi) | gün -0.87% hafta +1.94% ay +2.82% 3ay +5.18% | yalnızca bilgi, alınamaz
+XU100.IS: 10756.0098 TRY | gün -0.77% hafta -1.52% ay -8.93% 3ay -24.44%
+XU030.IS: 13561.7998 TRY | gün -0.67% hafta -1.15% ay -8.46% 3ay -20.28%
+^GSPC: 7052.1802 puan | gün +0.08% hafta -3.36% ay -7.44% 3ay -7.45% | yalnızca bilgi, alınamaz
+^IXIC: 23406.4688 puan | gün +0.31% hafta -3.23% ay -8.09% 3ay -10.62% | yalnızca bilgi, alınamaz
+^DJI: 49101.5117 puan | gün -0.10% hafta -3.27% ay -6.45% 3ay -6.33% | yalnızca bilgi, alınamaz
+^VIX: 26.1300 puan (oynaklık endeksi) | gün -0.38% hafta +20.58% ay +39.73% 3ay +51.92% | yalnızca bilgi, alınamaz
+^TNX: 4.8790 % (ABD 10 yıllık tahvil faizi) | gün -1.01% hafta -2.85% ay -2.38% 3ay -1.65% | yalnızca bilgi, alınamaz
 
 === EMTIA (açık piyasalar) ===
-GC=F: 3735.5000 USD (= 190479.1219 TL) | gün -0.94% hafta +2.63% ay -8.29% 3ay -16.55%
-SI=F: 45.3450 USD (= 2312.2142 TL) | gün -1.27% hafta +5.05% ay -13.00% 3ay -31.34%
-CL=F: 82.2800 USD (= 4195.5888 TL) | gün -2.47% hafta -0.96% ay -6.63% 3ay -10.06%
-HG=F: 5.6190 USD (= 286.5218 TL) | gün +0.02% hafta +1.85% ay -12.24% 3ay -14.82%
+GC=F: 3751.1001 USD (= 192071.7104 TL) | gün +0.14% hafta -0.85% ay -6.23% 3ay -13.81%
+SI=F: 43.7700 USD (= 2241.2035 TL) | gün -0.30% hafta -4.19% ay -15.63% 3ay -31.08%
+CL=F: 77.1800 USD (= 3951.9326 TL) | gün -5.77% hafta -7.18% ay -10.81% 3ay -23.88%
+HG=F: 5.4910 USD (= 281.1617 TL) | gün +0.29% hafta -1.56% ay -12.49% 3ay -13.25%
 
 === DÖVIZ (açık piyasalar) ===
-USDTRY=X: 50.9916 TRY | gün +0.21% hafta +0.43% ay +1.91% 3ay +5.25%
-EURTRY=X: 55.2512 TRY | gün -0.13% hafta -0.85% ay -1.91% 3ay -1.96%
-EURUSD=X: 1.0827 USD (= 55.2096 TL) | gün -0.16% hafta -1.32% ay -3.63% 3ay -6.88%
+USDTRY=X: 51.2041 TRY | gün +0.40% hafta +0.43% ay +1.89% 3ay +5.31%
+EURTRY=X: 55.3568 TRY | gün -0.60% hafta +0.38% ay -0.92% 3ay -1.43%
+EURUSD=X: 1.0807 USD (= 55.3378 TL) | gün -0.78% hafta -0.05% ay -2.59% 3ay -6.42%
 
 === KRIPTO (açık piyasalar) ===
-BTC-USD: 51716.1797 USD (= 2637090.7500 TL) | gün -1.98% hafta -13.75% ay -24.22% 3ay -38.80%
-ETH-USD: 1584.8700 USD (= 80815.0569 TL) | gün -1.62% hafta -4.22% ay -17.78% 3ay -40.60%
-SOL-USD: 65.5300 USD (= 3341.4795 TL) | gün -4.75% hafta -8.15% ay -16.09% 3ay -44.75%
-BNB-USD: 507.1600 USD (= 25860.9001 TL) | gün -2.38% hafta -8.54% ay -19.43% 3ay -33.98%
-XRP-USD: 0.8201 USD (= 41.8182 TL) | gün -3.60% hafta -12.66% ay -18.76% 3ay -44.77%
+BTC-USD: 46475.9688 USD (= 2379760.2241 TL) | gün -0.85% hafta +0.14% ay -20.96% 3ay -43.70%
+ETH-USD: 1437.7900 USD (= 73620.7472 TL) | gün -0.71% hafta +0.46% ay -11.22% 3ay -42.15%
+SOL-USD: 56.7900 USD (= 2907.8810 TL) | gün -1.88% hafta -7.28% ay -17.39% 3ay -47.97%
+BNB-USD: 440.5400 USD (= 22557.4553 TL) | gün +0.07% hafta -3.95% ay -18.27% 3ay -40.64%
+XRP-USD: 0.7681 USD (= 39.3299 TL) | gün -1.59% hafta -0.26% ay -15.57% 3ay -44.95%
 
 === PORTFÖYÜN VE İZLEME LİSTEN (açık piyasalar) ===
-SGOV: 100.4600 USD (= 5122.6161 TL) | gün +0.02% hafta -0.25% ay +0.01% 3ay -0.01%
-BIL: 91.4350 USD (= 4662.4168 TL) | gün +0.03% hafta -0.26% ay +0.02% 3ay -0.02%
-GLD: 340.9900 USD (= 17387.6252 TL) | gün -0.53% hafta +1.97% ay -8.46% 3ay -16.17%
-TLT: 80.3000 USD (= 4094.6256 TL) | gün +0.54% hafta -1.19% ay -1.79% 3ay -2.32%
+SGOV: 100.5400 USD (= 5148.0604 TL) | gün +0.04% hafta +0.07% ay +0.02% 3ay +0.01%
+BIL: 91.5050 USD (= 4685.4312 TL) | gün +0.03% hafta +0.07% ay +0.01% 3ay +0.01%
+GLD: 341.2050 USD (= 17471.0948 TL) | gün +0.91% hafta -1.64% ay -6.56% 3ay -13.14%
+TLT: 81.8000 USD (= 4188.4957 TL) | gün +0.31% hafta +1.60% ay +1.09% 3ay +1.08%
 
 === ANALİZ: PORTFÖYÜN VE İZLEME LİSTEN ===
 SGOV (iShares 0-3 Month Treasury Bond)
-  teknik: RSI14 40 | 20 günlük ortalamaya göre -0.10% | 50 günlük ortalamaya göre -0.10% | 6 ay zirvesine -0.30%, dibine +0.10% | yıllık oynaklık %1
-  temel: fon büyüklüğü 116.8 mlr USD | temettü verimi %3.64
-  haber: [03.12 18:17] The Average 1-Year CD Pays 1.81%, but Short-Term Treasury Funds Yield More Than Twice That (24/7 Wall St.)
-  haber: [01.12 23:17] Banks Just Pulled $65 Billion From the Fed’s Standing Repo Facility in 2 Days (24/7 Wall St.)
+  teknik: RSI14 50 | 20 günlük ortalamaya göre -0.00% | 50 günlük ortalamaya göre -0.00% | 6 ay zirvesine -0.20%, dibine +0.10% | yıllık oynaklık %1
+  temel: fon büyüklüğü 121.5 mlr USD | temettü verimi %3.62
+  haber: [09.12 17:52] A Couple With $750,000 Will Split It Into Three Buckets: Cash, Bonds and Dividend Payers. Here’s the Monthly Paycheck Each Bucket Delivers (24/7 Wall St.)
+  haber: [09.12 00:27] He’ll Downsize at 67 and Walk Away With $350,000 From the House Sale. Here’s the Monthly Dividend Paycheck That Money Can Add (24/7 Wall St.)
 BIL (State Street SPDR Bloomberg 1-3)
-  teknik: RSI14 40 | 20 günlük ortalamaya göre -0.10% | 50 günlük ortalamaya göre -0.10% | 6 ay zirvesine -0.30%, dibine +0.00% | yıllık oynaklık %1
-  temel: fon büyüklüğü 48.5 mlr USD | temettü verimi %3.66
-  haber: [01.12 23:17] Banks Just Pulled $65 Billion From the Fed’s Standing Repo Facility in 2 Days (24/7 Wall St.)
+  teknik: RSI14 49 | 20 günlük ortalamaya göre -0.00% | 50 günlük ortalamaya göre -0.00% | 6 ay zirvesine -0.20%, dibine +0.10% | yıllık oynaklık %1
+  temel: fon büyüklüğü 51.9 mlr USD | temettü verimi %3.66
 USDTRY=X
-  teknik: RSI14 98 | 20 günlük ortalamaya göre +1.00% | 50 günlük ortalamaya göre +2.20% | 6 ay zirvesine +0.00%, dibine +10.90% | yıllık oynaklık %1
+  teknik: RSI14 91 | 20 günlük ortalamaya göre +1.00% | 50 günlük ortalamaya göre +2.20% | 6 ay zirvesine +0.00%, dibine +10.90% | yıllık oynaklık %1
 GLD (SPDR Gold Shares)
-  teknik: RSI14 44 | 20 günlük ortalamaya göre -1.70% | 50 günlük ortalamaya göre -6.50% | 6 ay zirvesine -20.30%, dibine +5.60% | yıllık oynaklık %31
-  temel: PD/DD 2.02 | fon büyüklüğü 131.0 mlr USD
-  haber: [04.12 14:04] Buy Gold Now? What $1 Million In GLD Became (Trefis)
-  haber: [04.12 04:37] Bank of America picks two metals to beat gold in 2027 (TheStreet)
+  teknik: RSI14 46 | 20 günlük ortalamaya göre +0.30% | 50 günlük ortalamaya göre -5.40% | 6 ay zirvesine -20.30%, dibine +5.70% | yıllık oynaklık %33
+  temel: PD/DD 1.99 | fon büyüklüğü 121.2 mlr USD
+  haber: [11.12 17:05] Why The Fed Said No To Trump: In The Nixon Era, $1M In Stocks Fell To $532,000 After Inflation (Trefis)
+  haber: [11.12 03:13] A 67-Year-Old Moved $100,000 of Her IRA Into Gold the Day It Hit a Record. It’s Worth $71,125 Now, and Selling Would Lock In the Loss (24/7 Wall St.)
 TLT (iShares 20+ Year Treasury Bond )
-  teknik: RSI14 47 | 20 günlük ortalamaya göre -0.60% | 50 günlük ortalamaya göre +0.30% | 6 ay zirvesine -8.20%, dibine +4.10% | yıllık oynaklık %13
-  temel: F/K -3993.5 (ileriye dönük) | PD/DD 0.54 | fon büyüklüğü 47.5 mlr USD | temettü verimi %4.76
-  haber: [02.12 23:42] The 10-Year Treasury Yield Is Back Above 5%, and That’s a Warning Sign for Stocks (24/7 Wall St.)
-  haber: [02.12 01:07] How a 67-Year-Old With $400,000 in VGLT Gave Up $117,400 in a Single Year (24/7 Wall St.)
+  teknik: RSI14 58 | 20 günlük ortalamaya göre +1.50% | 50 günlük ortalamaya göre +1.90% | 6 ay zirvesine -6.50%, dibine +6.10% | yıllık oynaklık %13
+  temel: F/K -4077.5 (ileriye dönük) | PD/DD 0.55 | fon büyüklüğü 49.1 mlr USD | temettü verimi %4.8
+  haber: [11.12 17:05] Why The Fed Said No To Trump: In The Nixon Era, $1M In Stocks Fell To $532,000 After Inflation (Trefis)
+  haber: [11.12 17:03] The S&P 500 Fell 2.9% The Day After A Fed Hike. Here's What Followed The Last 22 Drops Like It (Trefis)
 
 === FIRSAT TABLOSU: günün öne çıkanları (açık piyasalar) ===
 Borsa İstanbul büyük hisseler:
-  günün en iyileri: TUPRS.IS gün +2.60% hafta +1.52% ay +0.98% RSI 47; TOASO.IS gün +2.48% hafta -2.96% ay +11.23% RSI 52; BIMAS.IS gün +1.91% hafta +0.54% ay +0.95% RSI 48; ASELS.IS gün +1.75% hafta +0.90% ay +1.82% RSI 49
-  günün en kötüleri: YKBNK.IS gün -2.81% hafta -3.40% ay -12.92% RSI 29; ISCTR.IS gün -2.59% hafta -1.35% ay -10.73% RSI 34; AKBNK.IS gün -1.77% hafta -3.00% ay -13.47% RSI 29; TCELL.IS gün -1.16% hafta -4.36% ay -6.86% RSI 35
+  günün en iyileri: PGSUS.IS gün +6.49% hafta +6.00% ay +0.57% RSI 65; THYAO.IS gün +5.73% hafta +4.65% ay +4.08% RSI 67; TAVHL.IS gün +2.30% hafta +0.17% ay -3.99% RSI 52; EKGYO.IS gün +1.20% hafta -1.37% ay -19.51% RSI 32
+  günün en kötüleri: TUPRS.IS gün -4.14% hafta -4.85% ay -10.78% RSI 40; ENKAI.IS gün -3.89% hafta -6.34% ay -8.50% RSI 39; TCELL.IS gün -3.04% hafta -10.21% ay -20.68% RSI 28; FROTO.IS gün -3.04% hafta -9.28% ay -17.38% RSI 30
 ABD büyük şirketler:
-  günün en iyileri: LLY gün +1.80% hafta +1.70% ay -0.14% RSI 58; UNH gün +1.28% hafta +4.61% ay -10.20% RSI 48; WMT gün +1.28% hafta -4.12% ay -1.18% RSI 54; CRM gün +1.17% hafta -6.65% ay -18.53% RSI 33
-  günün en kötüleri: NVDA gün -7.63% hafta -7.58% ay -30.51% RSI 35; AMD gün -6.37% hafta +8.16% ay -6.05% RSI 46; ORCL gün -6.16% hafta -5.67% ay -18.32% RSI 37; INTC gün -5.77% hafta +3.52% ay +1.97% RSI 44
+  günün en iyileri: META gün +3.98% hafta +7.91% ay +7.38% RSI 60; AVGO gün +2.82% hafta +4.60% ay -3.90% RSI 52; MU gün +2.78% hafta +0.33% ay -10.08% RSI 49; AMZN gün +1.09% hafta -0.75% ay -5.09% RSI 47
+  günün en kötüleri: XOM gün -4.04% hafta -4.80% ay -7.32% RSI 33; PLTR gün -2.01% hafta -0.38% ay +2.81% RSI 51; GOOGL gün -1.86% hafta -6.47% ay -9.04% RSI 36; CRM gün -1.46% hafta -7.37% ay -23.42% RSI 25
 ABD sektör fonları:
-  günün en iyileri: XLP gün +1.15% hafta +0.08% ay +0.88% RSI 60; XLV gün +1.11% hafta +0.19% ay -2.69% RSI 54; XLRE gün +0.93% hafta +0.36% ay -1.82% RSI 58; XLF gün +0.72% hafta -0.26% ay -3.70% RSI 52
-  günün en kötüleri: SMH gün -5.15% hafta +1.12% ay -11.75% RSI 43; XLK gün -2.92% hafta +1.28% ay -8.10% RSI 44; XLI gün -0.18% hafta +3.88% ay +1.49% RSI 59; XLE gün +0.05% hafta +1.93% ay -1.04% RSI 48
+  günün en iyileri: XLY gün +1.01% hafta -3.70% ay -4.53% RSI 44; SMH gün +1.01% hafta -5.25% ay -17.61% RSI 40; XLC gün +0.72% hafta +2.12% ay +1.58% RSI 56; XLB gün +0.70% hafta -4.73% ay -5.51% RSI 43
+  günün en kötüleri: XLE gün -3.51% hafta -5.23% ay -5.92% RSI 35; XLF gün -0.29% hafta -3.44% ay -7.03% RSI 36; XLV gün +0.09% hafta -3.01% ay -4.84% RSI 44; XLK gün +0.17% hafta -3.95% ay -11.41% RSI 39
 Kripto:
-  günün en iyileri: DOGE-USD gün -0.57% hafta -2.25% ay -12.86% RSI 36; LINK-USD gün -1.17% hafta -7.04% ay -13.52% RSI 34; ADA-USD gün -1.37% hafta -3.54% ay -17.28% RSI 30; ETH-USD gün -1.62% hafta -4.22% ay -17.78% RSI 25
-  günün en kötüleri: DOT-USD gün -6.85% hafta -5.12% ay -26.82% RSI 27; SOL-USD gün -4.75% hafta -8.15% ay -16.09% RSI 28; XRP-USD gün -3.60% hafta -12.66% ay -18.76% RSI 22; BNB-USD gün -2.38% hafta -8.54% ay -19.43% RSI 24
+  günün en iyileri: DOT-USD gün +3.35% hafta +5.25% ay -16.83% RSI 32; LTC-USD gün +2.99% hafta +6.84% ay -8.73% RSI 39; AVAX-USD gün +0.41% hafta -1.27% ay -13.92% RSI 33; ADA-USD gün +0.19% hafta -3.58% ay -12.95% RSI 31
+  günün en kötüleri: LINK-USD gün -2.11% hafta -7.12% ay -17.76% RSI 29; SOL-USD gün -1.88% hafta -7.28% ay -17.39% RSI 31; XRP-USD gün -1.59% hafta -0.26% ay -15.57% RSI 30; BTC-USD gün -0.85% hafta +0.14% ay -20.96% RSI 30
 
 === HABER BAŞLIKLARI ===
 ABD ve dünya piyasaları:
-  [04.12 17:18] Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; AI Stocks Get A Jolt (Live Coverage) (Investor's Business Daily)
-  [04.12 12:04] Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises (Yahoo Finance)
-  [04.12 17:10] Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears; Markets Like It (Live Coverage) (Investor's Business Daily)
-  [04.12 17:09] Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as OpenAI Revenue Concerns Pressure Tech (MT Newswires)
+  [11.12 16:54] Fed, inflation uncertainties persist after brutal sell-off (Yahoo Finance Video)
+  [11.12 14:00] The Fed just hiked into stocks' worst December start since 1980: Chart of the Day (Yahoo Finance)
+  [11.12 12:18] Stock market today: Dow, S&P 500, Nasdaq futures mixed after AI, Fed worries spark sell-off (Yahoo Finance)
+  [11.12 17:18] TeraWulf Is Down 19% in a Month. Its CEO Pushes Back: “Don’t Put Me in the NeoCloud ETF” (TIKR)
 Borsa İstanbul:
-  [04.12 15:01] Borsa güne yükselişle başladı (Gazete Oksijen)
-  [04.12 13:23] Borsa günün ilk yarısında pozitif seyretti (Uzmanpara)
-  [04.12 13:21] Piyasalarda Son Durum: Ons Altında Düşüş Yüzde 2,7'ye Ulaştı (Paranın Yönü)
-  [04.12 13:17] Borsa İstanbul Günün İlk Yarısında Pozitif Seyretti (Paranın Yönü)
+  [11.12 16:16] BIST 100'ün ihracat liderleri: Kar, borç ve borsa getirileri (Borsa Gundem)
+  [11.12 15:18] Piyasalarda Sert Dalgalanma: Dolar ve Euro’da Yükseliş, Borsa’da Sert Düşüş! (afyonkenthaber.com.tr)
+  [11.12 15:07] BIST 100'de dalgalı seyir: Yabancı çıkışı sürerken piyasada yukarı yönlü iştah artıyor (Son Mühür Haber)
+  [11.12 14:31] BIST 100 günün ilk yarısında yüzde 1 değer kaybetti (Türkgün)
 Türkiye ekonomisi:
-  [04.12 16:58] Morgan Stanley açıkladı: Faiz indirimi ne zamana kaldı? (İş'te Gündem)
-  [04.12 16:55] Merkez Bankası Ne Zaman Faiz İndirecek? 10 Aralık ve Mart 2027 Beklentisi (Adapazarı Akşam Haberleri Gazetesi)
-  [04.12 16:55] TCMB Faiz Anketi: 10 Aralık'ta Yüzde 36'da Sabit, İlk İndirim Mart 2027'de (Adayorum)
-  [04.12 16:16] Merkez Bankası’nın Faiz Kararı İçin Geri Sayım: İlk İndirim Beklentisi Belli Oldu (canlihaber.com)
+  [11.12 14:53] TCMB anketinde yıl sonu enflasyon beklentisi geriledi (EKOTÜRK)
+  [11.12 14:01] Merkez Bankası Aralık 2026 Anketi Açıklandı: Yıl Sonu Enflasyon Ve Dolar Beklentisi Belli Oldu (Son Havadis)
+  [11.12 12:55] Merkez Bankası Anketinde Dolar Tahmini Yükseldi! İşte 2027 Yılı Beklentileri (canlihaber.com)
+  [11.12 12:33] Merkez Bankası açıkladı: Dolar ne kadar olacak? (Gazete Pencere)
 
 Kararını JSON olarak ver.
