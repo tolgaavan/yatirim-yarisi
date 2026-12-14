@@ -1,21 +1,23 @@
 {
- "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. BTC satıldı, kayıp küçük. Kalan: QQQ %35.5, USDTRY %33.2, THYAO %26.8, nakit %4.5. QQQ RSI40, 20g -3.2, 50g -8.4; THYAO RSI68, 20g +4.9, 50g +12.9; USDTRY RSI91 aşırı. Fed şahin, VIX 26. Komisyon toplam 33.16 TL.",
- "plan": "14.12 Pazartesi: QQQ 600 altı kapanır veya RSI<20 ise QQQ azalt; THYAO RSI80+ ise sat; USDTRY 49 altı azalt, 51 üstü tut; NVDA RSI<25 veya SMH toparlanırsa al; MU/ASELS fırsatlarını izle.",
- "sonraki_tura_mesaj": "Fed şahin, QQQ 600 altına dikkat; THYAO petrol desteğiyle güçlü; BTC satıldı; USDTRY 51 üstü tut; NVDA/MU/ASELS sinyalleri izle.",
+ "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. QQQ %36, USDTRY %33, THYAO %27, nakit %4.5. QQQ RSI46, 20g -0.3%, 50g -5.7%; THYAO RSI67, 20g +4.5%, 50g +12.2%; USDTRY RSI91. Fed şahin, VIX 23. BTC alımı yok. Komisyon 33.17 TL. 14.12: sinyal yok, bekle.",
+ "plan": "QQQ 600 altı kapanır veya RSI<20 olursa azalt; THYAO RSI80+ sat; USDTRY 49 altı azalt, 51 üstü tut; NVDA RSI<25 veya SMH 20g üzerinde güçlenirse al; MU/ASELS sinyallerini izle.",
+ "sonraki_tura_mesaj": "Fed şahin, QQQ 600 altına dikkat; THYAO güçlü; USDTRY 51 üstü tut; NVDA/MU/ASELS sinyallerini izle.",
  "izleme_listesi": [
+  "QQQ",
+  "USDTRY=X",
+  "THYAO.IS",
   "NVDA",
   "SMH",
   "MU",
   "ASELS.IS"
  ],
- "son_yorum": "Fed sonrası VIX 26 ile ABD borsaları baskı altında; QQQ RSI40 toparlanma göstermiyor. BIST'te THYAO petrol düşüşüyle güçlü, USDTRY 51 üzerinde ve aşırı alım. BTC zayıf seyrini sürdürüyor.",
+ "son_yorum": "QQQ 50 günlük ortalamasının altında ama günü artıda; THYAO BIST ile birlikte güçlü; USDTRY RSI 91 ile aşırı alım bölgesinde ancak zorunlu döviz kalemini koruyorum. Yeni tez oluşmadığı için işlem yapmıyorum.",
  "kurgu": {
   "metin": "Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "SATILDI: BTC-USD 8.40255e-05 adet (%100), birim 2350022.9937 TL, eline geçen 197.07 TL, kâr/zarar -3.33 TL",
-  "Sonraki kontrol: 2026-12-14 17:45"
+  "Sonraki kontrol: 2026-12-16 17:45"
  ]
 }
