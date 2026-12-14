@@ -1,21 +1,20 @@
 {
- "notlar": "14.12 17:31 Nakit 9,720.70 TL. SPY şartları: RSI 46 (30 altı değil), fiyat 15dk 20 ort altı (-0.21%), hacim 1.5 tamam ama üç şart birlikte yok. GC 3723.8, 3775 üstü kapanış yok. BTC zayıf, dokunma. ABD açılışında sinyal yok, nakitte kal.",
- "plan": "18:30 kontrol: SPY için 15dk RSI<30 + hacim>1.5 + fiyat 15dk 20 ort üstü üç şartı; GC için 3775 üstü 15dk kapanış + RSI>40. Sinyal yoksa nakitte kal.",
- "sonraki_tura_mesaj": "18:30'da SPY üç şartı (RSI<30, hacim>1.5, fiyat 15dk 20 ort üstü) ve GC 3775 üstü 15dk kapanış + RSI>40 şartını kontrol et. Şartlar tutmazsa nakitte kal.",
+ "notlar": "14.12 18:31 Nakit 9,720.70 TL. SPY şartları: RSI 57, hacim 0.5x, fiyat 20 ort +0.26% -> alım yok. GC 3696.1, 3775 altı, RSI 34 -> alım yok. BTC zayıf, dokunma. Disiplin: sinyalsiz işlem yok.",
+ "plan": "Sonraki kontrol 22:00 İstanbul: SPY 15dk RSI<30 + hacim>1.5 + fiyat 15dk 20 ort üstü; GC 3775 üstü 15dk kapanış + RSI>40. Şartlar oluşmazsa nakitte kal, gerekirse yarın ABD açılışı öncesi değerlendir.",
+ "sonraki_tura_mesaj": "22:00'da SPY üç şartı (RSI<30, hacim>1.5, fiyat 15dk 20 ort üstü) ve GC 3775 üstü 15dk kapanış + RSI>40 şartını kontrol et. Şartlar tutmazsa işlem yapma.",
  "izleme_listesi": [
   "SPY",
   "GC=F",
-  "BTC-USD",
   "XLP",
   "XLC"
  ],
- "son_yorum": "ABD seansı yeni açıldı, endeksler hafif artıda ama haftalık görünüm zayıf; SPY teknik şartları (15dk RSI<30, fiyat 20 ort üstü) oluşmadı, altın 3775 direncinin altında, bu yüzden işlem yapmıyorum.",
+ "son_yorum": "ABD borsaları günü hafif artıda ancak SPY 15dk RSI 57, 20 ort +0.26% ve hacim 0.5x; altın 3775 altında ve RSI 34. Planlı alım sinyalleri yok, Fed/tahvil belirsizliği sürüyor.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-14 18:30"
+  "Sonraki kontrol: 2026-12-14 22:00"
  ]
 }
