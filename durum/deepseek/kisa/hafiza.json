@@ -1,7 +1,7 @@
 {
- "notlar": "11.12 18:01 Nakit 9,720.70 TL. SPY şartları RSI<30 tamam, hacim 2.6 tamam ama fiyat 15dk 20 ort altı (-0.48%) olduğu için alım yok. GC 3727, 3775 üstü kapanış yok. BTC 15dk RSI 23 ama trend aşırı zayıf, dokunma. Hafta sonu pozisyon taşıma. Pazartesi ABD açılışında SPY ve GC şartlarını tekrar kontrol et.",
- "plan": "Pazartesi 17:30 sonrası SPY için 15dk RSI<30 + hacim>1.5 + fiyat 15dk 20 ort üstü üç şartı birlikte oluşursa 2000 TL al; GC için 3775 üstü 15dk kapanış + RSI>40 olursa 2000 TL al. Şartlar tutmazsa nakitte kal.",
- "sonraki_tura_mesaj": "Pazartesi ABD açılışında SPY üç şartı (RSI<30, hacim>1.5, fiyat 15dk 20 ort üstü) ve GC 3775 üstü 15dk kapanış + RSI>40 şartını kontrol et. Şartlar tutmazsa nakitte kal.",
+ "notlar": "14.12 17:31 Nakit 9,720.70 TL. SPY şartları: RSI 46 (30 altı değil), fiyat 15dk 20 ort altı (-0.21%), hacim 1.5 tamam ama üç şart birlikte yok. GC 3723.8, 3775 üstü kapanış yok. BTC zayıf, dokunma. ABD açılışında sinyal yok, nakitte kal.",
+ "plan": "18:30 kontrol: SPY için 15dk RSI<30 + hacim>1.5 + fiyat 15dk 20 ort üstü üç şartı; GC için 3775 üstü 15dk kapanış + RSI>40. Sinyal yoksa nakitte kal.",
+ "sonraki_tura_mesaj": "18:30'da SPY üç şartı (RSI<30, hacim>1.5, fiyat 15dk 20 ort üstü) ve GC 3775 üstü 15dk kapanış + RSI>40 şartını kontrol et. Şartlar tutmazsa nakitte kal.",
  "izleme_listesi": [
   "SPY",
   "GC=F",
@@ -9,13 +9,13 @@
   "XLP",
   "XLC"
  ],
- "son_yorum": "ABD'de VIX 26 ile stres yüksek, SPY'da 15dk RSI 29 ancak fiyat 15dk ortalamasının altında; altın 3740'ın altına kaydı. Cuma kapanışına doğru yeni pozisyon taşımak riskli.",
+ "son_yorum": "ABD seansı yeni açıldı, endeksler hafif artıda ama haftalık görünüm zayıf; SPY teknik şartları (15dk RSI<30, fiyat 20 ort üstü) oluşmadı, altın 3775 direncinin altında, bu yüzden işlem yapmıyorum.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-14 17:35"
+  "Sonraki kontrol: 2026-12-14 18:30"
  ]
 }

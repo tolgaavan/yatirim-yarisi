@@ -532,10 +532,10 @@
 }
 },
 "XLC": {
-"tarih": "2026-12-11",
+"tarih": "2026-12-14",
 "v": {
 "ad": "State Street Communication Serv",
-"fk": 17.4,
+"fk": 17.6,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
 "pddd": null,
