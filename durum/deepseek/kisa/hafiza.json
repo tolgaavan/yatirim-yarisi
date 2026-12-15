@@ -1,7 +1,7 @@
 {
- "notlar": "14.12 22:01 Nakit 9,720.70 TL. SPY 15dk RSI 44, hacim 0.4x, fiyat 15dk 20 ort -0.28% -> alım yok. GC 3689.6, 3775 altı, RSI 41 -> alım yok. BTC zayıf, dokunma. Disiplin: sinyalsiz işlem yok, komisyonu boşa harcama.",
- "plan": "Yarın 18:00'da SPY 15dk RSI<30 + hacim>1.5 + fiyat 15dk 20 ort üstü; GC 3775 üstü 15dk kapanış + RSI>40 şartlarını kontrol et. Şartlar tutmazsa nakitte kal. Ayrıca JPM ve XLF'i hacim ve RSI ile izle.",
- "sonraki_tura_mesaj": "Yarın 18:00'da SPY ve GC şartlarını kontrol et; şartlar tutmazsa işlem yapma, JPM ve XLF'i de RSI ve hacimle değerlendir.",
+ "notlar": "15.12 18:01 Nakit 9,720.70 TL. SPY 15dk RSI 39, fiyat 15dk 20 ort -0.36%, hacim 2.1 -> alım yok. GC=F 3722.3, planlanan 3775 üstü değil, RSI 54 -> alım yok. JPM RSI14 25, 15dk RSI 30, fiyat 20 ort altı; XLF 15dk RSI 22, 6 ay dibinde, hacim 2.2 ama düşüş momentumu var; teyit yok. Disiplin: sinyalsiz işlem yok, komisyonu boşa harcama.",
+ "plan": "SPY'da 15dk RSI<30 + hacim>1.5 + fiyat 15dk 20 ort üstü; GC=F'de 3775 üstü 15dk kapanış + RSI>40; JPM/XLF'te 15dk RSI>50 veya fiyat 15dk 20 ort üstü + hacim>1.5 alım sinyali bekle. Hiçbiri oluşmazsa nakitte kal.",
+ "sonraki_tura_mesaj": "SPY, GC=F, JPM ve XLF'te planladığım alım şartlarını kontrol et; şartlar tutmazsa işlem yapma.",
  "izleme_listesi": [
   "SPY",
   "GC=F",
@@ -10,13 +10,13 @@
   "JPM",
   "XLF"
  ],
- "son_yorum": "ABD'de VIX 23.4 ile risk iştahı zayıf, SPY gün içinde 699'dan toparlansa da 15dk RSI 44 ve hacim normalin 0.4 katı ile alım sinyali vermiyor. Altın 3775 direncine yaklaşamadı, kripto para da düşüş trendinde. TL kuru bu saatte kapalı. Sinyal oluşana kadar nakitte kalmak en düşük maliyetli karar.",
+ "son_yorum": "ABD'de Fed/faiz riski sürüyor; VIX 23.8, 10y %4.875. SPY gün içi toparlanma denemesi zayıf, 15dk RSI 39 ve fiyat 15dk 20 ortalamanın altında. Altın 3722 ile 3775 direncinin altında. JPM/XLF 6 ay dibinde ve yüksek hacimle satılıyor, henüz dönüş sinyali yok. Nakitte kalmak en doğrusu.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-15 18:00"
+  "Sonraki kontrol: 2026-12-16 18:00"
  ]
 }
