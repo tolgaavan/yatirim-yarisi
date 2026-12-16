@@ -238,14 +238,14 @@
 }
 },
 "JPM": {
-"tarih": "2026-12-15",
+"tarih": "2026-12-16",
 "v": {
 "ad": "JP Morgan Chase & Co.",
 "fk": 12.3,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 2.21,
-"piyasa_degeri": 777934274560,
+"pddd": 2.18,
+"piyasa_degeri": 766262902784,
 "sektor": "Financial Services",
 "temettu_%": 2.24,
 "tur": "EQUITY"
@@ -546,10 +546,10 @@
 }
 },
 "XLC": {
-"tarih": "2026-12-15",
+"tarih": "2026-12-16",
 "v": {
 "ad": "State Street Communication Serv",
-"fk": 17.4,
+"fk": 15.6,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
 "pddd": null,
@@ -574,13 +574,13 @@
 }
 },
 "XLF": {
-"tarih": "2026-12-15",
+"tarih": "2026-12-16",
 "v": {
 "ad": "State Street Financial Select S",
-"fk": 15.2,
+"fk": 14.9,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 1.57,
+"pddd": 1.54,
 "piyasa_degeri": 53617238016,
 "sektor": null,
 "temettu_%": 1.45,
