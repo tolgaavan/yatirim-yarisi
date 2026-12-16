@@ -14,16 +14,16 @@
 }
 },
 "AKBNK.IS": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "AKBANK",
 "fk": 4.5,
 "fk_tur": "son 12 ay",
 "para_birimi": "TRY",
-"pddd": 0.88,
-"piyasa_degeri": 290419998720,
+"pddd": 0.87,
+"piyasa_degeri": 287040012288,
 "sektor": "Financial Services",
-"temettu_%": 3.93,
+"temettu_%": 3.94,
 "tur": "EQUITY"
 }
 },
@@ -70,14 +70,14 @@
 }
 },
 "ASELS.IS": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "ASELSAN",
-"fk": 35.5,
+"fk": 34.6,
 "fk_tur": "son 12 ay",
 "para_birimi": "TRY",
-"pddd": 4.75,
-"piyasa_degeri": 1591440048128,
+"pddd": 4.63,
+"piyasa_degeri": 1551540027392,
 "sektor": "Industrials",
 "temettu_%": 0.12,
 "tur": "EQUITY"
@@ -112,7 +112,7 @@
 }
 },
 "BIL": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "State Street SPDR Bloomberg 1-3",
 "fk": null,
@@ -126,16 +126,16 @@
 }
 },
 "BIMAS.IS": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "BIM MAGAZALAR",
-"fk": 14.2,
+"fk": 13.7,
 "fk_tur": "son 12 ay",
 "para_birimi": "TRY",
-"pddd": 2.11,
-"piyasa_degeri": 468283064320,
+"pddd": 2.04,
+"piyasa_degeri": 452900421632,
 "sektor": "Consumer Defensive",
-"temettu_%": 1.8,
+"temettu_%": 1.77,
 "tur": "EQUITY"
 }
 },
@@ -168,27 +168,27 @@
 }
 },
 "GARAN.IS": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "GARANTI BANKASI",
 "fk": 4.7,
 "fk_tur": "son 12 ay",
 "para_birimi": "TRY",
-"pddd": 1.11,
-"piyasa_degeri": 576659980288,
+"pddd": 1.1,
+"piyasa_degeri": 571619999744,
 "sektor": "Financial Services",
-"temettu_%": 3.82,
+"temettu_%": 3.84,
 "tur": "EQUITY"
 }
 },
 "GLD": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "SPDR Gold Shares",
 "fk": null,
 "fk_tur": "ileriye dönük",
 "para_birimi": "USD",
-"pddd": 1.99,
+"pddd": 1.97,
 "piyasa_degeri": 121222176768,
 "sektor": null,
 "temettu_%": 0.0,
@@ -196,14 +196,14 @@
 }
 },
 "GOOGL": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "Alphabet Inc.",
-"fk": 13.7,
+"fk": 13.9,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 4.89,
-"piyasa_degeri": 3228035448832,
+"pddd": 4.96,
+"piyasa_degeri": 3270203932672,
 "sektor": "Communication Services",
 "temettu_%": 0.33,
 "tur": "EQUITY"
@@ -280,14 +280,14 @@
 }
 },
 "MSFT": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "Microsoft Corporation",
 "fk": 22.0,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
 "pddd": 6.67,
-"piyasa_degeri": 3135933251584,
+"piyasa_degeri": 3136007700480,
 "sektor": "Technology",
 "temettu_%": 0.92,
 "tur": "EQUITY"
@@ -308,14 +308,14 @@
 }
 },
 "NVDA": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "NVIDIA Corporation",
-"fk": 12.8,
+"fk": 13.7,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 10.76,
-"piyasa_degeri": 2861280002048,
+"pddd": 11.12,
+"piyasa_degeri": 2958719975424,
 "sektor": "Technology",
 "temettu_%": 0.81,
 "tur": "EQUITY"
@@ -336,27 +336,27 @@
 }
 },
 "PGSUS.IS": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "PEGASUS",
-"fk": 486.5,
+"fk": 477.1,
 "fk_tur": "son 12 ay",
 "para_birimi": "TRY",
-"pddd": 0.63,
-"piyasa_degeri": 82699993088,
+"pddd": 0.62,
+"piyasa_degeri": 81099997184,
 "sektor": "Industrials",
 "temettu_%": 0.0,
 "tur": "EQUITY"
 }
 },
 "QQQ": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "Invesco QQQ Trust, Series 1",
-"fk": 23.5,
+"fk": 24.0,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 1.75,
+"pddd": 1.79,
 "piyasa_degeri": 462439645184,
 "sektor": null,
 "temettu_%": 0.47,
@@ -378,7 +378,7 @@
 }
 },
 "SGOV": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "iShares 0-3 Month Treasury Bond",
 "fk": null,
@@ -406,7 +406,7 @@
 }
 },
 "SHY": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "iShares 1-3 Year Treasury Bond ",
 "fk": 3704.5,
@@ -420,10 +420,10 @@
 }
 },
 "SMH": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "VanEck Semiconductor ETF",
-"fk": 26.6,
+"fk": 28.1,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
 "pddd": null,
@@ -434,13 +434,13 @@
 }
 },
 "SPY": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "State Street SPDR S&P 500 ETF T",
-"fk": 20.9,
+"fk": 21.1,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 1.6,
+"pddd": 1.62,
 "piyasa_degeri": 783604776960,
 "sektor": null,
 "temettu_%": 1.03,
@@ -448,16 +448,16 @@
 }
 },
 "TAVHL.IS": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "TAV HAVALIMANLARI",
-"fk": 13.3,
+"fk": 12.9,
 "fk_tur": "son 12 ay",
 "para_birimi": "TRY",
-"pddd": 1.09,
-"piyasa_degeri": 104624996352,
+"pddd": 1.05,
+"piyasa_degeri": 101355470848,
 "sektor": "Industrials",
-"temettu_%": 1.26,
+"temettu_%": 1.25,
 "tur": "EQUITY"
 }
 },
@@ -476,24 +476,24 @@
 }
 },
 "THYAO.IS": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "TURK HAVA YOLLARI",
-"fk": 4.7,
+"fk": 4.6,
 "fk_tur": "ileriye dönük",
 "para_birimi": "TRY",
-"pddd": 20.03,
-"piyasa_degeri": 463145631744,
+"pddd": 19.45,
+"piyasa_degeri": 449765867520,
 "sektor": "Industrials",
 "temettu_%": 0.0,
 "tur": "EQUITY"
 }
 },
 "TLT": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "iShares 20+ Year Treasury Bond ",
-"fk": -4116.5,
+"fk": -4082.0,
 "fk_tur": "ileriye dönük",
 "para_birimi": "USD",
 "pddd": 0.55,
@@ -504,16 +504,16 @@
 }
 },
 "TOASO.IS": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "TOFAS OTO. FAB.",
 "fk": 8.7,
 "fk_tur": "son 12 ay",
 "para_birimi": "TRY",
 "pddd": 1.91,
-"piyasa_degeri": 139250008064,
+"piyasa_degeri": 139375001600,
 "sektor": "Consumer Cyclical",
-"temettu_%": 7.43,
+"temettu_%": 7.18,
 "tur": "EQUITY"
 }
 },
@@ -532,16 +532,16 @@
 }
 },
 "TUPRS.IS": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "TUPRAS",
-"fk": 4.8,
+"fk": 4.9,
 "fk_tur": "son 12 ay",
 "para_birimi": "TRY",
-"pddd": 1.18,
-"piyasa_degeri": 618501373952,
+"pddd": 1.2,
+"piyasa_degeri": 625726914560,
 "sektor": "Energy",
-"temettu_%": 4.17,
+"temettu_%": 4.2,
 "tur": "EQUITY"
 }
 },
@@ -602,7 +602,7 @@
 }
 },
 "XLP": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "State Street Consumer Staples S",
 "fk": 25.2,
@@ -616,13 +616,13 @@
 }
 },
 "XLU": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "State Street Utilities Select S",
-"fk": 17.4,
+"fk": 17.5,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 0.65,
+"pddd": 0.66,
 "piyasa_degeri": 23268374528,
 "sektor": null,
 "temettu_%": 2.78,
@@ -630,13 +630,13 @@
 }
 },
 "XLV": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "State Street Health Care Select",
-"fk": 30.1,
+"fk": 30.2,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 1.38,
+"pddd": 1.39,
 "piyasa_degeri": 47356424192,
 "sektor": null,
 "temettu_%": 1.39,
@@ -644,7 +644,7 @@
 }
 },
 "XU030.IS": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "BIST 30",
 "fk": null,
@@ -658,7 +658,7 @@
 }
 },
 "XU100.IS": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "BIST 100",
 "fk": null,
@@ -672,14 +672,14 @@
 }
 },
 "YKBNK.IS": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "YAPI VE KREDI BANK.",
-"fk": 513.7,
+"fk": 510.0,
 "fk_tur": "son 12 ay",
 "para_birimi": "TRY",
-"pddd": 0.88,
-"piyasa_degeri": 260338106368,
+"pddd": 0.87,
+"piyasa_degeri": 258479751168,
 "sektor": "Financial Services",
 "temettu_%": 0.0,
 "tur": "EQUITY"
