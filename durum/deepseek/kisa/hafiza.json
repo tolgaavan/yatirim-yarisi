@@ -1,7 +1,7 @@
 {
- "notlar": "16.12 22:31 Nakit 9,720.70 TL. ABD rebound'u hacimsiz: SMH 15dk RSI65, fiyat 20 ort üstü +%1.17 ama hacim 0.7; XLK RSI63, hacim 0.5; XLF RSI56, hacim 0.4; JPM RSI54, hacim 0.6. SPY RSI61 ama SPY alım sinyali yok (RSI<30 şartı). GC=F 3659, 3775 altı. Plan korunuyor: hacim>1.5 olmadan hiçbir alım yapma.",
- "plan": "JPM/XLF: 15dk RSI>50 veya fiyat 20 ort üstü + hacim>1.5 alım. SMH/XLK: 15dk RSI>50 + fiyat 20 ort üstü + hacim>1.5 alım. SPY: RSI<30 + hacim>1.5 + fiyat 20 ort üstü. GC=F: 3775 üstü kapanış + RSI>40. Hiçbiri oluşmazsa nakitte kal.",
- "sonraki_tura_mesaj": "23:30 kontrolünde son 1 saat hacmi >1.5 ve fiyatı 20 ort üstü kalan SMH/XLK/XLF/JPM var mı bak; yoksa işlemsiz bekle.",
+ "notlar": "16.12 23:31 JPM alındı ~0.649 adet (9701 TL). Gerekçe: 15dk RSI54, fiyat 20 ort +0.31%, hacim 5.7x. Stop: 15dk 20 ort (290.5) altı veya RSI50 altı. Hedef: 292.5-293.0. ABD seansı 24:00 kapanacak, yarın 17:30 kontrol.",
+ "plan": "JPM pozisyonu: 15dk RSI 50 altına düşerse veya fiyat 15dk 20 ortalamasının altına inerse sat. 292.5 üzerinde kâr al. SMH/XLK/XLF'de hacim>1.5 olmadan alım yapma, SPY RSI<30 şartı korunuyor.",
+ "sonraki_tura_mesaj": "JPM pozisyonunu kontrol et: 15dk RSI 50 üstü mü, fiyat 20 ort üstü mü? Değilse sat. Hacim hala >1.5 mi?",
  "izleme_listesi": [
   "SPY",
   "JPM",
@@ -12,13 +12,14 @@
   "XLK",
   "GC=F"
  ],
- "son_yorum": "ABD borsaları teknoloji öncülüğünde güçlü tepki veriyor (S&P 500 +%1.24, Nasdaq +%1.58) ancak son 1 saat hacimleri normalin 0.4-0.7 katı gibi düşük. VIX hâlâ 23.5 yüksek, 10 yıllık tahvil faizi %4.89. İzlediğim kurulumların hiçbiri hacim şartını sağlamadı; bu yüzden işlem yapmıyorum.",
+ "son_yorum": "ABD piyasaları teknoloji öncülüğünde toparlanıyor ancak genel hacimler düşük. JPM'de son 1 saatte hacim normalin 5.7 katına çıkarak dikkat çekti; 15dk RSI 54 ve fiyat 20 ortalamanın üzerinde, kısa vadeli tepki alımı için uygun.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-16 23:30"
+  "ALINDI: JPM 0.649243 adet, birim 14942.4781 TL, tutar 9701.30 TL + komisyon 19.40 TL",
+  "Sonraki kontrol: 2026-12-17 17:30"
  ]
 }
