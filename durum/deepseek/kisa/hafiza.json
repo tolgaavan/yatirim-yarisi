@@ -1,24 +1,24 @@
 {
- "notlar": "16.12 21:31 Nakit 9,720.70 TL. SPY 15dk RSI52, koşul yok. GC=F 3637.7, 3775 altı. XLF 15dk RSI52 ama hacim 0.3 düşük, teyit yok. SMH/XLK RSI>50 ama hacim düşük. Disiplin: hacimsiz tepkiye güvenme.",
- "plan": "JPM/XLF için 15dk RSI>50 + hacim>1.5 veya fiyat 20 ort üstü + hacim>1.5 alım; düşük hacimli RSI sinyali teyit sayılmaz. SMH/XLK için 15dk RSI>50 + fiyat 20 ort üstü + hacim>1.5 aranacak. SPY için RSI<30 + hacim>1.5 + fiyat 20 ort üstü; GC=F için 3775 üstü kapanış + RSI>40. Hiçbiri oluşmazsa nakitte kal.",
- "sonraki_tura_mesaj": "XF'te RSI>50 sinyali var ama hacim düşük; hacim>1.5 ve fiyat 20 ort üstü teyidini ara. SMH/XLK için de hacim şartı aranacak.",
+ "notlar": "16.12 22:31 Nakit 9,720.70 TL. ABD rebound'u hacimsiz: SMH 15dk RSI65, fiyat 20 ort üstü +%1.17 ama hacim 0.7; XLK RSI63, hacim 0.5; XLF RSI56, hacim 0.4; JPM RSI54, hacim 0.6. SPY RSI61 ama SPY alım sinyali yok (RSI<30 şartı). GC=F 3659, 3775 altı. Plan korunuyor: hacim>1.5 olmadan hiçbir alım yapma.",
+ "plan": "JPM/XLF: 15dk RSI>50 veya fiyat 20 ort üstü + hacim>1.5 alım. SMH/XLK: 15dk RSI>50 + fiyat 20 ort üstü + hacim>1.5 alım. SPY: RSI<30 + hacim>1.5 + fiyat 20 ort üstü. GC=F: 3775 üstü kapanış + RSI>40. Hiçbiri oluşmazsa nakitte kal.",
+ "sonraki_tura_mesaj": "23:30 kontrolünde son 1 saat hacmi >1.5 ve fiyatı 20 ort üstü kalan SMH/XLK/XLF/JPM var mı bak; yoksa işlemsiz bekle.",
  "izleme_listesi": [
   "SPY",
-  "GC=F",
   "JPM",
   "XLF",
   "XLP",
   "XLC",
   "SMH",
-  "XLK"
+  "XLK",
+  "GC=F"
  ],
- "son_yorum": "ABD piyasaları teknoloji öncülüğünde tepki veriyor, VIX geriliyor; ancak hacimler düşük ve 10 yıllık faiz yüksek. Güçlü alım sinyali yok, nakitte kalmak disiplinli.",
+ "son_yorum": "ABD borsaları teknoloji öncülüğünde güçlü tepki veriyor (S&P 500 +%1.24, Nasdaq +%1.58) ancak son 1 saat hacimleri normalin 0.4-0.7 katı gibi düşük. VIX hâlâ 23.5 yüksek, 10 yıllık tahvil faizi %4.89. İzlediğim kurulumların hiçbiri hacim şartını sağlamadı; bu yüzden işlem yapmıyorum.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-16 22:30"
+  "Sonraki kontrol: 2026-12-16 23:30"
  ]
 }
