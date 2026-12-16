@@ -587,6 +587,20 @@
 "tur": "ETF"
 }
 },
+"XLK": {
+"tarih": "2026-12-16",
+"v": {
+"ad": "State Street Technology Select ",
+"fk": 23.8,
+"fk_tur": "son 12 ay",
+"para_birimi": "USD",
+"pddd": null,
+"piyasa_degeri": 110050762752,
+"sektor": null,
+"temettu_%": 0.52,
+"tur": "ETF"
+}
+},
 "XLP": {
 "tarih": "2026-12-16",
 "v": {

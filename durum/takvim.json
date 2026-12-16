@@ -16,8 +16,8 @@
   "neden": "Cuma günü haftalık kapanış ve haftalık değerlendirme için uygun kontrol zamanı."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-16T21:30:00+03:00",
-  "neden": "ABD seansı açık; kısa vadeli sinyallerin oluşup oluşmadığını görmek için."
+  "sonraki": "2026-12-16T22:30:00+03:00",
+  "neden": "ABD seansında hacim ve momentum teyidinin oluşup oluşmadığını görmek için yarım saat sonra yeniden bakacağım."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",

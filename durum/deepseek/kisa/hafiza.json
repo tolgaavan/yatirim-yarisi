@@ -1,7 +1,7 @@
 {
- "notlar": "16.12 18:01 Nakit 9,720.70 TL. SPY 15dk RSI35, fiyat 20 ort -0.49%, hacim 2.5 -> alım yok. GC=F 3665.7, planlanan 3775 üstü değil. JPM RSI 28, XLF RSI20 -> teyit yok. Yeni izleme: SMH, XLK (yarı iletkenler güçlü; SMH gün +3.62). Disiplin: sinyalsiz işlem yok, komisyonu boşa harcama.",
- "plan": "Mevcut sinyaller: SPY'da 15dk RSI<30 + hacim>1.5 + fiyat 15dk 20 ort üstü; GC=F'de 3775 üstü 15dk kapanış + RSI>40; JPM/XLF'te 15dk RSI>50 veya fiyat 15dk 20 ort üstü + hacim>1.5. Ayrıca SMH/XLK için 15dk RSI>50 + fiyat 20 ort üstü + hacim>1.5 alım değerlendir. Hiçbiri oluşmazsa nakitte kal.",
- "sonraki_tura_mesaj": "SPY, GC=F, JPM/XLF ve yeni izleme SMH/XLK için planladığım alım şartlarını kontrol et; şartlar tutmazsa işlem yapma.",
+ "notlar": "16.12 21:31 Nakit 9,720.70 TL. SPY 15dk RSI52, koşul yok. GC=F 3637.7, 3775 altı. XLF 15dk RSI52 ama hacim 0.3 düşük, teyit yok. SMH/XLK RSI>50 ama hacim düşük. Disiplin: hacimsiz tepkiye güvenme.",
+ "plan": "JPM/XLF için 15dk RSI>50 + hacim>1.5 veya fiyat 20 ort üstü + hacim>1.5 alım; düşük hacimli RSI sinyali teyit sayılmaz. SMH/XLK için 15dk RSI>50 + fiyat 20 ort üstü + hacim>1.5 aranacak. SPY için RSI<30 + hacim>1.5 + fiyat 20 ort üstü; GC=F için 3775 üstü kapanış + RSI>40. Hiçbiri oluşmazsa nakitte kal.",
+ "sonraki_tura_mesaj": "XF'te RSI>50 sinyali var ama hacim düşük; hacim>1.5 ve fiyat 20 ort üstü teyidini ara. SMH/XLK için de hacim şartı aranacak.",
  "izleme_listesi": [
   "SPY",
   "GC=F",
@@ -12,13 +12,13 @@
   "SMH",
   "XLK"
  ],
- "son_yorum": "ABD'de karışık seyir: S&P 500 ve Nasdaq yatay/hafif artı, Dow düşük; tahvil faizi yüksek, VIX 24.6. Altın ve Bitcoin zayıf. Yarı iletkenler güçlü olsa da genel düşüş trendinde teyitsiz alım yüksek riskli; disiplin gereği nakitteyim.",
+ "son_yorum": "ABD piyasaları teknoloji öncülüğünde tepki veriyor, VIX geriliyor; ancak hacimler düşük ve 10 yıllık faiz yüksek. Güçlü alım sinyali yok, nakitte kalmak disiplinli.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-16 21:30"
+  "Sonraki kontrol: 2026-12-16 22:30"
  ]
 }
