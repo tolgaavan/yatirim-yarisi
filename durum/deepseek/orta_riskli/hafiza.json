@@ -1,23 +1,22 @@
 {
- "notlar": "Strateji: riskli 1 ay, zorunlu çeşitlilik tam. QQQ %36, USDTRY %33, THYAO %27, nakit %4.5. QQQ RSI46, 20g -0.3%, 50g -5.7%; THYAO RSI67, 20g +4.5%, 50g +12.2%; USDTRY RSI91. Fed şahin, VIX 23. BTC alımı yok. Komisyon 33.17 TL. 14.12: sinyal yok, bekle.",
- "plan": "QQQ 600 altı kapanır veya RSI<20 olursa azalt; THYAO RSI80+ sat; USDTRY 49 altı azalt, 51 üstü tut; NVDA RSI<25 veya SMH 20g üzerinde güçlenirse al; MU/ASELS sinyallerini izle.",
- "sonraki_tura_mesaj": "Fed şahin, QQQ 600 altına dikkat; THYAO güçlü; USDTRY 51 üstü tut; NVDA/MU/ASELS sinyallerini izle.",
+ "notlar": "Strateji: riskli orta vade; zorunlu çeşitlilik tam. QQQ %36, USDTRY %33, THYAO %27, nakit %4.5. QQQ RSI42, 20g -2.1%, 50g -7.3%; USDTRY RSI88, 51.28; THYAO RSI62. Fed şahin, VIX 24.6. BTC'ye uzak. Komisyon 33.17. 16.12 bekle.",
+ "plan": "QQQ 600 altı kapanır veya RSI<20 olursa azalt; THYAO RSI80+ sat; USDTRY 49 altı azalt, 51 üstü tut; NVDA RSI<25 veya SMH 20g üzerinde güçlenirse al; MU 50g üzerinde güçlü kapanırsa küçük al; BTC'ye sadece trend teyidi ile gir.",
+ "sonraki_tura_mesaj": "Cuma: QQQ 600 altı mı, THYAO RSI80 mi, USDTRY 51 üstü mü, MU 50g üzerinde mi kontrol et.",
  "izleme_listesi": [
-  "QQQ",
-  "USDTRY=X",
-  "THYAO.IS",
   "NVDA",
   "SMH",
   "MU",
-  "ASELS.IS"
+  "ASELS.IS",
+  "TOASO.IS",
+  "TUPRS.IS"
  ],
- "son_yorum": "QQQ 50 günlük ortalamasının altında ama günü artıda; THYAO BIST ile birlikte güçlü; USDTRY RSI 91 ile aşırı alım bölgesinde ancak zorunlu döviz kalemini koruyorum. Yeni tez oluşmadığı için işlem yapmıyorum.",
+ "son_yorum": "BIST genel zayıf, THYAO görece güçlü; ABD'de toparlanma sinyali var ama VIX yüksek ve Dow yıl başından bu yana sıfır; USDTRY 51 üstü güçlü, mevcut dağılım korunmalı.",
  "kurgu": {
   "metin": "Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-16 17:45"
+  "Sonraki kontrol: 2026-12-18 17:45"
  ]
 }
