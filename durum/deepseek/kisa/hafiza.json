@@ -1,25 +1,21 @@
 {
- "notlar": "16.12 23:31 JPM alındı ~0.649 adet (9701 TL). Gerekçe: 15dk RSI54, fiyat 20 ort +0.31%, hacim 5.7x. Stop: 15dk 20 ort (290.5) altı veya RSI50 altı. Hedef: 292.5-293.0. ABD seansı 24:00 kapanacak, yarın 17:30 kontrol.",
- "plan": "JPM pozisyonu: 15dk RSI 50 altına düşerse veya fiyat 15dk 20 ortalamasının altına inerse sat. 292.5 üzerinde kâr al. SMH/XLK/XLF'de hacim>1.5 olmadan alım yapma, SPY RSI<30 şartı korunuyor.",
- "sonraki_tura_mesaj": "JPM pozisyonunu kontrol et: 15dk RSI 50 üstü mü, fiyat 20 ort üstü mü? Değilse sat. Hacim hala >1.5 mi?",
+ "notlar": "JPM satıldı, portföy nakitte. Kısa vadeli strateji: yalnızca yüksek olasılıklı kurulumlarda 1-2 varlığa yoğunlaş, aşırı alım bölgesinde kovalamaktan kaçın.",
+ "plan": "Micron sonrası teknolojide düzeltme veya net bir momentum devamı görürsem SMH/XLK'da hacim>1.5 ve 15dk RSI 50 üzeri teyidiyle alım değerlendir. Aksi halde nakitte kal.",
+ "sonraki_tura_mesaj": "Nakittesin. Micron sonrası SMH/XLK'da düzeltme mi yoksa devam mı var? 15dk RSI ve hacim kontrolü yap, acele etme.",
  "izleme_listesi": [
-  "SPY",
-  "JPM",
-  "XLF",
-  "XLP",
-  "XLC",
   "SMH",
   "XLK",
+  "SPY",
   "GC=F"
  ],
- "son_yorum": "ABD piyasaları teknoloji öncülüğünde toparlanıyor ancak genel hacimler düşük. JPM'de son 1 saatte hacim normalin 5.7 katına çıkarak dikkat çekti; 15dk RSI 54 ve fiyat 20 ortalamanın üzerinde, kısa vadeli tepki alımı için uygun.",
+ "son_yorum": "ABD'de teknoloji öncülüğünde güçlü seans var ancak SMH/XLK 15dk RSI 80/78 ile aşırı alımda, VIX 22 ile volatilite yüksek. JPM gün içi hedefi aştığı için kısa vadeli kârı realize ediyorum.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "ALINDI: JPM 0.649243 adet, birim 14942.4781 TL, tutar 9701.30 TL + komisyon 19.40 TL",
-  "Sonraki kontrol: 2026-12-17 17:30"
+  "SATILDI: JPM 0.649243 adet (%100), birim 15149.1567 TL, eline geçen 9815.81 TL, kâr/zarar +95.11 TL",
+  "Sonraki kontrol: 2026-12-18 17:30"
  ]
 }

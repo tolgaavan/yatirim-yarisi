@@ -238,16 +238,16 @@
 }
 },
 "JPM": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "JP Morgan Chase & Co.",
-"fk": 12.3,
+"fk": 12.4,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 2.18,
-"piyasa_degeri": 766262902784,
+"pddd": 2.24,
+"piyasa_degeri": 785286103040,
 "sektor": "Financial Services",
-"temettu_%": 2.24,
+"temettu_%": 2.26,
 "tur": "EQUITY"
 }
 },
@@ -546,10 +546,10 @@
 }
 },
 "XLC": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "State Street Communication Serv",
-"fk": 15.6,
+"fk": 15.8,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
 "pddd": null,
@@ -574,13 +574,13 @@
 }
 },
 "XLF": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "State Street Financial Select S",
-"fk": 14.9,
+"fk": 15.2,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 1.54,
+"pddd": 1.57,
 "piyasa_degeri": 53617238016,
 "sektor": null,
 "temettu_%": 1.45,
@@ -588,13 +588,13 @@
 }
 },
 "XLK": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-17",
 "v": {
 "ad": "State Street Technology Select ",
-"fk": 23.8,
+"fk": 24.8,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": null,
+"pddd": 1.08,
 "piyasa_degeri": 110050762752,
 "sektor": null,
 "temettu_%": 0.52,
