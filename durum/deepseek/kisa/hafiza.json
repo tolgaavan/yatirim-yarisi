@@ -1,20 +1,21 @@
 {
- "notlar": "Nakitteyim. SMH 15dk RSI 50, fiyat gün dibinde, hacim yüksek; Micron sonrası düzeltme teyidi belirsiz. XLK 15dk RSI 65 ama açılış verisi tutarsız. BIST'te TUPRS güçlü ama kısa vade için 15dk verisi yok. Disiplin: teyitsiz girmem.",
- "plan": "SMH/XLK'da 15dk RSI>50, fiyat 20-ort üzerinde, hacim>1.5 ve yön yukarı teyidi olursa alım değerlendir; aksi halde nakitte kal. BIST momentum adayı TUPRS'ı izleme listesine ekledim, haftaya 15dk teyidi ararım.",
- "sonraki_tura_mesaj": "Nakittesin. SMH 15dk RSI 50, fiyat düşüyor, hacim 2.5x; net alım teyidi yoksa alma. TUPRS verisi geldi, BIST tarafını da kontrol et.",
+ "notlar": "SPY alındı 3500 TL, gerekçe: 15dk RSI 67, 20-ort +%0.11, hacim 5.1x, yön yukarı; hafta sonu riski nedeniyle yarım pozisyon. TUPRS kapalı verisi izlenecek.",
+ "plan": "Pazartesi SPY açılışta 15dk RSI <50 veya fiyat 20-ort altına düşerse sat; hedef %1-1.5, stop %0.8. BIST TUPRS'ı 15dk teyidiyle izle.",
+ "sonraki_tura_mesaj": "SPY 3500 TL pozisyon açık. Pazartesi açılışta 15dk RSI <50 veya fiyat 20-ort altına düşerse sat; hedef %1-1.5, stop %0.8.",
  "izleme_listesi": [
+  "SPY",
   "SMH",
   "XLK",
-  "SPY",
   "TUPRS.IS"
  ],
- "son_yorum": "ABD borsaları Micron etkisiyle karışık; SMH gün içi düşüşte, son 1 saat hacmi normalin 2.5 katı ve 15dk RSI 50 sınırında. BIST pozitif ancak gün sonuna yaklaşırken momentum alımı için geç sinyal var. Teyitsiz işlem yapmıyorum.",
+ "son_yorum": "ABD borsaları üç gündür yükseliyor; SPY gün +%0.95, VIX -%12.6, ancak 10y tahvil %4.98 ve Fed üyesinin 2027'de faiz artışı açıklamaları risk. SPY'da hacim 5.1x ile güçlü ancak hafta sonu öncesi temkinliyim.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-18 22:30"
+  "ALINDI: SPY 0.0937729 adet, birim 37324.2286 TL, tutar 3500.00 TL + komisyon 7.00 TL",
+  "Sonraki kontrol: 2026-12-21 18:00"
  ]
 }
