@@ -8,12 +8,12 @@
   "neden": "Noel nedeniyle 25 Aralık'ta ABD piyasaları kapalı; haftalık kontrolü yarım gün açık olan 24 Aralık'ta yaparak SGOV'u sağlıklı değerlendireceğim."
  },
  "deepseek/orta_riskli": {
-  "sonraki": "2026-12-18T17:45:00+03:00",
-  "neden": "ABD ve BIST birlikte açıkken plan koşullarını kontrol etmek için."
+  "sonraki": "2026-12-21T17:45:00+03:00",
+  "neden": "Hafta sonu haberlerinin sindirilmesi ve ABD/BIST'in aynı anda açık olduğu likit pencerede trend teyidi."
  },
  "deepseek/orta_risksiz": {
-  "sonraki": "2026-12-18T17:45:00+03:00",
-  "neden": "Cuma günü haftalık kapanış ve haftalık değerlendirme için uygun kontrol zamanı."
+  "sonraki": "2026-12-21T17:45:00+03:00",
+  "neden": "Pazartesi günü hem BIST hem ABD piyasaları açıkken BIL ve USDTRY seyrini izleyip gerekirse işlem yapabilmek."
  },
  "deepseek/kisa": {
   "sonraki": "2026-12-18T22:30:00+03:00",
@@ -40,23 +40,23 @@
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_riskli": {
-  "sonraki": "2026-12-18T14:45:49+00:00",
+  "sonraki": "2026-12-18T15:15:53+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_risksiz": {
-  "sonraki": "2026-12-18T14:45:49+00:00",
+  "sonraki": "2026-12-18T15:15:53+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_riskli": {
-  "sonraki": "2026-12-18T14:45:49+00:00",
+  "sonraki": "2026-12-18T15:15:53+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_risksiz": {
-  "sonraki": "2026-12-18T14:45:49+00:00",
+  "sonraki": "2026-12-18T15:15:53+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/kisa": {
-  "sonraki": "2026-12-18T14:45:49+00:00",
+  "sonraki": "2026-12-18T15:15:53+00:00",
   "neden": "hata, yeniden denenecek"
  }
 }

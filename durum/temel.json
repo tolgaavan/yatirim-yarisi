@@ -294,16 +294,16 @@
 }
 },
 "MU": {
-"tarih": "2026-12-16",
+"tarih": "2026-12-18",
 "v": {
 "ad": "Micron Technology, Inc.",
-"fk": 10.5,
+"fk": 7.1,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 6.4,
-"piyasa_degeri": 888296046592,
+"pddd": 6.43,
+"piyasa_degeri": 893108158464,
 "sektor": "Technology",
-"temettu_%": 0.08,
+"temettu_%": 0.07,
 "tur": "EQUITY"
 }
 },

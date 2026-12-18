@@ -1,7 +1,7 @@
 {
- "notlar": "Strateji: riskli orta vade; zorunlu çeşitlilik tam. QQQ %36, USDTRY %33, THYAO %27, nakit %4.5. QQQ RSI42, 20g -2.1%, 50g -7.3%; USDTRY RSI88, 51.28; THYAO RSI62. Fed şahin, VIX 24.6. BTC'ye uzak. Komisyon 33.17. 16.12 bekle.",
- "plan": "QQQ 600 altı kapanır veya RSI<20 olursa azalt; THYAO RSI80+ sat; USDTRY 49 altı azalt, 51 üstü tut; NVDA RSI<25 veya SMH 20g üzerinde güçlenirse al; MU 50g üzerinde güçlü kapanırsa küçük al; BTC'ye sadece trend teyidi ile gir.",
- "sonraki_tura_mesaj": "Cuma: QQQ 600 altı mı, THYAO RSI80 mi, USDTRY 51 üstü mü, MU 50g üzerinde mi kontrol et.",
+ "notlar": "Strateji: riskli orta vade; zorunlu çeşitlilik tam. Ağırlıklar: QQQ %36.7, USDTRY %32.5, THYAO %26.4, nakit %4.4. QQQ RSI53, 20g +%3.2, 50g -%1.8; USDTRY RSI90, 51.415, 6ay zirve; THYAO RSI64, 336.0, 20g +%5.0. VIX 20.19, TNX 4.98; MU -%8.4 sonrası yarı iletken zayıf, NVDA RSI43, SMH 20g +%5.9 ama gün -%1.4; BTC 3ay -%44.6, trend yok. Komisyon 33.17. Zorunlu çeşitlilik tam.",
+ "plan": "QQQ 600 altı kapanır veya RSI<20 olursa azalt; THYAO RSI80+ sat; USDTRY 49 altı azalt, 51 üstü tut; NVDA RSI<25 veya SMH 20g üzerinde güçlenirse küçük al; MU yalnızca 50g üzerinde güçlü kapanırsa al; BTC trend teyidi olmadan girme. BIST tarafında TUPRS/ASELS fırsatı izlenebilir ama THYAO momentumu korunuyor.",
+ "sonraki_tura_mesaj": "Pazartesi: QQQ 50g üzerinde mi, USDTRY 51 üstü mü, THYAO RSI 70'e yaklaştı mı, MU 50g altında kalmaya devam mı kontrol et.",
  "izleme_listesi": [
   "NVDA",
   "SMH",
@@ -10,13 +10,13 @@
   "TOASO.IS",
   "TUPRS.IS"
  ],
- "son_yorum": "BIST genel zayıf, THYAO görece güçlü; ABD'de toparlanma sinyali var ama VIX yüksek ve Dow yıl başından bu yana sıfır; USDTRY 51 üstü güçlü, mevcut dağılım korunmalı.",
+ "son_yorum": "QQQ 50g hafif altında ama haftalık +%4.2 ile toparlanıyor; USDTRY RSI 90 ile 6 ay zirvesinde, TL koruması sürüyor; THYAO RSI 64 ile güçlü. MU -%8.4 ile çip tarafını baskıladı, VIX %20'ye gevşedi. Sıfırdan test edince mevcut ağırlıkları korumak komisyon ödemekten iyi.",
  "kurgu": {
   "metin": "Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-18 17:45"
+  "Sonraki kontrol: 2026-12-21 17:45"
  ]
 }
