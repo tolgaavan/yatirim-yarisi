@@ -1,24 +1,23 @@
 {
- "notlar": "Pozisyonlar: QQQ ~1411 TL, USDTRY ~1525 TL, THYAO ~3427 TL, nakit ~3262 TL. Strateji: TL riskini USD ve güçlü BIST hissesiyle dengele, zayıf ABD teknolojisinde temkinli ol. THYAO 20g üzerinde tut. USDTRY RSI 91 yüksek, 50 altına çekilmeden ekleme. BTC 46k ile 66k üzeri değil, uzak dur.",
- "plan": "THYAO 20g üzerinde kaldıkça tut; QQQ 20g altında kalırsa kalanı da azalt, 20g üzerine çıkarsa geri almayı değerlendir. USDTRY 50 altına sarkarsa ekle. BTC 66k üzerine toparlanmadıkça uzak dur; GC=F 20g üzerinde tutunursa küçük altın pozisyonu açmayı izle.",
- "sonraki_tura_mesaj": "QQQ kalan yarısı 20g altında kapanırsa azalt; THYAO 20g üzerinde tut; USD 50 altına çekilmeden ekleme; BTC 66k üzeri değilse uzak dur; GC=F 20g üzerinde tutunursa altın almayı değerlendir.",
+ "notlar": "Pozisyonlar: THYAO 3,476 TL, USDTRY 1,531 TL, QQQ 1,484 TL, nakit 3,262 TL; toplam 9,754 TL. THYAO 20g üzerinde güçlü, BofA satışı izle. QQQ 20g üzerinde, 50g altında. USD RSI 90 aşırı alım, 50 altına çekilmeden ekleme. BTC 44k, 66k altında uzak dur. Altın 20g altında, faiz artırımı ihtimali yüksek, uzak dur.",
+ "plan": "THYAO 20g üzerinde kaldıkça tut. QQQ 20g üzerinde kaldıkça tut, 50g üzerine çıkarsa nakitten ekle. USD RSI 90, 50 altına sarkarsa ekle. BTC 66k üzerine çıkmadan alma. GC=F 20g üzerinde ve RSI 50 üzerinde olursa araştır. TUPRS'ı izle.",
+ "sonraki_tura_mesaj": "QQQ 20g üzerinde tut, 50g üzerine çıkarsa ekle; THYAO 20g üzerinde tut; USD RSI 90, 50 altına çekilmeden ekleme; BTC 66k altı uzak dur; GC=F 20g altında; TUPRS izle.",
  "izleme_listesi": [
   "QQQ",
   "THYAO.IS",
-  "XU030.IS",
   "SPY",
-  "USDTRY=X",
   "GC=F",
-  "BTC-USD"
+  "BTC-USD",
+  "XU030.IS",
+  "TUPRS.IS"
  ],
- "son_yorum": "Fed sıkılaşması ve VIX'in 26 üzerinde seyretmesi ABD hisselerini baskılıyor; QQQ 20 günlük ortalamasının altında. THYAO petrol düşüşüyle güçlü, USDTRY yüksek RSI ile dirençte. Riskli varlıkları azaltıp bir süre nakit beklemek daha uygun.",
+ "son_yorum": "BIST günü yükselişle kapatıyor, THYAO güçlü; ABD'de 10 yıllık faiz %5'e yakın ve chip hisseleri baskılı, QQQ 20g üzerinde ama 50g altında; dolar RSI 90 aşırı alım, altın faiz artırımı beklentisiyle zayıf, BTC düşüşte. Bu ortamda nakitle bekleyip onaylanmış fırsatları kollamak en doğrusu.",
  "kurgu": {
   "metin": "Portföyü TL değer kaybına karşı ABD hissesi, döviz ve BIST endeksiyle dengeli kurup kriptoyla riski artırıyorum. Enflasyon ve faiz indirimi beklentisi nedeniyle TL'de kalmak yerine USD cinsi varlıkları ağırlıklandırıyorum. BIST'te endeks fonu, ABD'de QQQ ile büyüme, BTC ile küçük oynaklık alıyorum. Disiplinli haftalık kontrolle komisyonu düşük tutacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "SATILDI: QQQ 0.0434236 adet (%50), birim 32488.4899 TL, eline geçen 1407.95 TL, kâr/zarar -95.05 TL",
-  "Sonraki kontrol: 2026-12-18 17:30"
+  "Sonraki kontrol: 2026-12-25 17:30 (istediğin: 2026-12-24 17:30; bu portföy yalnızca her cuma kontrol edilir; ilk uygun güne alındı)"
  ]
 }

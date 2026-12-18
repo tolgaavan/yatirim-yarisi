@@ -588,13 +588,13 @@
 }
 },
 "XLK": {
-"tarih": "2026-12-17",
+"tarih": "2026-12-18",
 "v": {
 "ad": "State Street Technology Select ",
-"fk": 24.8,
+"fk": 25.4,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 1.08,
+"pddd": null,
 "piyasa_degeri": 110050762752,
 "sektor": null,
 "temettu_%": 0.52,

@@ -1,23 +1,21 @@
 {
- "notlar": "Strateji: düşük risk, %100 SGOV. Portföy 10.170,89 TL (+%1,71), komisyon 19,96 TL. USDTRY 51,20 RSI 91; VIX 26,13; 10Y %4,879; SGOV temettü %3,62, yıllık oynaklık %1. Fed sonrası kısa vadeli Hazine faizi cazip; işlem yapma. Sıfırdan test: yine SGOV alırdım.",
- "plan": "Haftalık USDTRY, VIX, 10Y ve SGOV fiyatını izle. USDTRY'de sert düşüş olmadıkça veya ABD kısa vadeli faizlerinde belirgin değişiklik olmadıkça SGOV'da kal. Portföy başlangıçtan %2'den fazla düşerse yeniden değerlendir.",
- "sonraki_tura_mesaj": "SGOV'da kal. USDTRY 51.20 yeni zirve; VIX 26.13. Fed faiz artışı sonrası kısa vadeli Hazine getirisi cazip. Haftalık verileri kontrol et.",
+ "notlar": "Strateji: düşük risk, %100 SGOV. Portföy 10,188.17 TL (+%1.88), komisyon 19.96 TL. USDTRY 51.42 RSI 90; VIX 20.31; 10Y %4.983; SGOV getiri %3.62, yıllık oynaklık %1. BIL getirisi benzer, komisyonla geçiş anlamsız. Sıfırdan test: yine SGOV alırdım.",
+ "plan": "Haftalık USDTRY, VIX, 10Y ve SGOV fiyatını izle. USDTRY'de sert düşüş veya ABD kısa vadeli faizlerinde belirgin değişiklik olmadıkça SGOV'da kal. Portföy başlangıçtan %2'den fazla düşerse yeniden değerlendir.",
+ "sonraki_tura_mesaj": "SGOV'da kal. USDTRY 51.42 RSI 90 aşırı; VIX 20.31, 10Y %4.98. ABD kısa faizlerinde ani değişim veya dolarda sert düşüş olmadıkça işlem yapma.",
  "izleme_listesi": [
   "SGOV",
   "BIL",
   "USDTRY=X",
   "GLD",
-  "TLT",
-  "^VIX",
-  "^TNX"
+  "TLT"
  ],
- "son_yorum": "VIX 26 ile yüksek, ABD borsaları Fed belirsizliğiyle satış baskısında; USDTRY 51.20 ile yeni zirve ve RSI 91 aşırı alımda. SGOV düşük oynaklık, dolar cinsi ve kısa vadeli Hazine faizi ile sermaye koruma hedefine uygun; TL nakitte faiz yok, altın/kripto çok oynak, uzun tahvil faiz riski taşıyor.",
+ "son_yorum": "USDTRY 51.42 ile yeni zirve bölgesinde, RSI 90 aşırı alım seviyesinde; VIX 20.3'e geriledi, 10Y tahvil faizi %4.98. SGOV fiyatı yatay, getiri ağırlıklı olarak dolar kaynaklı. BIST günü artıda olmasına rağmen 3 ayda %17.6 düştü. Düşük riskli duruş için SGOV en uygun araç.",
  "kurgu": {
   "metin": "Sermayeyi korumak önceliğim olduğu için 10 bin TL’nin tamamını düşük riskli, dolar cinsi ve kısa vadeli ABD Hazine bonosu taşıyan SGOV ETF’ine yatırdım. BIST hisseleri, altın, kripto ve uzun vadeli tahvillere göre çok daha düşük oynaklık sunar; TL nakit ise enflasyon karşısında faiz getirisi olmadan erir. Bu seçim, üç aylık vadede TL’nin olası değer kaybına karşı pasif bir korunma ve istikrarlı getiri hedefler.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-18 17:30"
+  "Sonraki kontrol: 2026-12-25 17:30 (istediğin: 2026-12-24 17:30; bu portföy yalnızca her cuma kontrol edilir; ilk uygun güne alındı)"
  ]
 }

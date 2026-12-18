@@ -1,11 +1,11 @@
 {
  "deepseek/uzun_riskli": {
-  "sonraki": "2026-12-18T17:30:00+03:00",
-  "neden": "Haftalık kontrol; BIST ve ABD piyasalarının kesiştiği saatte zorunlu çeşitliliği ve yeni sinyalleri değerlendirmek uygun."
+  "sonraki": "2026-12-25T17:30:00+03:00",
+  "neden": "Noel tatili nedeniyle 25 Aralık Cuma ABD piyasası kapalı; tüm piyasaların açık olduğu son işlem gününde kontrol edip haftalık değerlendirmeyi tamamlamak için."
  },
  "deepseek/uzun_risksiz": {
-  "sonraki": "2026-12-18T17:30:00+03:00",
-  "neden": "Haftalık cuma kontrolü; piyasalar açıkken verileri görmek."
+  "sonraki": "2026-12-25T17:30:00+03:00",
+  "neden": "Noel nedeniyle 25 Aralık'ta ABD piyasaları kapalı; haftalık kontrolü yarım gün açık olan 24 Aralık'ta yaparak SGOV'u sağlıklı değerlendireceğim."
  },
  "deepseek/orta_riskli": {
   "sonraki": "2026-12-18T17:45:00+03:00",
@@ -16,8 +16,8 @@
   "neden": "Cuma günü haftalık kapanış ve haftalık değerlendirme için uygun kontrol zamanı."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-18T17:30:00+03:00",
-  "neden": "Micron sonrası ABD teknoloji sektörünün açılış tepkisini ve yeni fırsatları görmek için."
+  "sonraki": "2026-12-18T22:30:00+03:00",
+  "neden": "ABD seansının ortasında SMH/XLK'daki düzeltmenin devamını veya toparlanma teyidini görmek için."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
