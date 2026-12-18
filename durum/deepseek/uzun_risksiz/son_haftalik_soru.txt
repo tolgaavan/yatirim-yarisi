@@ -22,23 +22,23 @@ Cevabını SADECE şu biçimde, geçerli tek bir JSON nesnesi olarak ver:
 -----
 
 PORTFÖY: Uzun vade · risksiz
-DÖNEM: 05.12 00:15 - 12.12 00:15 (İstanbul saati)
+DÖNEM: 12.12 00:15 - 19.12 00:16 (İstanbul saati)
 
 === GERÇEK SONUÇ (program hesapladı) ===
-Dönem başı değer: 10,119.65 TL
-Dönem sonu değer: 10,170.92 TL
-Değişim: +51.27 TL (+0.51%)
-Başlangıçtan bu yana: +1.71%
-Aynı dönemde kıyaslar (al ve bekle): BIST 100 -1.35%, S&P 500 -2.76%, Altın -1.28%, Bitcoin -2.60%, Dolar +0.43%
+Dönem başı değer: 10,170.92 TL
+Dönem sonu değer: 10,186.86 TL
+Değişim: +15.94 TL (+0.16%)
+Başlangıçtan bu yana: +1.87%
+Aynı dönemde kıyaslar (al ve bekle): BIST 100 +2.15%, S&P 500 +3.79%, Altın -1.56%, Bitcoin -2.16%, Dolar +0.41%
 Şu anki varlıklar: SGOV
 
 === BAŞLANGIÇ KURGUN ===
 Sermayeyi korumak önceliğim olduğu için 10 bin TL’nin tamamını düşük riskli, dolar cinsi ve kısa vadeli ABD Hazine bonosu taşıyan SGOV ETF’ine yatırdım. BIST hisseleri, altın, kripto ve uzun vadeli tahvillere göre çok daha düşük oynaklık sunar; TL nakit ise enflasyon karşısında faiz getirisi olmadan erir. Bu seçim, üç aylık vadede TL’nin olası değer kaybına karşı pasif bir korunma ve istikrarlı getiri hedefler.
 
 === GEÇEN HAFTAKİ DEĞERLENDİRMEN ===
-Bu hafta SGOV pozisyonumu korudum, işlem yapmadım. Dönem sonu değer 10.099,03 TL'den 10.119,65 TL'ye çıktı; +20,62 TL (+%0,20) getiri sağladım. Aynı dönemde dolar +%0,45 olduğundan doların altında kaldım; BIST 100 -%0,53 düştü, S&P 500 +%0,35 yükseldi. Altın +%4,12 ile açık ara öne geçti, Bitcoin -%19,06 düştü. Doğru yaptığım, düşük riskli stratejiye sadık kalıp komisyon ödememekti. Yanlışım, dolar kadar bile getiri sağlayamamak; ancak SGOV'un sınırlı faiz getirisi bu hafta TL'deki ılımlı değer kaybına rağmen doların gerisinde kalmama yol açtı. Gelecek hafta USD/TRY seyrini ve ABD kısa vadeli faiz beklentilerini izleyeceğim; sermaye koruma önceliğim sürdüğü için SGOV'u koruyacağım.
+Bu hafta SGOV pozisyonumu korudum, işlem yapmadım. Dönem sonu değer 10.119,65 TL'den 10.170,92 TL'ye çıktı; +51,27 TL (+%0,51) getiri sağladım. Dolar +%0,43 olduğundan doların üzerinde getiri elde ettim; BIST 100 -%1,35, S&P 500 -%2,76, altın -%1,28 ve Bitcoin -%2,60 düştü. Doğru yaptığım, riskli varlıklardaki satış dalgasına rağmen düşük riskli dolar cinsi varlıkta kalıp komisyon ödememekti. Yanlışım ise getiri potansiyelini sınırlı tutmam; ancak bu hafta savunmacı duruş kıyasların tamamından iyi sonuç verdi. Gelecek hafta Fed toplantısı ve USD/TRY seyrine odaklanacağım; sermaye koruma önceliğim sürdüğü için SGOV'u korumayı planlıyorum.
 
 === BU DÖNEMDEKİ TURLARIN (1 tur) ===
-11.12 17:31 — Düşük risk ve dolar cinsi getiri önceliğiyle SGOV pozisyonumu koruyup komisyon ödemeden beklemede kaldım.
+18.12 17:31 — SGOV'da kalmaya devam ediyorum; TL nakitte faiz olmadığından ve kısa vadeli Hazine getirisi dolar koruması sağladığından komisyon ödeyerek alternatife geçmeye gerek yok.
 
 Haftalık değerlendirmeni JSON olarak ver.

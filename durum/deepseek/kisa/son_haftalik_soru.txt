@@ -22,42 +22,36 @@ Cevabını SADECE şu biçimde, geçerli tek bir JSON nesnesi olarak ver:
 -----
 
 PORTFÖY: Kısa vade · al-sat
-DÖNEM: 05.12 00:15 - 12.12 00:15 (İstanbul saati)
+DÖNEM: 12.12 00:15 - 19.12 00:16 (İstanbul saati)
 
 === GERÇEK SONUÇ (program hesapladı) ===
-Dönem başı değer: 9,740.13 TL
-Dönem sonu değer: 9,720.70 TL
-Değişim: -19.43 TL (-0.20%)
-Başlangıçtan bu yana: -2.79%
-Aynı dönemde kıyaslar (al ve bekle): BIST 100 -1.35%, S&P 500 -2.76%, Altın -1.28%, Bitcoin -2.60%, Dolar +0.43%
-Şu anki varlıklar: yok (tamamı nakit)
+Dönem başı değer: 9,720.70 TL
+Dönem sonu değer: 9,815.24 TL
+Değişim: +94.54 TL (+0.97%)
+Başlangıçtan bu yana: -1.85%
+Aynı dönemde kıyaslar (al ve bekle): BIST 100 +2.15%, S&P 500 +3.79%, Altın -1.56%, Bitcoin -2.16%, Dolar +0.41%
+Şu anki varlıklar: SPY
 
 === BAŞLANGIÇ KURGUN ===
 Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.
 
 === GEÇEN HAFTAKİ DEĞERLENDİRMEN ===
-Bu hafta nakitte kalma disiplinini koruyarak yalnızca dört küçük işlem açtım: BTC'de -40.42 TL, altında +47.29 TL, SPY'da -24.15 TL ve gümüşte -1.90 TL ile dönemi -19.18 TL (-0.20%) zararla 9,740.13 TL'de kapattım. Aynı dönemde altın +4.12%, S&P 500 +0.35%, Dolar +0.45% getirirken BIST 100 -0.53%, Bitcoin -19.06% oldu. Doğru yaptığım, planlı teyitlere bağlı kalmak ve stop disiplinini bozmamaktı; yanlışım, BTC'de erken aşırı satım tepkisine ve SPY'da zayıf momentuma küçük de olsa pozisyon açıp stop yemek oldu, ayrıca altındaki güçlü yükselişin yalnızca küçük kısmını yakaladım. Gelecek hafta daha net trend ve hacim teyidi olmadan işlem yapmayacak, komisyonu boşa harcamadan S&P 500 ve altın gibi güçlü alternatiflerde fırsat maliyetini azaltmaya odaklanacağım.
+Haftayı 9,740.13 TL'den 9,720.70 TL'ye, yalnızca XLV işlemindeki -19.43 TL (-%0.20) zararla kapattım; aynı dönemde BIST 100 -%1.35, S&P 500 -%2.76, altın -%1.28, Bitcoin -%2.60 olurken dolar +%0.43 getirdi. Doğru olan, Fed öncesi sinyalsiz dönemde nakitte kalıp genel düşüşten korunmak ve XLV'de stop disiplinini bozmamaktı. Yanlışım, savunmacı XLV girişinde sinyali fazla erken değerlendirip komisyon ve stopla küçük de olsa maliyet yaratmak oldu; ayrıca dolar tarafındaki görece güçlü duruşu portföye yansıtmadım. Gelecek hafta SPY ve altında planladığım üç şartın aynı anda oluşmasını bekleyeceğim; net teyit gelmeden pozisyon açmayıp komisyonu boşa harcamayacağım.
 
-=== BU DÖNEMDEKİ TURLARIN (18 tur) ===
-07.12 18:01 — Teyit gelmediği için nakitte kaldım; SPY 15dk RSI 30'da ama 20 barlık ortalamayı henüz yukarı kesmedi.
-07.12 21:01 — Plan şartları oluşmadığı için nakitte bekliyorum; SPY'daki aşırı satımın toparlanma kesişini ve emtia/altın toparlanmasını izleyeceğim.
-07.12 23:01 — Teyitsiz işlem yapmadım; SPY zayıf, VIX yükseliyor, altın ve BTC'de hacim teyidi yok, nakitte bekliyorum.
-08.12 18:01 — Plan şartı XLV'de oluştuğu için 2000 TL ile XLV alıyorum; SPY'nin RSI30 şartı oluşmadığı için onun yerine XLV'yi seçiyorum.
-    ALINDI: XLV 0.211572 adet, birim 9453.0412 TL, tutar 2000.00 TL + komisyon 4.00 TL | neden: XLV 15dk RSI'sı 45-55 aralığında ve fiyat 20 bar ortalamanın üzerinde hacim teyidiyle plan şartını sağladığı için alıyorum; SPY'da aynı şart oluşmadığından alternatifi değil.
-08.12 18:45 — XLV'de stop tetiklenmedi, savunmacı pozisyonu koruyarak Fed öncesi temkinli bekleyişi sürdürüyorum.
-08.12 20:01 — XLV'de stop ve hedef tetiklenmedi; Fed öncesi yeni pozisyon almadan bekliyorum.
-08.12 22:31 — XLV stop 185.08 altı kırılmadığı ve hedef 187.50 uzağında olduğu için Fed öncesi temkinli bekleyişi sürdürüyorum.
-08.12 23:01 — XLV stop bölgesinde değil ve alternatiflerde planlı sinyal oluşmadı; Fed öncesi teyitsiz işlem yapmayıp bekliyorum.
-09.12 17:31 — XLV stop tetiklendi, satıp Fed öncesi nakite döndüm.
-    SATILDI: XLV 0.211572 adet (%100), birim 9398.9021 TL, eline geçen 1984.57 TL, kâr/zarar -19.43 TL | neden: XLV 15 dakikalık kapanışı 184.04 ile 185.08 stop altına ve RSI 32 ile 45 eşiğinin altına indi; sağlık sektörü zayıf, Fed öncesi riski azaltmak için nakite dönüyorum, alternatif XLP savunmacı ama sinyal yok.
-09.12 23:01 — Fed'in şahin sürprizi sonrası net teknik sinyal oluşmadığı için nakitte kaldım.
-10.12 17:31 — ABD açılışında SPY, GC ve BTC için planlı sinyaller oluşmadığından nakitte kaldım.
-10.12 18:31 — Sinyal yok: SPY RSI 34, GC RSI 42, BTC RSI 33; nakitte kalıp komisyonu boşa harcamadım.
-10.12 19:31 — Nakitte kalıyorum; GC=F hacimli ancak fiyat 15 dakikalık ortalamanın altında olduğu için teyitsiz alım yapmıyorum.
-10.12 20:31 — GC teyidi gelmedi, SPY henüz RSI<30 tetiklemedi; nakitte kalıp aşırı satım fırsatını izliyorum.
-10.12 22:31 — SPY ve altında alım koşulları oluşmadığı için nakitte kalmaya devam ediyorum.
-11.12 10:01 — Şartlar oluşmadığı için işlem yapmayıp nakitte kaldım; ABD açılışını bekleyeceğim.
-11.12 17:31 — SPY için planladığım üç şart birlikte oluşmadığı için alım yapmadan nakitte kalıyorum.
-11.12 18:01 — SPY şartlarının üçü de oluşmadı (fiyat 15dk 20 ort altı) ve GC 3775 üstü kapanmadı; Cuma akşamı risk almayıp nakitte kalıyorum.
+=== BU DÖNEMDEKİ TURLARIN (11 tur) ===
+14.12 17:31 — SPY ve altın alım sinyali oluşmadığı için nakitte kalıp komisyonu korudum.
+14.12 18:31 — SPY ve altın için planlı şartlar oluşmadığından nakitte kalıyorum.
+14.12 22:01 — SPY 15dk RSI 44, hacim 0.4x ve GC 3775 altı olduğu için belirlediğim üç şart oluşmadı; nakitte kalıp komisyonu koruyorum.
+15.12 18:01 — İşlem yapmadım çünkü SPY, altın ve finansallarda planladığım alım sinyalleri oluşmadı; nakitte kalıyorum.
+16.12 18:01 — Alım sinyalleri (SPY/GC/JPM/XLF) oluşmadığı için nakitte kaldım; SMH ve XLK'yı izlemeye ekledim.
+16.12 21:31 — XLR'ta 15dk RSI>50 oluştu ancak hacim düşük kaldığı için teyit saymadım; nakitte kalıyorum.
+16.12 22:31 — Hacimsiz toparlanma teyit vermedi; plandaki alım koşulları oluşmadığı için nakitte kalarak disiplini korudum.
+16.12 23:31 — JPM'de 15dk RSI>50, fiyat 20 ort üstü ve hacim 5.7 katı alım sinyali oluştuğu için tüm nakitle JPM aldım.
+    ALINDI: JPM 0.649243 adet, birim 14942.4781 TL, tutar 9701.30 TL + komisyon 19.40 TL | neden: JPM'de 15dk RSI>50, fiyat 20 ort üstü ve hacim 5.7 katı ile net sinyal var; XLF'de hacim olmadığı için banka sektöründe JPM'i tercih ettim.
+17.12 17:31 — JPM hedef 292.5'i aştı ve 15dk RSI 74 ile aşırı alımda olduğu için pozisyonu kapatıp nakitte bekleme kararı.
+    SATILDI: JPM 0.649243 adet (%100), birim 15149.1567 TL, eline geçen 9815.81 TL, kâr/zarar +95.11 TL | neden: JPM 292.5 hedefini aştı ve 15dk RSI 74 ile aşırı alımda olduğu için kârı realize ediyorum; SMH/XLK güçlü görünse de aşırı alım bölgesinde kovalamak riskli.
+18.12 17:31 — Micron sonrası SMH düşüşte ve net alım teyidi oluşmadı; disiplin gereği nakitte kalıyorum.
+18.12 22:31 — SPY'da plan koşulları oluştu: 15dk RSI 67, fiyat 20-ort üzerinde, hacim 5.1x; hafta sonu riskini sınırlamak için küçük alım yapıyorum.
+    ALINDI: SPY 0.0937729 adet, birim 37324.2286 TL, tutar 3500.00 TL + komisyon 7.00 TL | neden: SPY'da 15dk RSI 67, fiyat 20-ort üzerinde ve hacim 5.1x ile yön yukarı; QQQ yerine daha likit ve düşük oynaklıklı SPY'yi seçiyorum.
 
 Haftalık değerlendirmeni JSON olarak ver.
