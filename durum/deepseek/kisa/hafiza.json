@@ -1,21 +1,20 @@
 {
- "notlar": "SPY alındı 3500 TL, gerekçe: 15dk RSI 67, 20-ort +%0.11, hacim 5.1x, yön yukarı; hafta sonu riski nedeniyle yarım pozisyon. TUPRS kapalı verisi izlenecek.",
- "plan": "Pazartesi SPY açılışta 15dk RSI <50 veya fiyat 20-ort altına düşerse sat; hedef %1-1.5, stop %0.8. BIST TUPRS'ı 15dk teyidiyle izle.",
- "sonraki_tura_mesaj": "SPY 3500 TL pozisyon açık. Pazartesi açılışta 15dk RSI <50 veya fiyat 20-ort altına düşerse sat; hedef %1-1.5, stop %0.8.",
+ "notlar": "SPY 3500 TL (0.09377 adet) maliyet 3507 TL; 15dk RSI 73, 20-ort +%0.38. Satış tetiği: RSI<50 veya fiyat 20-ort altına düşerse. Hedef %1-1.5 (birim ~37697-37884 TL), stop %0.8 (birim ~37025 TL). Sinyalsiz işlem yok.",
+ "plan": "SPY'ı 20:00'da tekrar değerlendir. Hedefe yaklaşırsa veya 15dk RSI <50/20-ort altına inerse sat; aksi halde tut. Komisyon sonrası net kâr hedefi düşük olduğundan erken kâr realizasyonu yapma.",
+ "sonraki_tura_mesaj": "SPY 0.09377 adet açık, maliyet 3507 TL. 15dk RSI<50 veya fiyat 20-ort altına düşerse sat; hedef %1-1.5, stop %0.8. Şu an RSI 73, bekle.",
  "izleme_listesi": [
   "SPY",
   "SMH",
   "XLK",
   "TUPRS.IS"
  ],
- "son_yorum": "ABD borsaları üç gündür yükseliyor; SPY gün +%0.95, VIX -%12.6, ancak 10y tahvil %4.98 ve Fed üyesinin 2027'de faiz artışı açıklamaları risk. SPY'da hacim 5.1x ile güçlü ancak hafta sonu öncesi temkinliyim.",
+ "son_yorum": "ABD'de açılış pozitif, SPY %0.35 artıda; 15dk RSI 73 kısa vadede aşırı alıma yakın ama yön yukarı. SMH %2.26 düşerek yarı iletkende zayıflık gösteriyor. SPY'da küçük pozisyonla trendi izlemek makul.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "ALINDI: SPY 0.0937729 adet, birim 37324.2286 TL, tutar 3500.00 TL + komisyon 7.00 TL",
-  "Sonraki kontrol: 2026-12-21 18:00"
+  "Sonraki kontrol: 2026-12-21 20:00"
  ]
 }
