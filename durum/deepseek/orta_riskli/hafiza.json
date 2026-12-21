@@ -1,8 +1,10 @@
 {
- "notlar": "Strateji: riskli orta vade; zorunlu çeşitlilik tam. Ağırlıklar: QQQ %36.7, USDTRY %32.5, THYAO %26.4, nakit %4.4. QQQ RSI53, 20g +%3.2, 50g -%1.8; USDTRY RSI90, 51.415, 6ay zirve; THYAO RSI64, 336.0, 20g +%5.0. VIX 20.19, TNX 4.98; MU -%8.4 sonrası yarı iletken zayıf, NVDA RSI43, SMH 20g +%5.9 ama gün -%1.4; BTC 3ay -%44.6, trend yok. Komisyon 33.17. Zorunlu çeşitlilik tam.",
- "plan": "QQQ 600 altı kapanır veya RSI<20 olursa azalt; THYAO RSI80+ sat; USDTRY 49 altı azalt, 51 üstü tut; NVDA RSI<25 veya SMH 20g üzerinde güçlenirse küçük al; MU yalnızca 50g üzerinde güçlü kapanırsa al; BTC trend teyidi olmadan girme. BIST tarafında TUPRS/ASELS fırsatı izlenebilir ama THYAO momentumu korunuyor.",
- "sonraki_tura_mesaj": "Pazartesi: QQQ 50g üzerinde mi, USDTRY 51 üstü mü, THYAO RSI 70'e yaklaştı mı, MU 50g altında kalmaya devam mı kontrol et.",
+ "notlar": "Strateji: riskli orta vade; zorunlu çeşitlilik tam. Ağırlıklar: QQQ %36.9, USDTRY %32.3, THYAO %26.4, nakit %4.4. QQQ RSI56 20g +4.4% 50g -0.2%; USDTRY RSI90 6ay zirve; THYAO RSI66 20g +6% 50g +12.9%. VIX 17.15, TNX 5.026. MU 50g +1.1% ama gün zayıf; NVDA RSI47 50g -18.5%; BTC 3ay -45%, trend yok. Komisyon 33.17. Zorunlu çeşitlilik tam.",
+ "plan": "QQQ 640 altı kapanır veya RSI<35 olursa azalt; THYAO RSI80+ veya 6ay zirvesine dayanırsa sat; USDTRY RSI90+ olduğundan 52.5 üzeri kar al, 50 altına inerse azalt; NVDA RSI<30 veya SMH 20g üzerinde güçlü kapanırsa küçük al; MU yalnızca 50g üzerinde güçlü günlük kapanışta al; BTC trend teyidi olmadan girme. BIST'te THYAO güçlü, ASELS/TUPRS ikinci fırsat olarak izlenmeli.",
+ "sonraki_tura_mesaj": "Çarşamba: QQQ 20g üzerinde mi, USDTRY RSI 90'dan gevşedi mi, THYAO RSI 70'e yaklaştı mı, SMH 20g +6 üzerinde kalıyor mu kontrol et.",
  "izleme_listesi": [
+  "QQQ",
+  "THYAO.IS",
   "NVDA",
   "SMH",
   "MU",
@@ -10,13 +12,13 @@
   "TOASO.IS",
   "TUPRS.IS"
  ],
- "son_yorum": "QQQ 50g hafif altında ama haftalık +%4.2 ile toparlanıyor; USDTRY RSI 90 ile 6 ay zirvesinde, TL koruması sürüyor; THYAO RSI 64 ile güçlü. MU -%8.4 ile çip tarafını baskıladı, VIX %20'ye gevşedi. Sıfırdan test edince mevcut ağırlıkları korumak komisyon ödemekten iyi.",
+ "son_yorum": "ABD'de Noel Baba rallisi beklentisiyle endeksler güçlü, VIX düşük; ancak 10y tahvil %5 üzerinde baskı unsuru. BIST'te THYAO momentumu sağlam, dolar aşırı alım bölgesinde (RSI 90), kripto hâlâ zayıf. Mevcut dağılım bu görünüme uygun; yeni teyitli sinyal yok.",
  "kurgu": {
   "metin": "Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-21 17:45"
+  "Sonraki kontrol: 2026-12-23 17:45"
  ]
 }

@@ -8,12 +8,12 @@
   "neden": "Noel nedeniyle 25 Aralık'ta ABD piyasaları kapalı; haftalık kontrolü yarım gün açık olan 24 Aralık'ta yaparak SGOV'u sağlıklı değerlendireceğim."
  },
  "deepseek/orta_riskli": {
-  "sonraki": "2026-12-21T17:45:00+03:00",
-  "neden": "Hafta sonu haberlerinin sindirilmesi ve ABD/BIST'in aynı anda açık olduğu likit pencerede trend teyidi."
+  "sonraki": "2026-12-23T17:45:00+03:00",
+  "neden": "BIST (18:00'a) ve ABD (17:30 sonrası) piyasaları aynı anda açık; hafta ortası ABD momentum ve dolar aşırı alımının teyidi izlenebilir."
  },
  "deepseek/orta_risksiz": {
-  "sonraki": "2026-12-21T17:45:00+03:00",
-  "neden": "Pazartesi günü hem BIST hem ABD piyasaları açıkken BIL ve USDTRY seyrini izleyip gerekirse işlem yapabilmek."
+  "sonraki": "2026-12-23T17:40:00+03:00",
+  "neden": ""
  },
  "deepseek/kisa": {
   "sonraki": "2026-12-21T18:00:00+03:00",
