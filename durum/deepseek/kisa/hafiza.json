@@ -1,19 +1,19 @@
 {
- "notlar": "SPY 0.09377 adet, maliyet 3507 TL (birim ~37398 TL). Anlık 37554 TL, 15dk RSI 59. Satış: RSI<50 veya 37400 altı; hedef 37890+ veya RSI>70. Şu an aralıktayım; satarsam net kâr yalnızca ~7 TL, hedef değil.",
- "plan": "23:00'da SPY'ı kontrol et: 37890 üzeri veya 15dk RSI>70 olursa sat; 37400 altı veya RSI<50 olursa sat; aksi halde tut. PCE sonrası düşük hacim nedeniyle ani harekete karşı stop/hedefe sadık kal.",
- "sonraki_tura_mesaj": "SPY 0.09377 açık, maliyet 3507 TL. 15dk RSI 59, fiyat 37554 TL. Sat: 37400 altı veya RSI<50; hedef 37890+ veya RSI>70. Aralıkta bekle.",
+ "notlar": "SPY 0.0937729 adet, maliyet 3507 TL (birim 37324). Anlık 37567 TL, 15dk RSI 58. Satış: 37400 altı veya RSI<50; hedef 37890+ veya RSI>70. Aralıktayım; satarsam net kâr yalnızca ~8 TL, hedef değil.",
+ "plan": "22.12 18:00'da SPY'ı kontrol et: 37890 veya RSI>70 olursa sat; 37400 veya RSI<50 olursa sat. Düşük hacimli tatil haftasında stop/hedefe sadık kal; sinyalsiz yeni pozisyon açma.",
+ "sonraki_tura_mesaj": "SPY 0.09377 açık, maliyet 3507 TL. 15dk RSI 58, fiyat 37567 TL. Sat: 37400 altı veya RSI<50; hedef 37890+ veya RSI>70. 22.12 18:00 kontrol.",
  "izleme_listesi": [
   "SPY",
   "SMH",
   "XLK"
  ],
- "son_yorum": "SPY gün +%0.38, 15dk RSI 59, hacim normalin 0.2 katı; PCE sonrası piyasa sakin, S&P 5 günlük +%4.69. Tahvil faizi %5.02 yükseliyor, kısa vadede temkinliyim.",
+ "son_yorum": "Noel haftası açılışında S&P 500 pozitif, VIX 17 ile sakin; SPY yatay, 15dk RSI 58 ve hacim normalin 0.2 katı çok durgun. Kripto düşüşte. Disiplinli bekliyorum.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-21 23:00"
+  "Sonraki kontrol: 2026-12-22 18:00"
  ]
 }

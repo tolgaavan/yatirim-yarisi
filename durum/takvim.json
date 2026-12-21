@@ -16,8 +16,8 @@
   "neden": ""
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-21T23:00:00+03:00",
-  "neden": "ABD seansı kapanmadan önce hedef/stop kontrolü yapmak için"
+  "sonraki": "2026-12-22T18:00:00+03:00",
+  "neden": "ABD piyasası 17:30'da açılıyor; SPY pozisyonu için açılış sonrası hacim ve fiyatı görmek istiyorum."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
@@ -40,23 +40,23 @@
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_riskli": {
-  "sonraki": "2026-12-21T20:01:15+00:00",
+  "sonraki": "2026-12-21T20:31:24+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_risksiz": {
-  "sonraki": "2026-12-21T20:01:15+00:00",
+  "sonraki": "2026-12-21T20:31:24+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_riskli": {
-  "sonraki": "2026-12-21T20:01:15+00:00",
+  "sonraki": "2026-12-21T20:31:24+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_risksiz": {
-  "sonraki": "2026-12-21T20:01:15+00:00",
+  "sonraki": "2026-12-21T20:31:24+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/kisa": {
-  "sonraki": "2026-12-21T20:01:15+00:00",
+  "sonraki": "2026-12-21T20:31:24+00:00",
   "neden": "hata, yeniden denenecek"
  }
 }
