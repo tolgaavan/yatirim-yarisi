@@ -1,20 +1,19 @@
 {
- "notlar": "SPY 3500 TL (0.09377 adet) maliyet 3507 TL; 15dk RSI 73, 20-ort +%0.38. Satış tetiği: RSI<50 veya fiyat 20-ort altına düşerse. Hedef %1-1.5 (birim ~37697-37884 TL), stop %0.8 (birim ~37025 TL). Sinyalsiz işlem yok.",
- "plan": "SPY'ı 20:00'da tekrar değerlendir. Hedefe yaklaşırsa veya 15dk RSI <50/20-ort altına inerse sat; aksi halde tut. Komisyon sonrası net kâr hedefi düşük olduğundan erken kâr realizasyonu yapma.",
- "sonraki_tura_mesaj": "SPY 0.09377 adet açık, maliyet 3507 TL. 15dk RSI<50 veya fiyat 20-ort altına düşerse sat; hedef %1-1.5, stop %0.8. Şu an RSI 73, bekle.",
+ "notlar": "SPY 0.09377 adet, toplam maliyet 3507 TL (komisyon dahil birim ~37400 TL). 15dk RSI 59, 15dk 20-ort +%0.07, gün +0.27. Satış: RSI<50 veya 37400 altı; hedef 37890+ veya RSI>70. SPY haftalık +4.58, 20g +%1.60, 50g -%1.70. Kısa vade disiplini: sinyal bozulmadan satmam, komisyon 7 TL.",
+ "plan": "21:30'da SPY'ı kontrol et: 37890 üzeri veya 15dk RSI>70 olursa sat; 37400 altı veya RSI<50 olursa sat. Aksi halde tut. Net kâr hedefi en az 10-15 TL, erken kâr realizasyonu yapma.",
+ "sonraki_tura_mesaj": "SPY 0.09377 açık, maliyet 3507 TL. 15dk RSI<50 veya 37400 altına düşerse sat; 37890 üzeri veya RSI>70 olursa sat. Şu an RSI 59, tut.",
  "izleme_listesi": [
   "SPY",
   "SMH",
-  "XLK",
-  "TUPRS.IS"
+  "XLK"
  ],
- "son_yorum": "ABD'de açılış pozitif, SPY %0.35 artıda; 15dk RSI 73 kısa vadede aşırı alıma yakın ama yön yukarı. SMH %2.26 düşerek yarı iletkende zayıflık gösteriyor. SPY'da küçük pozisyonla trendi izlemek makul.",
+ "son_yorum": "ABD endeksleri Noel kısa haftasına alıcılı başladı; SPY 15dk RSI 59 ve 20 çubuk ortalamasının üzerinde. Tahvil faizi %5.01, VIX 17.7; risk iştahı toparlanıyor. SPY hedef bölgesinin (%1-1.5) altında ve stop bölgesinden uzak, satış için erken.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-21 20:00"
+  "Sonraki kontrol: 2026-12-21 21:30"
  ]
 }
