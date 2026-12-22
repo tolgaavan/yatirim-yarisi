@@ -1,21 +1,22 @@
 {
- "notlar": "SPY satıldı, tamamı nakit ~9.808 TL. Teknoloji (SMH -%5.6, XLK -%2.8) ve S&P 500 satışı var; 15dk RSI'lar aşırı satımda ama momentum bozuk. Yeni alım için: 15dk RSI>50 ve hacim artışı veya dip dönüş sinyali bekle. Komisyona dikkat; sık işlem yapma.",
- "plan": "ABD seansında SPY/SMH/XLK 15dk RSI toparlanması veya güçlü hacimli dönüş sinyali bekle; sinyalsiz yeni pozisyon yok. Bir sonraki kontrol 22:00'da ABD seansını değerlendir. Kriptoda BTC aylık -%23.8, acele etme.",
- "sonraki_tura_mesaj": "SPY satıldı, nakit ~9.808 TL. 22.12 akşamı ABD seansını izle: SMH/XLK 15dk RSI toparlanırsa veya S&P 500 20 bar ort üstüne çıkarsa kısa al-sat fırsatı ara. Yoksa bekle.",
+ "notlar": "Nakit 9.807 TL. SPY 15dk RSI 53, hacim 1.9 kat, 20 ort üzeri +%0.14; sinyal zayıf, işlem yapmadım. Teknoloji satışı, yarın PCE riski. İzleme listesine XLE/XOM eklendi. Kısa vade: sadece net sinyalde al, komisyonu koru.",
+ "plan": "23.12 17:30'da ABD açılışında PCE sonrası SPY/SMH/XLK 15dk RSI>50, fiyat 20 ort üzerinde, hacim artışı ile net dönüş sinyali ara. Sinyal yoksa nakitte kal. XLE/XOM petrol desteğiyle güçlü, takip et.",
+ "sonraki_tura_mesaj": "Yarın 17:30'da ABD açılışında PCE sonrası tepkiye bak; SPY/SMH/XLK 15dk RSI>50, fiyat 20 ort üzerinde ve hacim artışı varsa alımı düşün, yoksa bekle. XLE güçlü sektör olarak listede.",
  "izleme_listesi": [
   "SPY",
   "SMH",
   "XLK",
-  "AMD"
+  "AMD",
+  "XLE",
+  "XOM"
  ],
- "son_yorum": "ABD borsaları satıcılı; S&P 500 -%0.73, Nasdaq -%1.33, 10 yıllık tahvil faizi %5.0 ve çip ihracat kontrolü haberleri teknolojiyi vuruyor. SPY 15dk RSI 35 ve fiyat 37.386 TL ile 37.400 stop altına indi; plan gereği satıyorum.",
+ "son_yorum": "ABD'de teknoloji satışı sürüyor; SMH -%4.80, XLK -%2.34, SPY -%0.45. SPY 15dk RSI 53 ve hacim 1.9 kat ile toparlanıyor ama 20 ort üzeri fark sadece +%0.14; tahvil faizi %5.01 ve VIX 17 temkinli. Yarın PCE öncesi pozisyon açmak riskli.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "SATILDI: SPY 0.0937729 adet (%100), birim 37386.1523 TL, eline geçen 3498.80 TL, kâr/zarar -8.20 TL",
-  "Sonraki kontrol: 2026-12-22 22:00"
+  "Sonraki kontrol: 2026-12-23 17:30"
  ]
 }

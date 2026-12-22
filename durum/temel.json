@@ -42,14 +42,14 @@
 }
 },
 "AMD": {
-"tarih": "2026-11-13",
+"tarih": "2026-12-22",
 "v": {
 "ad": "Advanced Micro Devices, Inc.",
-"fk": 125.1,
+"fk": 101.3,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 14.04,
-"piyasa_degeri": 959943081984,
+"pddd": 11.37,
+"piyasa_degeri": 784865230848,
 "sektor": "Technology",
 "temettu_%": 0.0,
 "tur": "EQUITY"
