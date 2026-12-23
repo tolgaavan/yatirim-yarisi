@@ -1,21 +1,23 @@
 {
- "notlar": "Nakit 9,807.61 TL. Sinyal kriteri: 15dk RSI>50, fiyat 20 çubuk ortalaması üzeri, hacim normalin üzeri. 23.12 17:31 itibarıyla SPY RSI 49/hacim 0.7, SMH RSI 32, XLK RSI 37, XLE RSI 40; hiçbiri kriteri karşılamıyor. Çip satışı sürüyor, acele etme. XLE güçlü sektör ama kısa vade zayıf; 50 üstüne geçmeden alım yok.",
- "plan": "23.12 21:30'da ABD seansında SPY/SMH/XLK/XLE için 15dk RSI>50, fiyat 20 ort üzerinde ve hacim artışı kombinasyonunu ara. Sinyal yoksa nakitte kal; XLE/XOM 15dk RSI 50 üstüne geçerse ve enerji güçlü kalırsa küçük alım düşün.",
- "sonraki_tura_mesaj": "21:30 kontrol: SPY/SMH/XLK/XLE 15dk RSI>50, fiyat 20 ort üzerinde, hacim artışı var mı? Sinyal yoksa alma. XLE günlük güçlü ama 15dk RSI 40 altı; 50 üstüne geçmeden erken alım yapma.",
+ "notlar": "Sinyal kriteri: 15dk RSI>50, fiyat 20 çubuk ortalaması üzeri, hacim normalin üzeri. 23.12 21:31 itibarıyla SPY RSI 68/hacim 0.2, SMH -%4.2 günlük, XLK -%1.68/hacim 0.2, XLE +%1.64/hacim 0.1, XOM hacim 0.2; hiçbiri hacim teyidini karşılamıyor. Noel öncesi hacim düşük; 24 Aralık ABD yarım gün, 25 kapalı. Hacimsiz sinyale girmem; DIS günlük +%3.48 ile izlemeye değer.",
+ "plan": "24 Aralık 18:00'de ABD yarım gün seansında XLE/XOM/DIS için 15dk RSI>50, fiyat 20 ort üzeri ve hacim normalin üstü mü bak. Noel tatili riski nedeniyle yalnızca üç koşul da net oluşursa en fazla 2,000 TL'lik tek pozisyon aç; aksi halde 26 Aralık'a kadar nakitte kal.",
+ "sonraki_tura_mesaj": "24.12 18:00 kontrol: XLE/XOM/DIS 15dk RSI>50, fiyat 20 çubuk ortalaması üzerinde ve hacim normalin üstünde mi? Üçü de teyit ederse en fazla 2.000 TL'lik tek alım; sinyal yoksa nakitte kal ve 26 Aralık'ı bekle.",
  "izleme_listesi": [
   "SPY",
   "SMH",
   "XLK",
   "XLE",
-  "XOM"
+  "XOM",
+  "DIS",
+  "AMD"
  ],
- "son_yorum": "PCE sonrası ABD açılışında risk iştahı zayıf; SMH %6.2, XLK %3.1 düşerken SPY 15dk RSI 49 ve hacim normalin altında. Planladığım dönüş sinyali (15dk RSI>50, fiyat 20 ort üzeri, hacim artışı) oluşmadı. XLE günlük güçlü görünse de 15dk RSI 40 ile hâlâ zayıf. Nakitte kalmak en disiplinli karar.",
+ "son_yorum": "ABD'de Noel öncesi düşük hacimli seans: SPY 15dk RSI 68 ve fiyat 20 çubuk üzerinde ancak hacim normalin 0.2 katı; XLE günlük +1.64 ile güçlü ama hacim 0.1 kat. SMH -4.2 ile çip satışı sürüyor, AMD -5.18 zayıf. Üç sinyalin üçü de oluşmadığı için alım teyidi yok.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-23 21:30"
+  "Sonraki kontrol: 2026-12-24 18:00"
  ]
 }
