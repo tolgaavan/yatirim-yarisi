@@ -42,14 +42,14 @@
 }
 },
 "AMD": {
-"tarih": "2026-12-22",
+"tarih": "2026-12-23",
 "v": {
 "ad": "Advanced Micro Devices, Inc.",
-"fk": 101.3,
+"fk": 100.0,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 11.37,
-"piyasa_degeri": 784865230848,
+"pddd": 11.22,
+"piyasa_degeri": 774289293312,
 "sektor": "Technology",
 "temettu_%": 0.0,
 "tur": "EQUITY"
@@ -560,16 +560,16 @@
 }
 },
 "XLE": {
-"tarih": "2026-11-20",
+"tarih": "2026-12-23",
 "v": {
 "ad": "State Street Energy Select Sect",
-"fk": 15.1,
+"fk": 13.5,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 1.16,
-"piyasa_degeri": 46373699584,
+"pddd": 1.17,
+"piyasa_degeri": 39193612288,
 "sektor": null,
-"temettu_%": 2.18,
+"temettu_%": 2.45,
 "tur": "ETF"
 }
 },
@@ -588,10 +588,10 @@
 }
 },
 "XLK": {
-"tarih": "2026-12-22",
+"tarih": "2026-12-23",
 "v": {
 "ad": "State Street Technology Select ",
-"fk": 25.2,
+"fk": 25.1,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
 "pddd": null,
@@ -641,6 +641,20 @@
 "sektor": null,
 "temettu_%": 1.39,
 "tur": "ETF"
+}
+},
+"XOM": {
+"tarih": "2026-12-23",
+"v": {
+"ad": "ExxonMobil Holdings Corporation",
+"fk": 16.0,
+"fk_tur": "son 12 ay",
+"para_birimi": "USD",
+"pddd": 2.42,
+"piyasa_degeri": 643660513280,
+"sektor": "Energy",
+"temettu_%": 2.85,
+"tur": "EQUITY"
 }
 },
 "XU030.IS": {
