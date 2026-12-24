@@ -5,32 +5,32 @@
   "QQQ": {
    "adet": 0.07599135097916637,
    "maliyet_tl": 2630.25,
-   "son_fiyat_tl": 34906.46438728273
+   "son_fiyat_tl": 34962.33617068268
   },
   "BTC-USD": {
    "adet": 0.00041822436103883774,
    "maliyet_tl": 1503.0,
-   "son_fiyat_tl": 2464175.9639178514
+   "son_fiyat_tl": 2485025.896878764
   },
   "GC=F": {
    "adet": 0.005116911306908809,
    "maliyet_tl": 1002.0,
-   "son_fiyat_tl": 188518.519821167
+   "son_fiyat_tl": 188820.26524543762
   },
   "THYAO.IS": {
    "adet": 4.6801872074882995,
    "maliyet_tl": 1503.0,
-   "son_fiyat_tl": 344.25
+   "son_fiyat_tl": 343.25
   },
   "USDTRY=X": {
    "adet": 39.54601075860157,
    "maliyet_tl": 2004.0,
-   "son_fiyat_tl": 51.542999267578125
+   "son_fiyat_tl": 51.6254997253418
   },
   "TLT": {
    "adet": 0.2936221652272235,
    "maliyet_tl": 1202.4,
-   "son_fiyat_tl": 4117.770180027466
+   "son_fiyat_tl": 4124.361141547852
   }
  },
  "odenen_komisyon_tl": 31.033190599098464
