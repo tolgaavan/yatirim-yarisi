@@ -1,23 +1,24 @@
 {
- "notlar": "Sinyal kriteri: 15dk RSI>50, fiyat 20 çubuk ortalaması üzeri, hacim normalin üzeri. 23.12 21:31 itibarıyla SPY RSI 68/hacim 0.2, SMH -%4.2 günlük, XLK -%1.68/hacim 0.2, XLE +%1.64/hacim 0.1, XOM hacim 0.2; hiçbiri hacim teyidini karşılamıyor. Noel öncesi hacim düşük; 24 Aralık ABD yarım gün, 25 kapalı. Hacimsiz sinyale girmem; DIS günlük +%3.48 ile izlemeye değer.",
- "plan": "24 Aralık 18:00'de ABD yarım gün seansında XLE/XOM/DIS için 15dk RSI>50, fiyat 20 ort üzeri ve hacim normalin üstü mü bak. Noel tatili riski nedeniyle yalnızca üç koşul da net oluşursa en fazla 2,000 TL'lik tek pozisyon aç; aksi halde 26 Aralık'a kadar nakitte kal.",
- "sonraki_tura_mesaj": "24.12 18:00 kontrol: XLE/XOM/DIS 15dk RSI>50, fiyat 20 çubuk ortalaması üzerinde ve hacim normalin üstünde mi? Üçü de teyit ederse en fazla 2.000 TL'lik tek alım; sinyal yoksa nakitte kal ve 26 Aralık'ı bekle.",
+ "notlar": "24.12 18:01 itibarıyla XLK 15dk RSI 78, 20 ort +%1.13, hacim 1.8x normal; 2.000 TL alındı. Genel sinyal: 15dk RSI>50, fiyat 20 ort üzeri, hacim norm üzeri. Hedef: 169-170 bölgesi; stop: 15dk fiyat 20 çubuk ort altına inerse veya RSI<50. 25 Aralık kapalı; 26'sında devam.",
+ "plan": "19:00'da XLK'yı kontrol et; yüksek 168.25 aşılırsa ve hacim güçlüyse tut, 15dk fiyat 20 ort altına iner veya RSI<50 olursa sat. 20:00 kapanışa kadar karar vermezse Noel tatili riskini sınırlamak için satmayı değerlendir.",
+ "sonraki_tura_mesaj": "24.12 19:00 kontrol: XLK'da 15dk RSI>50 ve fiyat 20 çubuk üzerinde mi, hacim güçlü mi? Hedef 168.25 üzeri, stop 20 çubuk altı/RSI<50; ayrıca Noel kapalı, 26 Aralık'a kadar pozisyon taşınır mı?",
  "izleme_listesi": [
-  "SPY",
-  "SMH",
   "XLK",
-  "XLE",
-  "XOM",
   "DIS",
+  "XOM",
+  "XLE",
+  "SMH",
+  "SPY",
   "AMD"
  ],
- "son_yorum": "ABD'de Noel öncesi düşük hacimli seans: SPY 15dk RSI 68 ve fiyat 20 çubuk üzerinde ancak hacim normalin 0.2 katı; XLE günlük +1.64 ile güçlü ama hacim 0.1 kat. SMH -4.2 ile çip satışı sürüyor, AMD -5.18 zayıf. Üç sinyalin üçü de oluşmadığı için alım teyidi yok.",
+ "son_yorum": "ABD'de Noel öncesi yarım gün seansında VIX 15.3 ile risk iştahı toparlanıyor; teknoloji lider, hacim artıyor. Tatil nedeniyle pozisyonu küçük tutuyorum.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-24 18:00"
+  "ALINDI: XLK 0.230652 adet, birim 8671.0816 TL, tutar 2000.00 TL + komisyon 4.00 TL",
+  "Sonraki kontrol: 2026-12-24 19:00"
  ]
 }
