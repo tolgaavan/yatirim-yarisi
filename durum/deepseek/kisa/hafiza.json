@@ -1,24 +1,22 @@
 {
- "notlar": "24.12 18:01 itibarıyla XLK 15dk RSI 78, 20 ort +%1.13, hacim 1.8x normal; 2.000 TL alındı. Genel sinyal: 15dk RSI>50, fiyat 20 ort üzeri, hacim norm üzeri. Hedef: 169-170 bölgesi; stop: 15dk fiyat 20 çubuk ort altına inerse veya RSI<50. 25 Aralık kapalı; 26'sında devam.",
- "plan": "19:00'da XLK'yı kontrol et; yüksek 168.25 aşılırsa ve hacim güçlüyse tut, 15dk fiyat 20 ort altına iner veya RSI<50 olursa sat. 20:00 kapanışa kadar karar vermezse Noel tatili riskini sınırlamak için satmayı değerlendir.",
- "sonraki_tura_mesaj": "24.12 19:00 kontrol: XLK'da 15dk RSI>50 ve fiyat 20 çubuk üzerinde mi, hacim güçlü mi? Hedef 168.25 üzeri, stop 20 çubuk altı/RSI<50; ayrıca Noel kapalı, 26 Aralık'a kadar pozisyon taşınır mı?",
+ "notlar": "24.12 19:01 XLK satıldı (2000 TL'lik), gerekçe hacim normalin 0.4 katı ve Noel tatili riski. Kural: alım için 15dk RSI>50, fiyat 20 ort üzeri, hacim norm üzeri olmalı; hacim zayıfsa veya tatil öncesi gap riski varsa alma. ABD 25 Aralık Cuma kapalı, hafta sonu da kapalı; 28 Aralık Pazartesi açılışını bekle. Nakit koruma öncelikli.",
+ "plan": "28 Aralık Pazartesi ABD açılışında hacim norm üzeri, 15dk RSI 50-70 arası, fiyat 20 ort üzeri olan sektör ETF/hisse ara; en fazla 2 varlıkta yoğunlaş, zayıf hacim veya belirsizlik varsa nakitte kal.",
+ "sonraki_tura_mesaj": "28.12 Pazartesi: ABD açılışından sonra XLK, SPY, DIS, XLE, SMH'te 15dk RSI, hacim ve 20 ortalamaya göre alım sinyali var mı bak. Hacim norm üzeri değilse işlem açma.",
  "izleme_listesi": [
-  "XLK",
   "DIS",
-  "XOM",
   "XLE",
   "SMH",
   "SPY",
-  "AMD"
+  "XLK"
  ],
- "son_yorum": "ABD'de Noel öncesi yarım gün seansında VIX 15.3 ile risk iştahı toparlanıyor; teknoloji lider, hacim artıyor. Tatil nedeniyle pozisyonu küçük tutuyorum.",
+ "son_yorum": "ABD endeksleri yükselişte ancak hacim düşük; XLK 15dk RSI 74 ile aşırı alımda, fiyat 20 ort üzerinde olsa da son 1 saat hacmi normalin 0.4 katı. Noel tatili öncesi momentum zayıf, gap riski yüksek.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "ALINDI: XLK 0.230652 adet, birim 8671.0816 TL, tutar 2000.00 TL + komisyon 4.00 TL",
-  "Sonraki kontrol: 2026-12-24 19:00"
+  "SATILDI: XLK 0.230652 adet (%100), birim 8669.7193 TL, eline geçen 1995.69 TL, kâr/zarar -8.31 TL",
+  "Sonraki kontrol: 2026-12-28 17:30"
  ]
 }
