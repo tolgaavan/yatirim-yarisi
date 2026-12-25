@@ -5,27 +5,27 @@
   "QQQ": {
    "adet": 0.08684725826190443,
    "maliyet_tl": 3006.0,
-   "son_fiyat_tl": 35135.28903979808
+   "son_fiyat_tl": 35135.49419738911
   },
   "USDTRY=X": {
    "adet": 55.59765169874324,
    "maliyet_tl": 2805.6,
-   "son_fiyat_tl": 51.61109924316406
+   "son_fiyat_tl": 51.61140060424805
   },
   "XU030.IS": {
    "adet": 0.18143918125569458,
    "maliyet_tl": 2705.4,
-   "son_fiyat_tl": 14064.1904296875
+   "son_fiyat_tl": 14089.5302734375
   },
   "THYAO.IS": {
    "adet": 2.5343511450381677,
    "maliyet_tl": 831.66,
-   "son_fiyat_tl": 340.0
+   "son_fiyat_tl": 339.0
   },
   "SPY": {
    "adet": 0.012488213923768915,
    "maliyet_tl": 450.9,
-   "son_fiyat_tl": 38156.034638988785
+   "son_fiyat_tl": 38156.2574349402
   }
  },
  "odenen_komisyon_tl": 23.03426938624758
