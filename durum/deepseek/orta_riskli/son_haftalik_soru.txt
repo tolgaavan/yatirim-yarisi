@@ -22,25 +22,24 @@ Cevabını SADECE şu biçimde, geçerli tek bir JSON nesnesi olarak ver:
 -----
 
 PORTFÖY: Orta vade · riskli
-DÖNEM: 12.12 00:15 - 19.12 00:16 (İstanbul saati)
+DÖNEM: 19.12 00:16 - 26.12 00:16 (İstanbul saati)
 
 === GERÇEK SONUÇ (program hesapladı) ===
-Dönem başı değer: 9,710.61 TL
-Dönem sonu değer: 9,964.81 TL
-Değişim: +254.20 TL (+2.62%)
-Başlangıçtan bu yana: -0.35%
-Aynı dönemde kıyaslar (al ve bekle): BIST 100 +2.15%, S&P 500 +3.79%, Altın -1.56%, Bitcoin -2.16%, Dolar +0.41%
+Dönem başı değer: 9,964.81 TL
+Dönem sonu değer: 10,009.69 TL
+Değişim: +44.88 TL (+0.45%)
+Başlangıçtan bu yana: +0.10%
+Aynı dönemde kıyaslar (al ve bekle): BIST 100 +0.70%, S&P 500 +2.17%, Altın -0.32%, Bitcoin +9.03%, Dolar +0.39%
 Şu anki varlıklar: QQQ, THYAO.IS, USDTRY=X
 
 === BAŞLANGIÇ KURGUN ===
 Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.
 
 === GEÇEN HAFTAKİ DEĞERLENDİRMEN ===
-Bu hafta portföy 9,637.54 TL'den 9,710.61 TL'ye çıkarak %0.76 artıda kapandı; başlangıçtan bu yana -%2.89. Kıyaslara bakınca BIST 100 -%1.35, S&P 500 -%2.76, altın -%1.28, Bitcoin -%2.60 ve dolar +%0.43 ile geride kalırken, biz hepsini yendik; riskli orta vade hedefi için savunmacı ama doğru bir haftaydı. Doğru olan, Fed öncesi QQQ, THYAO ve doları koruyup panik yapmamaktı. Yanlışım, BTC'de 200 TL'lik alımı RSI 24'e güvenerek yapmaktı; tez oluşmayınca 197.07 TL'ye satıp -3.33 TL zararla çıktım, komisyonu da boşa harcadım. Gelecek hafta Fed sonrası QQQ'nun tepkisini, THYAO'da yolcu/turizm verisini ve dolar/TL'de yukarı momentumun sürüp sürmeyeceğini izleyeceğim; BTC'ye net trend teyidi olmadan girmeyeceğim.
+Bu hafta portföy 9,710.61 TL'den 9,964.81 TL'ye çıkarak +254.20 TL ve %2.62 getirdi; başlangıçtan bu yana -%0.35'teyiz. S&P 500 %3.79 ile öne geçti, BIST %2.15, dolar %0.41 yaptı; altın -%1.56 ve Bitcoin -%2.16 ile bizden kötü kaldı. Doğrum, sinyal yokken üç turda da işlem yapmayıp QQQ, dolar ve THYAO dağılımını korumaktı; böylece geçen haftaki BTC hatası gibi gereksiz komisyon ve zarar riski almadım. Yanlışım ise fırsat maliyeti oldu: S&P'deki güçlü yükselişe karşın QQQ ağırlığını artırmak için teyit beklerken portföy geride kaldı; bu, ihtiyatlı durmanın bedeliydi. Gelecek hafta Fed sonrası ABD büyüme hisselerinde kar realizasyonu riskini, THYAO'da yolcu/turizm verisini ve dolar/TL'de yukarı momentumun korunup korunmayacağını izleyeceğim; BTC'ye yine net trend teyidi olmadan girmeyeceğim.
 
-=== BU DÖNEMDEKİ TURLARIN (3 tur) ===
-14.12 17:45 — Yeni bir sinyal oluşmadığı için mevcut QQQ, USDTRY ve THYAO dağılımını koruyorum.
-16.12 17:45 — Mevcut plan koşulları oluşmadığı için pozisyonları koruyup bekliyorum.
-18.12 17:45 — İşlem yapmadım; mevcut QQQ, dolar ve THYAO ağırlıkları tezi koruyor, zorunlu çeşitlilik tam ve komisyon ödemeye değecek yeni sinyal yok.
+=== BU DÖNEMDEKİ TURLARIN (2 tur) ===
+21.12 17:46 — Tüm zorunlu gruplar mevcut ve plan koşulları gerçekleşmedi; komisyon ödemeden ve trendleri kesmeden pozisyonları koruyorum.
+23.12 17:46 — Net sinyal yok; mevcut QQQ, USDTRY ve THYAO ağırlıklarını koruyarak komisyon ödemeden bekliyorum.
 
 Haftalık değerlendirmeni JSON olarak ver.

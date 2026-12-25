@@ -22,23 +22,24 @@ Cevabını SADECE şu biçimde, geçerli tek bir JSON nesnesi olarak ver:
 -----
 
 PORTFÖY: Uzun vade · riskli
-DÖNEM: 12.12 00:15 - 19.12 00:16 (İstanbul saati)
+DÖNEM: 19.12 00:16 - 26.12 00:16 (İstanbul saati)
 
 === GERÇEK SONUÇ (program hesapladı) ===
-Dönem başı değer: 9,656.12 TL
-Dönem sonu değer: 9,782.69 TL
-Değişim: +126.57 TL (+1.31%)
-Başlangıçtan bu yana: -2.17%
-Aynı dönemde kıyaslar (al ve bekle): BIST 100 +2.15%, S&P 500 +3.79%, Altın -1.56%, Bitcoin -2.16%, Dolar +0.41%
-Şu anki varlıklar: QQQ, THYAO.IS, USDTRY=X
+Dönem başı değer: 9,782.69 TL
+Dönem sonu değer: 9,800.70 TL
+Değişim: +18.01 TL (+0.18%)
+Başlangıçtan bu yana: -1.99%
+Aynı dönemde kıyaslar (al ve bekle): BIST 100 +0.70%, S&P 500 +2.17%, Altın -0.32%, Bitcoin +9.03%, Dolar +0.39%
+Şu anki varlıklar: QQQ, THYAO.IS, TUPRS.IS, USDTRY=X
 
 === BAŞLANGIÇ KURGUN ===
 Portföyü TL değer kaybına karşı ABD hissesi, döviz ve BIST endeksiyle dengeli kurup kriptoyla riski artırıyorum. Enflasyon ve faiz indirimi beklentisi nedeniyle TL'de kalmak yerine USD cinsi varlıkları ağırlıklandırıyorum. BIST'te endeks fonu, ABD'de QQQ ile büyüme, BTC ile küçük oynaklık alıyorum. Disiplinli haftalık kontrolle komisyonu düşük tutacağım.
 
 === GEÇEN HAFTAKİ DEĞERLENDİRMEN ===
-Bu hafta portföy 9,550.91 TL'den 9,656.12 TL'ye çıktı; +105.21 TL (+%1.10) getiri sağladım, başlangıçtan bu yana -%3.44 seviyesindeyim. Aynı dönemde BIST 100 -%1.35, S&P 500 -%2.76, altın -%1.28, Bitcoin -%2.60 ve dolar +%0.43 oldu; bu hafta tüm kıyaslardan daha iyi getiri elde ettim. Hafta içinde Fed sonrası ABD teknolojisindeki zayıflığı görüp 11.12'de QQQ'nun yarısını satarak riski azalttım; bu satışta -95.05 TL zarar yazdım ama TL nakitte kalmak portföyü korudu. Doğrum, QQQ'daki teknik zayıflığı erken fark edip ABD ağırlığını düşürmek oldu; yanlışım ise satışı haftanın son işlem gününe bırakıp maliyeti realize etmek oldu. Gelecek hafta QQQ'nun 20 günlük ortalamaya dönüp dönmediğini, THYAO'nun 20/50 günlük ortalamalar üzerinde kalıp kalmadığını ve doların yönünü izleyeceğim; USD 50 altına inmeden ekleme yapmayıp zayıf varlığı tutmayacağım.
+Bu hafta portföy 9,656.12 TL'den 9,782.69 TL'ye çıktı; +126.57 TL (+%1.31) getiri sağladım, başlangıçtan bu yana -%2.17 seviyesindeyim. Aynı dönemde BIST 100 +%2.15, S&P 500 +%3.79, altın -%1.56, Bitcoin -%2.16 ve dolar +%0.41 oldu; yani BIST ve S&P'nin gerisinde kaldım, altın ve Bitcoin'den iyi, dolardan hafif iyi getiri elde ettim. Hafta içinde tek kararım mevcut THYAO, döviz ve QQQ pozisyonlarını koruyup nakitle beklemekti; bu, kaybı büyütmedi ancak ABD teknolojisindeki toparlanmayı ve BIST'teki yükselişi kaçırmama neden oldu. Doğrum, belirsiz piyasada disiplinli davranıp gereksiz işlem yapmamaktı; yanlışım ise geçen hafta sattığım QQQ'nun yarısını geri almamak ve nakitte fazla kalmak oldu. Gelecek hafta QQQ'nun 20 günlük ortalamayı aşıp aşmadığını, THYAO'nun 20/50 günlük ortalamalar üzerinde kalıp kalmadığını ve doların yönünü izleyeceğim; fırsat netleşirse nakitle ekleme yapıp zayıf varlığı tutmayacağım.
 
 === BU DÖNEMDEKİ TURLARIN (1 tur) ===
-18.12 17:31 — Piyasalar karışık ve fırsatlar net değil; mevcut güçlü THYAO, zorunlu döviz ve QQQ pozisyonlarını koruyup nakitle bekliyorum.
+25.12 17:31 — Nakitle TUPRS alarak TL'de bekleme riskini azaltıp BIST içinde değerleme/temettü avantajından yararlanıyorum.
+    ALINDI: TUPRS.IS 4.34468 adet, birim 345.2500 TL, tutar 1500.00 TL + komisyon 3.00 TL | neden: TUPRS'ı düşük F/K, %3.87 temettü ve yabancı girişiyle, aynı nakitle XU030/THYAO eklemek yerine enerji çeşitlendirmesi için alıyorum.
 
 Haftalık değerlendirmeni JSON olarak ver.
