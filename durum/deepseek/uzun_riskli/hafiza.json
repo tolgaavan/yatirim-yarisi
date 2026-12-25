@@ -1,23 +1,26 @@
 {
- "notlar": "Pozisyonlar: THYAO 3,476 TL, USDTRY 1,531 TL, QQQ 1,484 TL, nakit 3,262 TL; toplam 9,754 TL. THYAO 20g üzerinde güçlü, BofA satışı izle. QQQ 20g üzerinde, 50g altında. USD RSI 90 aşırı alım, 50 altına çekilmeden ekleme. BTC 44k, 66k altında uzak dur. Altın 20g altında, faiz artırımı ihtimali yüksek, uzak dur.",
- "plan": "THYAO 20g üzerinde kaldıkça tut. QQQ 20g üzerinde kaldıkça tut, 50g üzerine çıkarsa nakitten ekle. USD RSI 90, 50 altına sarkarsa ekle. BTC 66k üzerine çıkmadan alma. GC=F 20g üzerinde ve RSI 50 üzerinde olursa araştır. TUPRS'ı izle.",
- "sonraki_tura_mesaj": "QQQ 20g üzerinde tut, 50g üzerine çıkarsa ekle; THYAO 20g üzerinde tut; USD RSI 90, 50 altına çekilmeden ekleme; BTC 66k altı uzak dur; GC=F 20g altında; TUPRS izle.",
+ "notlar": "Pozisyonlar: THYAO ~3,476, USDTRY ~1,537, QQQ ~1,526, TUPRS ~1,500, nakit ~1,759; toplam ~9,798. THYAO 20g üzerinde güçlü, açığa satış raporu izle. TUPRS F/K 5.2, temettü %3.87, 20g üzerinde; 20g/RSI 50 altına düşerse satmayı düşün. USD RSI 86 aşırı alım, 50 altına çekilmeden ekleme. QQQ 20g üzerinde, 50g altında (kapalı). BTC 49.6k, 66k altında uzak dur. Altın GC=F 20g altında, faiz artırım ihtimali yüksek, uzak dur.",
+ "plan": "TUPRS 20g üzerinde ve RSI>50 kaldıkça tut; altına düşerse sat. THYAO 20g üzerinde tut. QQQ 20g üzerinde tut, 50g üzerine çıkarsa nakitten ekle. USD RSI 50 altına sarkarsa ekle. BTC 66k üzerine çıkmadan alma. GC=F 20g üzerinde ve RSI 50 üzerinde olursa araştır.",
+ "sonraki_tura_mesaj": "TUPRS 20g/RSI 50 altına düşerse sat; QQQ 50g üzerine çıkarsa ekle; USD RSI 50 altına sarkarsa kalan nakit ile ekle; BTC 66k altında alma; THYAO 20g altında kapatırsa azalt.",
  "izleme_listesi": [
-  "QQQ",
   "THYAO.IS",
-  "SPY",
-  "GC=F",
+  "TUPRS.IS",
+  "USDTRY=X",
+  "QQQ",
   "BTC-USD",
   "XU030.IS",
-  "TUPRS.IS"
+  "GC=F",
+  "SPY",
+  "ETH-USD"
  ],
- "son_yorum": "BIST günü yükselişle kapatıyor, THYAO güçlü; ABD'de 10 yıllık faiz %5'e yakın ve chip hisseleri baskılı, QQQ 20g üzerinde ama 50g altında; dolar RSI 90 aşırı alım, altın faiz artırımı beklentisiyle zayıf, BTC düşüşte. Bu ortamda nakitle bekleyip onaylanmış fırsatları kollamak en doğrusu.",
+ "son_yorum": "BIST dalgalı, XU030 20g üzerinde ama 50g altında; USDTRY zirvede RSI 86 aşırı alım; THYAO 20g üzerinde gücünü koruyor; TUPRS düşük F/K ve temettü ile cazip, yabancı alımı var; ABD piyasası kapalı olduğundan QQQ verisi yok.",
  "kurgu": {
   "metin": "Portföyü TL değer kaybına karşı ABD hissesi, döviz ve BIST endeksiyle dengeli kurup kriptoyla riski artırıyorum. Enflasyon ve faiz indirimi beklentisi nedeniyle TL'de kalmak yerine USD cinsi varlıkları ağırlıklandırıyorum. BIST'te endeks fonu, ABD'de QQQ ile büyüme, BTC ile küçük oynaklık alıyorum. Disiplinli haftalık kontrolle komisyonu düşük tutacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-25 17:30 (istediğin: 2026-12-24 17:30; bu portföy yalnızca her cuma kontrol edilir; ilk uygun güne alındı)"
+  "ALINDI: TUPRS.IS 4.34468 adet, birim 345.2500 TL, tutar 1500.00 TL + komisyon 3.00 TL",
+  "Sonraki kontrol: 2027-01-08 17:30"
  ]
 }
