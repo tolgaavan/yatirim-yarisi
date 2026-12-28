@@ -84,39 +84,39 @@ Satışlar alışlardan önce yapılır. Türkçe yaz.
 
 -----
 
-ŞU AN: 23.12.2026 Çarşamba 17:46 (İstanbul saati). Portföyün başlangıcından bu yana 40 gün geçti.
+ŞU AN: 28.12.2026 Pazartesi 17:45 (İstanbul saati). Portföyün başlangıcından bu yana 45 gün geçti.
 
 === GEÇEN TURDAN KENDİNE MESAJ ===
-Çarşamba: QQQ 20g üzerinde mi, USDTRY RSI 90'dan gevşedi mi, THYAO RSI 70'e yaklaştı mı, SMH 20g +6 üzerinde kalıyor mu kontrol et.
+Pazartesi: QQQ 640 üzerinde mi, USDTRY RSI 80 altına mı indi, THYAO 6ay zirvesine dayandı mı, SMH tepki alıcı mı kontrol et.
 
 === BAŞLANGIÇ KURGUN ===
 Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.
 
-=== GEÇEN HAFTAKİ DEĞERLENDİRMEN (12.12 00:15 - 19.12 00:16) ===
-Portföy 9,711 TL -> 9,965 TL (+2.62%).
-Bu hafta portföy 9,710.61 TL'den 9,964.81 TL'ye çıkarak +254.20 TL ve %2.62 getirdi; başlangıçtan bu yana -%0.35'teyiz. S&P 500 %3.79 ile öne geçti, BIST %2.15, dolar %0.41 yaptı; altın -%1.56 ve Bitcoin -%2.16 ile bizden kötü kaldı. Doğrum, sinyal yokken üç turda da işlem yapmayıp QQQ, dolar ve THYAO dağılımını korumaktı; böylece geçen haftaki BTC hatası gibi gereksiz komisyon ve zarar riski almadım. Yanlışım ise fırsat maliyeti oldu: S&P'deki güçlü yükselişe karşın QQQ ağırlığını artırmak için teyit beklerken portföy geride kaldı; bu, ihtiyatlı durmanın bedeliydi. Gelecek hafta Fed sonrası ABD büyüme hisselerinde kar realizasyonu riskini, THYAO'da yolcu/turizm verisini ve dolar/TL'de yukarı momentumun korunup korunmayacağını izleyeceğim; BTC'ye yine net trend teyidi olmadan girmeyeceğim.
+=== GEÇEN HAFTAKİ DEĞERLENDİRMEN (19.12 00:16 - 26.12 00:31) ===
+Portföy 9,965 TL -> 10,010 TL (+0.45%).
+Bu hafta portföy 9,964.81 TL'den 10,009.65 TL'ye yükselerek +44.84 TL ve %0.45 getirdi; başlangıçtan bu yana +%0.10'dayız. Aynı dönemde Bitcoin %9.53, S&P 500 %2.17, BIST 100 %0.70 yaptı; dolar %0.39, altın ise -%0.32 kaldı. İki turda da net sinyal görmeyip QQQ, dolar/TL ve THYAO pozisyonlarını koruyarak komisyon ödemeden bekledim; bu, kayıpları sınırladı ama büyüme fırsatını kaçırttı. Özellikle ABD büyüme hisselerindeki ve Bitcoin'deki güçlü yükselişe karşın teyit beklemek, portföyü S&P 500 ve BIST'in gerisinde bıraktı; sadece altına ve dolara karşı hafif artı yazdık. Yanlışım, QQQ ağırlığını artırmak için aşırı ihtiyatlı davranmak ve BTC rallisine yine kayıtsız kalmaktı. Gelecek hafta Fed sonrası kar realizasyonu riskini, THYAO'da turizm verisini ve dolar/TL momentumunu izleyeceğim; BTC'ye yalnızca net trend teyidiyle döneceğim.
 
 === NOTLARIN ===
-Strateji: riskli orta vade; zorunlu çeşitlilik tam. Ağırlıklar: QQQ %36.9, USDTRY %32.3, THYAO %26.4, nakit %4.4. QQQ RSI56 20g +4.4% 50g -0.2%; USDTRY RSI90 6ay zirve; THYAO RSI66 20g +6% 50g +12.9%. VIX 17.15, TNX 5.026. MU 50g +1.1% ama gün zayıf; NVDA RSI47 50g -18.5%; BTC 3ay -45%, trend yok. Komisyon 33.17. Zorunlu çeşitlilik tam.
+Strateji: riskli orta vade; zorunlu çeşitlilik tam. Ağırlıklar: QQQ %36.7, USDTRY %32.4, THYAO %26.5, nakit %4.4. QQQ 671.44 RSI54 20g +%3 50g -%0.8; USDTRY 51.49 RSI84 6ay zirve +%0; THYAO 339.75 RSI64 20g +%5.5 6ay zirvesine -%2.4. VIX17.36 TNX5.013. SMH -%5.09, NVDA -%4.11, MU -%3.78; kripto zayıf. Komisyon 33.17.
 
 === PLANIN ===
-QQQ 640 altı kapanır veya RSI<35 olursa azalt; THYAO RSI80+ veya 6ay zirvesine dayanırsa sat; USDTRY RSI90+ olduğundan 52.5 üzeri kar al, 50 altına inerse azalt; NVDA RSI<30 veya SMH 20g üzerinde güçlü kapanırsa küçük al; MU yalnızca 50g üzerinde güçlü günlük kapanışta al; BTC trend teyidi olmadan girme. BIST'te THYAO güçlü, ASELS/TUPRS ikinci fırsat olarak izlenmeli.
+QQQ 640 altı kapanır veya RSI<35 olursa azalt; THYAO RSI80+ veya 6ay zirvesine dayanırsa sat; USDTRY 52.5 üzeri kar al, 50 altına inerse azalt; NVDA RSI<30 veya SMH 20g üzerinde güçlü kapanışta küçük al; MU yalnızca 50g üzerinde güçlü günlük kapanışta al; BTC trend teyidi olmadan girme.
 
 === GEÇEN TURUN SONUÇLARI ===
-Sonraki kontrol: 2026-12-23 17:45
+Sonraki kontrol: 2026-12-28 17:45
 
 === PORTFÖY ===
-Toplam değer: 9,963.86 TL (başlangıç 10,000 TL, -0.36%)
+Toplam değer: 9,946.45 TL (başlangıç 10,000 TL, -0.54%)
 Nakit: 439.90 TL | Ödenen toplam komisyon: 33.17 TL
-- QQQ: 0.105818 adet, değer 3,658.36 TL, maliyet 3,627.24 TL, kâr/zarar +31.12 TL (+0.86%) | piyasası AÇIK
-- USDTRY=X: 62.6483 adet, değer 3,225.74 TL, maliyet 3,166.32 TL, kâr/zarar +59.42 TL (+1.88%) | piyasası AÇIK
-- THYAO.IS: 7.77001 adet, değer 2,639.86 TL, maliyet 2,505.00 TL, kâr/zarar +134.86 TL (+5.38%) | piyasası AÇIK
+- QQQ: 0.105818 adet, değer 3,681.71 TL, maliyet 3,627.24 TL, kâr/zarar +54.47 TL (+1.50%) | piyasası AÇIK
+- USDTRY=X: 62.6483 adet, değer 3,235.49 TL, maliyet 3,166.32 TL, kâr/zarar +69.17 TL (+2.18%) | piyasası AÇIK
+- THYAO.IS: 7.77001 adet, değer 2,589.36 TL, maliyet 2,505.00 TL, kâr/zarar +84.36 TL (+3.37%) | piyasası AÇIK
 
 === ZORUNLU ÇEŞİTLİLİK ===
 Tamam: üç grup da var.
 
 === PORTFÖY DEĞERİ GEÇMİŞİ ===
-25.11 17:45=9,435, 27.11 17:46=9,539, 30.11 17:45=9,643, 02.12 17:45=9,683, 04.12 17:45=9,658, 07.12 17:45=9,534, 09.12 17:45=9,583, 11.12 17:45=9,667, 14.12 17:45=9,756, 16.12 17:45=9,658, 18.12 17:45=9,903, 21.12 17:46=9,985
+27.11 17:46=9,539, 30.11 17:45=9,643, 02.12 17:45=9,683, 04.12 17:45=9,658, 07.12 17:45=9,534, 09.12 17:45=9,583, 11.12 17:45=9,667, 14.12 17:45=9,756, 16.12 17:45=9,658, 18.12 17:45=9,903, 21.12 17:46=9,985, 23.12 17:46=9,964
 
 === SON İŞLEMLERİN ===
 23.11 17:45 ALINDI: BTC-USD 6.25609e-05 adet, birim 3196886.3349 TL, tutar 200.00 TL + komisyon 0.40 TL
@@ -129,110 +129,111 @@ Tamam: üç grup da var.
 11.12 17:45 SATILDI: BTC-USD 8.40255e-05 adet (%100), birim 2350022.9937 TL, eline geçen 197.07 TL, kâr/zarar -3.33 TL
 
 === ENDEKSLER (açık piyasalar) ===
-XU100.IS: 10941.4199 TRY | gün -1.41% hafta +0.41% ay -1.47% 3ay -17.44%
-XU030.IS: 13880.1201 TRY | gün -1.24% hafta +1.17% ay -0.42% 3ay -15.21%
-^GSPC: 7338.3999 puan | gün -0.15% hafta +6.45% ay +6.19% 3ay -4.77% | yalnızca bilgi, alınamaz
-^IXIC: 24834.3066 puan | gün -0.73% hafta +7.48% ay +9.80% 3ay -7.80% | yalnızca bilgi, alınamaz
-^DJI: 49964.0000 puan | gün +0.33% hafta +4.72% ay +3.77% 3ay -3.00% | yalnızca bilgi, alınamaz
-^VIX: 17.3600 puan (oynaklık endeksi) | gün +2.12% hafta -31.65% ay -34.79% 3ay +10.78% | yalnızca bilgi, alınamaz
-^TNX: 5.0130 % (ABD 10 yıllık tahvil faizi) | gün +0.06% hafta +3.60% ay +2.06% 3ay -1.97% | yalnızca bilgi, alınamaz
+XU100.IS: 11059.7803 TRY | gün -0.12% hafta -0.34% ay +0.75% 3ay -10.01%
+XU030.IS: 14004.4297 TRY | gün -0.47% hafta +0.62% ay +4.09% 3ay -10.51%
+^GSPC: 7384.9702 puan | gün -0.62% hafta +1.15% ay +2.81% 3ay -3.89% | yalnızca bilgi, alınamaz
+^IXIC: 24920.5820 puan | gün -1.06% hafta +0.13% ay +5.66% 3ay -7.08% | yalnızca bilgi, alınamaz
+^DJI: 50359.5586 puan | gün -0.36% hafta +1.58% ay +0.35% 3ay -2.18% | yalnızca bilgi, alınamaz
+^VIX: 16.8800 puan (oynaklık endeksi) | gün +13.90% hafta -2.93% ay -37.01% 3ay +5.24% | yalnızca bilgi, alınamaz
+^TNX: 5.0190 % (ABD 10 yıllık tahvil faizi) | gün -0.18% hafta +0.80% ay +3.53% 3ay -4.22% | yalnızca bilgi, alınamaz
 
 === EMTIA (açık piyasalar) ===
-GC=F: 3600.5000 USD (= 185388.6660 TL) | gün -0.19% hafta -1.05% ay -1.39% 3ay -16.23%
-SI=F: 41.0700 USD (= 2114.6820 TL) | gün +0.23% hafta -0.75% ay -4.81% 3ay -35.28%
-CL=F: 81.1200 USD (= 4176.8446 TL) | gün -3.82% hafta +3.55% ay +1.18% 3ay -14.26%
-HG=F: 5.4290 USD (= 279.5376 TL) | gün +0.75% hafta +3.95% ay -3.52% 3ay -19.19%
+GC=F: 3601.6001 USD (= 186005.7241 TL) | gün -1.24% hafta -2.07% ay +1.86% 3ay -13.60%
+SI=F: 41.9700 USD (= 2167.5534 TL) | gün -1.07% hafta -1.82% ay +4.79% 3ay -31.44%
+CL=F: 80.5300 USD (= 4158.9961 TL) | gün -0.49% hafta -0.89% ay -3.76% 3ay -13.03%
+HG=F: 5.4540 USD (= 281.6735 TL) | gün -0.02% hafta +1.32% ay +2.28% 3ay -16.94%
 
 === DÖVIZ (açık piyasalar) ===
-USDTRY=X: 51.4897 TRY | gün +0.06% hafta +0.50% ay +1.76% 3ay +5.19%
-EURTRY=X: 55.0866 TRY | gün -0.06% hafta -0.16% ay -0.33% 3ay -1.08%
-EURUSD=X: 1.0672 USD (= 54.9517 TL) | gün -0.32% hafta -0.81% ay -2.16% 3ay -6.18%
+USDTRY=X: 51.6453 TRY | gün +0.06% hafta +0.46% ay +1.91% 3ay +5.41%
+EURTRY=X: 55.1569 TRY | gün +0.11% hafta -0.06% ay -1.08% 3ay -1.04%
+EURUSD=X: 1.0676 USD (= 55.1354 TL) | gün +0.01% hafta -0.51% ay -2.68% 3ay -6.13%
 
 === KRIPTO (açık piyasalar) ===
-BTC-USD: 46512.4102 USD (= 2394910.0600 TL) | gün -3.07% hafta +1.77% ay -20.99% 3ay -44.64%
-ETH-USD: 1492.4000 USD (= 76843.2300 TL) | gün -3.41% hafta -1.48% ay -9.28% 3ay -39.60%
-SOL-USD: 58.4100 USD (= 3007.5134 TL) | gün -3.31% hafta +1.24% ay -17.08% 3ay -45.31%
-BNB-USD: 446.6900 USD (= 22999.9344 TL) | gün -3.16% hafta +0.86% ay -19.99% 3ay -40.11%
-XRP-USD: 0.7570 USD (= 38.9777 TL) | gün -2.88% hafta -1.69% ay -18.26% 3ay -44.49%
+BTC-USD: 48452.6914 USD (= 2502353.8716 TL) | gün -1.59% hafta +3.09% ay +2.21% 3ay -39.44%
+ETH-USD: 1536.0000 USD (= 79327.1836 TL) | gün -2.63% hafta +0.78% ay +6.51% 3ay -33.80%
+SOL-USD: 58.9500 USD (= 3044.4906 TL) | gün -1.33% hafta -0.33% ay -0.50% 3ay -41.49%
+BNB-USD: 457.6500 USD (= 23635.4721 TL) | gün -1.39% hafta +0.91% ay +1.57% 3ay -38.27%
+XRP-USD: 0.7636 USD (= 39.4364 TL) | gün -3.25% hafta -1.42% ay -3.08% 3ay -41.57%
 
 === PORTFÖYÜN VE İZLEME LİSTEN (açık piyasalar) ===
-QQQ: 671.4400 USD (= 34572.2445 TL) | gün -0.97% hafta +7.17% ay +10.35% 3ay -9.41%
-THYAO.IS: 339.7500 TRY | gün +1.87% hafta +3.66% ay +6.01% 3ay +17.76%
-NVDA: 135.6250 USD (= 6983.2906 TL) | gün -4.11% hafta +13.76% ay +8.04% 3ay -39.86%
-SMH: 442.2300 USD (= 22770.2907 TL) | gün -5.09% hafta +7.97% ay +10.54% 3ay -26.47%
-MU: 769.7800 USD (= 39635.7430 TL) | gün -3.78% hafta +3.57% ay +29.48% 3ay -28.18%
-ASELS.IS: 357.7500 TRY | gün -0.69% hafta +5.14% ay +10.93% 3ay -2.72%
-TOASO.IS: 292.2500 TRY | gün +0.52% hafta +4.84% ay +17.65% 3ay +4.56%
-TUPRS.IS: 346.7500 TRY | gün -1.56% hafta +6.77% ay +8.36% 3ay -15.58%
+QQQ: 673.6900 USD (= 34792.9235 TL) | gün -1.05% hafta -0.62% ay +6.27% 3ay -8.53%
+THYAO.IS: 333.2500 TRY | gün -1.19% hafta -1.84% ay +6.13% 3ay +14.32%
+NVDA: 138.4900 USD (= 7152.3581 TL) | gün -2.35% hafta -1.93% ay -7.24% 3ay -39.49%
+SMH: 443.1150 USD (= 22884.8074 TL) | gün -1.23% hafta -5.84% ay +4.89% 3ay -26.15%
+MU: 735.7396 USD (= 37997.4949 TL) | gün -3.22% hafta -8.76% ay +22.37% 3ay -30.19%
+ASELS.IS: 365.5000 TRY | gün +0.34% hafta +1.95% ay +10.09% 3ay +7.98%
+TOASO.IS: 287.5000 TRY | gün +0.35% hafta -1.54% ay +12.63% 3ay +3.79%
+TUPRS.IS: 351.5000 TRY | gün +1.81% hafta +0.14% ay +6.52% 3ay -8.28%
 
 === ANALİZ: PORTFÖYÜN VE İZLEME LİSTEN ===
 QQQ (Invesco QQQ Trust, Series 1)
-  teknik: RSI14 54 | 20 günlük ortalamaya göre +3.00% | 50 günlük ortalamaya göre -0.80% | 6 ay zirvesine -11.60%, dibine +10.40% | yıllık oynaklık %38
-  temel: F/K 25.1 (son 12 ay) | PD/DD 1.87 | fon büyüklüğü 462.4 mlr USD | temettü verimi %0.47
-  haber: [23.12 17:06] Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release (MT Newswires)
-  haber: [23.12 15:00] 5 Artificial Intelligence ETFs that Have Surpassed Nasdaq-100 in 2026 (Zacks)
+  teknik: RSI14 54 | 20 günlük ortalamaya göre +2.50% | 50 günlük ortalamaya göre +0.10% | 6 ay zirvesine -11.30%, dibine +10.70% | yıllık oynaklık %29
+  temel: F/K 25.6 (son 12 ay) | PD/DD 1.9 | fon büyüklüğü 462.4 mlr USD | temettü verimi %0.47
+  haber: [28.12 16:23] Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba (MT Newswires)
+  haber: [28.12 16:00] 4 Commodity ETFs that Thumped the S&P 500 in 2026 (Zacks)
 USDTRY=X
-  teknik: RSI14 84 | 20 günlük ortalamaya göre +0.90% | 50 günlük ortalamaya göre +2.10% | 6 ay zirvesine +0.00%, dibine +10.80% | yıllık oynaklık %2
+  teknik: RSI14 87 | 20 günlük ortalamaya göre +1.00% | 50 günlük ortalamaya göre +2.30% | 6 ay zirvesine +0.00%, dibine +10.80% | yıllık oynaklık %2
 THYAO.IS (TURK HAVA YOLLARI, Industrials)
-  teknik: RSI14 64 | 20 günlük ortalamaya göre +5.50% | 50 günlük ortalamaya göre +12.20% | 6 ay zirvesine -2.40%, dibine +40.30% | yıllık oynaklık %32
-  temel: F/K 4.6 (ileriye dönük) | PD/DD 19.79 | piyasa değeri 457.7 mlr TRY
-  haber: [23.12 13:35] 6 aracı kurum 2027'nin rotasını çizdi! Borsada 17 bin puan... (Hisse.net)
-  haber: [23.12 13:24] 2027 asgari ücret ile borsa hesabı: Kaç lot ASESL, KCHOL... (Hisse.net)
+  teknik: RSI14 57 | 20 günlük ortalamaya göre +2.20% | 50 günlük ortalamaya göre +8.80% | 6 ay zirvesine -4.30%, dibine +37.60% | yıllık oynaklık %30
+  temel: F/K 4.7 (ileriye dönük) | PD/DD 20.01 | piyasa değeri 462.8 mlr TRY
+  haber: [28.12 16:54] 2027'nin İlk Çeyreği Kritik: THY ve Pegasus İçin Yeni Bir Risk Kapıda mı? (Paranın Yönü)
+  haber: [28.12 16:50] Türk Hava Yolları (THYAO) hisseleri 12 ay içinde bu fiyatı görebilir (Rota Borsa)
 NVDA (NVIDIA Corporation, Technology)
-  teknik: RSI14 43 | 20 günlük ortalamaya göre -3.30% | 50 günlük ortalamaya göre -21.30% | 6 ay zirvesine -43.30%, dibine +13.80% | yıllık oynaklık %134
-  temel: F/K 14.5 (son 12 ay) | PD/DD 12.18 | piyasa değeri 3.2 trn USD | temettü verimi %0.73
-  haber: [23.12 17:13] The US-China battle for AI dominance - beyond the chips (Yahoo Finance Video)
-  haber: [23.12 14:00] 6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more (Yahoo Finance)
+  teknik: RSI14 45 | 20 günlük ortalamaya göre +0.70% | 50 günlük ortalamaya göre -17.20% | 6 ay zirvesine -42.10%, dibine +16.20% | yıllık oynaklık %70
+  temel: F/K 15.2 (son 12 ay) | PD/DD 12.8 | piyasa değeri 3.4 trn USD | temettü verimi %0.71
+  haber: [28.12 17:32] Wall Street Expects CoreWeave Stock to Jump 58% by the End of 2027. Can It Really Deliver? (Motley Fool)
+  haber: [28.12 17:20] Here's What $10,000 Invested in Anthropic Could Be Worth by 2030 (Motley Fool)
 SMH (VanEck Semiconductor ETF)
-  teknik: RSI14 47 | 20 günlük ortalamaya göre +0.30% | 50 günlük ortalamaya göre -8.80% | 6 ay zirvesine -32.60%, dibine +10.50% | yıllık oynaklık %84
-  temel: F/K 28.9 (son 12 ay) | fon büyüklüğü 60.1 mlr USD | temettü verimi %0.25
-  haber: [23.12 16:00] Are Semiconductor ETFs at Risk as US Congress Curbs AI Chip Exports? (Zacks)
-  haber: [22.12 23:18] Oppenheimer Warns Chip Stock Selling May Not Be Over (GuruFocus.com)
+  teknik: RSI14 47 | 20 günlük ortalamaya göre +0.10% | 50 günlük ortalamaya göre -7.10% | 6 ay zirvesine -32.40%, dibine +10.80% | yıllık oynaklık %62
+  temel: F/K 29.2 (son 12 ay) | fon büyüklüğü 60.1 mlr USD | temettü verimi %0.25
+  haber: [28.12 12:01] Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's. (Motley Fool)
+  haber: [26.12 18:57] Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package (24/7 Wall St.)
 MU (Micron Technology, Inc., Technology)
-  teknik: RSI14 51 | 20 günlük ortalamaya göre +6.10% | 50 günlük ortalamaya göre -2.20% | 6 ay zirvesine -36.60%, dibine +29.50% | yıllık oynaklık %117
-  temel: F/K 7.2 (son 12 ay) | PD/DD 4.75 | piyasa değeri 872.1 mlr USD | temettü verimi %0.07
-  haber: [23.12 17:20] Why Is Sandisk Stock Falling? (Trefis)
-  haber: [23.12 17:12] ‘I’d Still Rather Own Micron,’ Says Jim Cramer. MU Stock Has Soared 168% This Year, and Its AI Memory Is Already Sold Out for 2027 (24/7 Wall St.)
+  teknik: RSI14 47 | 20 günlük ortalamaya göre -1.10% | 50 günlük ortalamaya göre -5.20% | 6 ay zirvesine -36.30%, dibine +23.80% | yıllık oynaklık %86
+  temel: F/K 6.6 (son 12 ay) | PD/DD 4.53 | piyasa değeri 830.6 mlr USD | temettü verimi %0.08
+  haber: [28.12 17:41] Memory stocks slide as Pentagon removes China’s CXMT from Section 1260H list (Investing.com)
+  haber: [28.12 17:17] Micron Just Landed Apple—Why 2027 Earnings Power Still Re-Rates It (24/7 Wall St.)
 ASELS.IS (ASELSAN, Industrials)
-  teknik: RSI14 59 | 20 günlük ortalamaya göre +5.10% | 50 günlük ortalamaya göre +5.10% | 6 ay zirvesine -11.40%, dibine +14.00% | yıllık oynaklık %35
-  temel: F/K 36.7 (son 12 ay) | PD/DD 4.9 | piyasa değeri 1.6 trn TRY | temettü verimi %0.12
-  haber: [23.12 12:51] BofA’nın portföyüne ekleyip çıkardığı 10 hisse; ASELS, THYAO, GARAN, KTLEV listede… (SuperHaber)
-  haber: [22.12 22:20] Aselsan (ASELS) hisselerinde Bank of America (BofA) üzerinden yüklü alım (Rota Borsa)
+  teknik: RSI14 63 | 20 günlük ortalamaya göre +5.40% | 50 günlük ortalamaya göre +7.10% | 6 ay zirvesine -9.50%, dibine +16.50% | yıllık oynaklık %29
+  temel: F/K 37.1 (son 12 ay) | PD/DD 4.96 | piyasa değeri 1.7 trn TRY | temettü verimi %0.12
 TOASO.IS (TOFAS OTO. FAB., Consumer Cyclical)
-  teknik: RSI14 69 | 20 günlük ortalamaya göre +11.00% | 50 günlük ortalamaya göre +18.20% | 6 ay zirvesine -15.30%, dibine +38.40% | yıllık oynaklık %51
-  temel: F/K 9.0 (son 12 ay) | PD/DD 2.0 | piyasa değeri 145.4 mlr TRY | temettü verimi %6.94
-  haber: [23.12 09:24] News by Matriks on TradingView, 2026-12-23 (TradingView)
-  haber: [23.12 08:45] BIST 30 endeksi yüzde 1,42 düşüşle 13.855 puandan kapandı (hibya.com)
+  teknik: RSI14 64 | 20 günlük ortalamaya göre +6.40% | 50 günlük ortalamaya göre +15.20% | 6 ay zirvesine -8.30%, dibine +36.10% | yıllık oynaklık %40
+  temel: F/K 8.9 (son 12 ay) | PD/DD 1.97 | piyasa değeri 143.2 mlr TRY | temettü verimi %6.98
 TUPRS.IS (TUPRAS, Energy)
-  teknik: RSI14 55 | 20 günlük ortalamaya göre +4.10% | 50 günlük ortalamaya göre +0.90% | 6 ay zirvesine -16.90%, dibine +59.90% | yıllık oynaklık %46
-  temel: F/K 5.3 (son 12 ay) | PD/DD 1.3 | piyasa değeri 678.7 mlr TRY | temettü verimi %3.88
-  haber: [23.12 08:45] BIST 30 endeksi yüzde 1,42 düşüşle 13.855 puandan kapandı (hibya.com)
-  haber: [22.12 21:45] En Fazla Para Girişi Olan Hisseler (22 Aralık 2026) (Finans Hattı)
+  teknik: RSI14 57 | 20 günlük ortalamaya göre +4.40% | 50 günlük ortalamaya göre +3.00% | 6 ay zirvesine -15.80%, dibine +60.30% | yıllık oynaklık %45
+  temel: F/K 5.1 (son 12 ay) | PD/DD 1.27 | piyasa değeri 665.2 mlr TRY | temettü verimi %3.91
+  haber: [28.12 17:15] AKFGY, MAGEN, NATEN ve 15 hisse için dönüşüm başvurusu (YatırımX)
+  haber: [28.12 17:00] TUPRS, FROTO, TOASO ve MGROS dahil 18 hissede dönüşüm başvurusu (Paratic Haber)
 
 === FIRSAT TABLOSU: günün öne çıkanları (açık piyasalar) ===
 Borsa İstanbul büyük hisseler:
-  günün en iyileri: ISCTR.IS gün +9.44% hafta +11.63% ay -0.08% RSI 60; THYAO.IS gün +1.87% hafta +3.66% ay +6.01% RSI 64; PGSUS.IS gün +1.70% hafta +3.33% ay +8.69% RSI 64; SISE.IS gün +1.65% hafta +4.90% ay -1.28% RSI 46
-  günün en kötüleri: ASTOR.IS gün -4.03% hafta -15.08% ay -15.76% RSI 34; ALARK.IS gün -1.96% hafta +2.14% ay +5.01% RSI 50; TUPRS.IS gün -1.56% hafta +6.77% ay +8.36% RSI 55; EKGYO.IS gün -1.17% hafta -2.84% ay -16.69% RSI 30
+  günün en iyileri: ASTOR.IS gün +9.95% hafta -3.84% ay -12.80% RSI 44; TUPRS.IS gün +1.81% hafta +0.14% ay +6.52% RSI 57; EKGYO.IS gün +1.72% hafta -2.95% ay -10.42% RSI 38; ISCTR.IS gün +0.66% hafta +19.88% ay +15.92% RSI 74
+  günün en kötüleri: TAVHL.IS gün -2.84% hafta -4.54% ay -4.95% RSI 41; HEKTS.IS gün -2.74% hafta -2.74% ay -8.97% RSI 41; SAHOL.IS gün -2.35% hafta -3.76% ay -3.64% RSI 38; KRDMD.IS gün -1.80% hafta -10.53% ay -13.14% RSI 29
 ABD büyük şirketler:
-  günün en iyileri: DIS gün +2.69% hafta +3.49% ay +13.79% RSI 67; PEP gün +2.16% hafta +1.76% ay -0.54% RSI 53; MA gün +2.04% hafta +5.09% ay +7.49% RSI 60; V gün +1.95% hafta +5.77% ay +9.77% RSI 63
-  günün en kötüleri: AMD gün -5.65% hafta +14.58% ay +12.26% RSI 51; INTC gün -5.27% hafta +9.28% ay +9.36% RSI 45; NVDA gün -4.11% hafta +13.76% ay +8.04% RSI 43; MU gün -3.78% hafta +3.57% ay +29.48% RSI 51
+  günün en iyileri: KO gün +0.70% hafta +1.45% ay -2.93% RSI 51; XOM gün +0.52% hafta +4.34% ay +1.85% RSI 53; COST gün +0.51% hafta +1.56% ay -2.72% RSI 51; PEP gün +0.25% hafta +2.10% ay -1.14% RSI 58
+  günün en kötüleri: MU gün -3.22% hafta -8.76% ay +22.37% RSI 47; TSLA gün -2.79% hafta -2.74% ay +0.63% RSI 50; ORCL gün -2.51% hafta -2.85% ay +12.65% RSI 54; AMD gün -2.39% hafta -8.44% ay +15.65% RSI 50
 ABD sektör fonları:
-  günün en iyileri: XLE gün +1.46% hafta +7.86% ay +1.53% RSI 51; XLC gün +1.22% hafta +7.99% ay +16.61% RSI 67; XLP gün +1.18% hafta +0.44% ay -2.40% RSI 44; XLU gün +0.99% hafta +3.28% ay +1.35% RSI 52
-  günün en kötüleri: SMH gün -5.09% hafta +7.97% ay +10.54% RSI 47; XLK gün -2.11% hafta +8.58% ay +10.76% RSI 52; XLI gün +0.31% hafta +5.07% ay +6.96% RSI 53; XLY gün +0.39% hafta +3.82% ay +4.93% RSI 53
+  günün en iyileri: XLE gün +0.56% hafta +3.96% ay +2.51% RSI 55; XLP gün +0.52% hafta +0.38% ay -3.06% RSI 50; XLU gün +0.19% hafta +1.87% ay +0.38% RSI 57; XLRE gün +0.13% hafta +2.10% ay +3.12% RSI 66
+  günün en kötüleri: SMH gün -1.23% hafta -5.84% ay +4.89% RSI 47; XLK gün -1.22% hafta -1.63% ay +6.25% RSI 52; XLC gün -1.03% hafta +2.48% ay +10.86% RSI 65; XLY gün -0.68% hafta +0.45% ay +0.60% RSI 53
 Kripto:
-  günün en iyileri: LTC-USD gün -2.65% hafta -0.60% ay -0.24% RSI 51; XRP-USD gün -2.88% hafta -1.69% ay -18.26% RSI 39; BTC-USD gün -3.07% hafta +1.77% ay -20.99% RSI 40; BNB-USD gün -3.16% hafta +0.86% ay -19.99% RSI 40
-  günün en kötüleri: DOGE-USD gün -5.04% hafta +1.29% ay -15.83% RSI 45; ADA-USD gün -4.38% hafta -4.94% ay -13.30% RSI 41; LINK-USD gün -3.83% hafta -3.17% ay -14.20% RSI 44; AVAX-USD gün -3.65% hafta -7.42% ay -12.02% RSI 40
+  günün en iyileri: ADA-USD gün -0.66% hafta -3.44% ay -4.93% RSI 40; SOL-USD gün -1.33% hafta -0.33% ay -0.50% RSI 43; BNB-USD gün -1.39% hafta +0.91% ay +1.57% RSI 43; BTC-USD gün -1.59% hafta +3.09% ay +2.21% RSI 45
+  günün en kötüleri: LTC-USD gün -3.36% hafta -4.39% ay +15.18% RSI 46; XRP-USD gün -3.25% hafta -1.42% ay -3.08% RSI 40; LINK-USD gün -2.98% hafta -3.07% ay +0.59% RSI 42; ETH-USD gün -2.63% hafta +0.78% ay +6.51% RSI 48
 
 === HABER BAŞLIKLARI ===
 ABD ve dünya piyasaları:
-  [23.12 12:30] Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally (Yahoo Finance)
-  [23.12 12:06] Stock market today: Dow, S&P 500, Nasdaq rise as PCE inflation data comes in hotter-than-expected (Yahoo Finance)
-  [23.12 17:33] Wall St opens subdued after inflation data; AI worries linger (Reuters)
-  [23.12 17:21] How Much Could You Lose In Synopsys Stock? (Trefis)
+  [28.12 17:27] How Moderna stock soared 750% to become the S&P 500's top performer (Yahoo Finance)
+  [28.12 16:18] The stock market's January trend could pay off big for investors in 2027 (Yahoo Finance)
+  [28.12 15:28] Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba (Yahoo Finance)
+  [28.12 17:33] Stock market sinks after U.S. airstrikes against Cuba (CBS News)
+Borsa İstanbul:
+  [28.12 17:28] GÖZLER BORSA İSTANBUL'DA📍31 Aralık - 1 Ocak borsa açık mı, tatil mi? Borsa İstanbul yılbaşı tatili var mı, kaç gün? (Uzmanpara)
+  [28.12 16:10] Borsa İstanbul haftaya düşüşle başladı (EKOTÜRK)
+  [28.12 13:51] BIST 100 haftaya 11.064,72 puandan başladı (Haberhergün)
+  [28.12 13:29] BIST 100 Günün İlk Yarısında Yüzde 0,50 Yükseldi (Türkgün)
 Türkiye ekonomisi:
-  [23.12 17:15] S&P'den Asgari Ücret Açıklaması: Enflasyon Ve Faiz Beklentileri (Finans Hattı)
-  [23.12 15:36] Hanehalkının enflasyon ve dolar beklentisi yükseldi (EKOTÜRK)
-  [23.12 15:33] QNB Türkiye 2027 yılına ilişkin enflasyon ve faiz beklentisini açıkladı (EKOTÜRK)
-  [23.12 13:40] 2026 piyasa katılımcıları anketinde enflasyon beklentisi yükseldi (www.kentgazetesi.com)
+  [28.12 16:29] Altında 13 yılın en kötü tablosu! Gram altın 6 bin TL'nin altına düştü (Sanayi Gazetesi)
+  [28.12 16:18] Altın 2013'ten bu yana en kötü yıllık performansına ilerliyor (Ensonhaber)
+  [28.12 15:53] BBVA Stratejisti Cömert: "Faiz indirimi için rezervlerde 20 milyar dolar kritik eşik" (CNBC-e)
+  [28.12 12:58] Altında 2027 Beklentileri Neler? - Paranın Rotası | A Para videosunu izle | Son Dakika Haberleri (A Para)
 
 Kararını JSON olarak ver.
