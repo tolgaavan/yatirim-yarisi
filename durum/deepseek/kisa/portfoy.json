@@ -1,6 +1,12 @@
 {
  "baslangic": "2026-11-12T20:38:12+00:00",
- "nakit_tl": 9799.293497564739,
- "pozisyonlar": {},
- "odenen_komisyon_tl": 144.6931665911557
+ "nakit_tl": 781.2934975647386,
+ "pozisyonlar": {
+  "SPY": {
+   "adet": 0.23610303416959905,
+   "maliyet_tl": 9018.0,
+   "son_fiyat_tl": 38118.95104039647
+  }
+ },
+ "odenen_komisyon_tl": 162.6931665911557
 }

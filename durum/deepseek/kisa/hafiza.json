@@ -1,7 +1,7 @@
 {
- "notlar": "28.12 18:31: Kriterlerime uyan varlık yok. Kural: 15dk RSI>50, fiyat 20 ort üzeri, hacim norm üzeri. SMH düşen bıçak (RSI 43, 20 ort altı). Yıl sonu düşük hacim ve VIX yükselişi var. Nakit koruma öncelikli.",
- "plan": "21:30'da tekrar bak. ABD seansında hacim norm üzerine çıkan, 15dk RSI 50-70 arası ve fiyatı 20 ort üzeri olan varlık varsa al (en fazla 1). Savunmacı sektörlere de bak (XLP, KO, V, XLRE). Aksi halde nakitte kal.",
- "sonraki_tura_mesaj": "28.12 21:30'da ABD seansında kriterlerine uyan varlık ara (öncelikle XLP/KO/V/XLRE); uymayanı alma, düşen bıçak SMH'ye dönüş teyidi olmadan girme.",
+ "notlar": "28.12 21:31 SPY alındı: 15dk RSI 59, 20 ort +%0.12, hacim 3x. Kriter tam uydu. SPY'ı 9,000 TL ile aldım, 781 TL nakit kaldı. Bu trade'i yarın 20:00'da kontrol edeceğim. Kural: 15dk RSI 50 altına inerse veya fiyat 20 ort altına düşerse sat.",
+ "plan": "29.12 20:00'da SPY pozisyonunu kontrol et. 15dk RSI 50 altına inmişse veya fiyat 15dk 20 ortalaması altına düşmüşse SPY'ı sat. Yükseliş devam ediyorsa bir gün daha tut, ancak 15dk RSI 70 üzerine çıkarsa kâr almayı düşün.",
+ "sonraki_tura_mesaj": "29.12 20:00'da SPY pozisyonunu kontrol et: 15dk RSI<50 veya fiyat 20 ort altıysa sat; yükseliş devam ediyorsa tut.",
  "izleme_listesi": [
   "SMH",
   "SPY",
@@ -12,13 +12,14 @@
   "V",
   "XLRE"
  ],
- "son_yorum": "ABD piyasası Küba gerginliği ve çip ihracat kontrol haberleriyle satıcılı; VIX 16.1'e yükselmiş, 10 yıllık tahvil faizi %5 üzerinde. İzleme listemdeki hiçbir varlıkta 15dk RSI>50, fiyat 20 ort üzeri ve hacim norm üzeri şartı aynı anda oluşmadı. Yıl sonu düşük hacim devam ediyor.",
+ "son_yorum": "ABD endeksleri düşük, VIX yükseliyor; ancak SPY'da son 1 saatte hacim normalin 3 katına çıkmış, fiyat 20 ort üzerinde ve 15dk RSI 59 ile kısa vadeli alım sinyali oluştu. Savunmacılar (KO, V, XLP, XLRE) hacimsiz kaldığı için tercih edilmedi.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-28 21:30"
+  "ALINDI: SPY 0.236103 adet, birim 38118.9510 TL, tutar 9000.00 TL + komisyon 18.00 TL",
+  "Sonraki kontrol: 2026-12-29 20:00"
  ]
 }

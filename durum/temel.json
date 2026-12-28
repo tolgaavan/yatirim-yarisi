@@ -279,6 +279,20 @@
 "tur": "EQUITY"
 }
 },
+"KO": {
+"tarih": "2026-12-28",
+"v": {
+"ad": "Coca-Cola Company (The)",
+"fk": 27.9,
+"fk_tur": "son 12 ay",
+"para_birimi": "USD",
+"pddd": 10.95,
+"piyasa_degeri": 409110904832,
+"sektor": "Consumer Defensive",
+"temettu_%": 2.25,
+"tur": "EQUITY"
+}
+},
 "KONTR.IS": {
 "tarih": "2026-11-19",
 "v": {
@@ -559,6 +573,20 @@
 "tur": "EQUITY"
 }
 },
+"V": {
+"tarih": "2026-12-28",
+"v": {
+"ad": "Visa Inc.",
+"fk": 36.3,
+"fk_tur": "son 12 ay",
+"para_birimi": "USD",
+"pddd": 23.36,
+"piyasa_degeri": 834851766272,
+"sektor": "Financial Services",
+"temettu_%": 0.7,
+"tur": "EQUITY"
+}
+},
 "XLC": {
 "tarih": "2026-12-17",
 "v": {
@@ -626,6 +654,20 @@
 "piyasa_degeri": 16066493440,
 "sektor": null,
 "temettu_%": 2.41,
+"tur": "ETF"
+}
+},
+"XLRE": {
+"tarih": "2026-12-28",
+"v": {
+"ad": "State Street Real Estate Select",
+"fk": 31.6,
+"fk_tur": "son 12 ay",
+"para_birimi": "USD",
+"pddd": null,
+"piyasa_degeri": 8250606080,
+"sektor": null,
+"temettu_%": 3.3,
 "tur": "ETF"
 }
 },
