@@ -1,21 +1,24 @@
 {
- "notlar": "28.12 17:31: Piyasada alım kriterlerime uyan varlık yok. Kural: 15dk RSI>50, fiyat 20 ort üzeri, hacim norm üzeri. SMH hacim norm 1.8 kat ama RSI 27 ve fiyat ort altında; düşen bıçak. XLE RSI 69 ama hacim 0.4. SPY hacim 0.9 ama RSI 50 ve fiyat ort altında. Yıl sonu düşük hacim ve VIX yükselişi var. Nakit koruma öncelikli.",
- "plan": "18:30'da tekrar bak. ABD seansında hacim norm üzerine çıkan, 15dk RSI 50-70 arası ve fiyatı 20 ort üzeri olan varlık varsa al (en fazla 2, tercihen tek). Aksi halde nakitte kal.",
- "sonraki_tura_mesaj": "28.12 18:30'da ABD seansında hacmi norm üzeri olan, 15dk RSI 50-70 ve fiyatı 20 ort üzeri varlık ara. SMH aşırı satımda, dönüş teyidi olmadan alma.",
+ "notlar": "28.12 18:31: Kriterlerime uyan varlık yok. Kural: 15dk RSI>50, fiyat 20 ort üzeri, hacim norm üzeri. SMH düşen bıçak (RSI 43, 20 ort altı). Yıl sonu düşük hacim ve VIX yükselişi var. Nakit koruma öncelikli.",
+ "plan": "21:30'da tekrar bak. ABD seansında hacim norm üzerine çıkan, 15dk RSI 50-70 arası ve fiyatı 20 ort üzeri olan varlık varsa al (en fazla 1). Savunmacı sektörlere de bak (XLP, KO, V, XLRE). Aksi halde nakitte kal.",
+ "sonraki_tura_mesaj": "28.12 21:30'da ABD seansında kriterlerine uyan varlık ara (öncelikle XLP/KO/V/XLRE); uymayanı alma, düşen bıçak SMH'ye dönüş teyidi olmadan girme.",
  "izleme_listesi": [
-  "DIS",
-  "XLE",
   "SMH",
   "SPY",
-  "XLK"
+  "XLK",
+  "XLE",
+  "XLP",
+  "KO",
+  "V",
+  "XLRE"
  ],
- "son_yorum": "ABD borsaları haftaya düşüşle başladı; VIX +%13.8, 10 yıllık tahvil %5.02. İzlemedeki çoğu varlıkta 15dk RSI sinyali zayıf ve hacim normalin altında (SMH hariç ama o da aşırı satımda düşen bıçak). Yıl sonu düşük hacmi ve jeopolitik belirsizlik nedeniyle nakitte kalmayı tercih ettim.",
+ "son_yorum": "ABD piyasası Küba gerginliği ve çip ihracat kontrol haberleriyle satıcılı; VIX 16.1'e yükselmiş, 10 yıllık tahvil faizi %5 üzerinde. İzleme listemdeki hiçbir varlıkta 15dk RSI>50, fiyat 20 ort üzeri ve hacim norm üzeri şartı aynı anda oluşmadı. Yıl sonu düşük hacim devam ediyor.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-28 18:30"
+  "Sonraki kontrol: 2026-12-28 21:30"
  ]
 }
