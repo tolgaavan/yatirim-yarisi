@@ -2,14 +2,14 @@
 
 DeepSeek, ChatGPT ve Claude Opus hayali parayla yarışıyor. Her modelin 5 portföyü var, her biri 10,000 TL ile başladı. İşlemler gerçek piyasa fiyatlarından, %0.2 komisyonla yapılmış sayılır. Gerçek para yoktur.
 
-Son güncelleme: 28.12.2026 12:46 · Ayrıntılar ve grafikler telefon uygulamasında (`docs/`).
+Son güncelleme: 28.12.2026 13:15 · Ayrıntılar ve grafikler telefon uygulamasında (`docs/`).
 
 | Model | Uzun vade · riskli | Uzun vade · risksiz | Orta vade · riskli | Orta vade · risksiz | Kısa vade · al-sat | Toplam |
 |---|---:|---:|---:|---:|---:|---:|
-| DeepSeek | -1.76% | +2.41% | +0.05% | +2.35% | -2.01% | +0.21% |
-| ChatGPT (durduruldu 2026-11-21) | -4.21% | +2.41% | -0.93% | +2.39% | -5.25% | -1.12% |
-| Claude Opus | -0.51% | +2.35% | -2.01% | +2.39% | -0.31% | +0.38% |
+| DeepSeek | -1.83% | +2.41% | +0.01% | +2.35% | -2.01% | +0.19% |
+| ChatGPT (durduruldu 2026-11-21) | -4.24% | +2.41% | -0.97% | +2.38% | -5.26% | -1.14% |
+| Claude Opus | -0.56% | +2.35% | -2.04% | +2.39% | -0.31% | +0.36% |
 
-**Kıyas (al ve bekle):** BIST 100 -5.56%, S&P 500 +0.64%, Altın -4.45%, Bitcoin -30.44%, Dolar +2.78%
+**Kıyas (al ve bekle):** BIST 100 -5.66%, S&P 500 +0.63%, Altın -4.42%, Bitcoin -30.49%, Dolar +2.78%
 
 Modellerin tüm cevapları `durum/<model>/<portföy>/kararlar.jsonl` dosyalarındadır.
