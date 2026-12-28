@@ -140,16 +140,16 @@
 }
 },
 "DIS": {
-"tarih": "2026-12-24",
+"tarih": "2026-12-28",
 "v": {
 "ad": "Walt Disney Company (The)",
-"fk": 24.2,
+"fk": 24.1,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
 "pddd": 2.11,
-"piyasa_degeri": 232326201344,
+"piyasa_degeri": 231833944064,
 "sektor": "Communication Services",
-"temettu_%": 1.58,
+"temettu_%": 1.47,
 "tur": "EQUITY"
 }
 },
@@ -574,7 +574,7 @@
 }
 },
 "XLE": {
-"tarih": "2026-12-24",
+"tarih": "2026-12-28",
 "v": {
 "ad": "State Street Energy Select Sect",
 "fk": 13.7,
@@ -602,10 +602,10 @@
 }
 },
 "XLK": {
-"tarih": "2026-12-24",
+"tarih": "2026-12-28",
 "v": {
 "ad": "State Street Technology Select ",
-"fk": 25.8,
+"fk": 25.6,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
 "pddd": null,
