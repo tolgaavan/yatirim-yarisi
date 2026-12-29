@@ -16,8 +16,8 @@
   "neden": "Piyasalar açıkken hafta ortası kontrol; 31 Aralık/1 Ocak tatil öncesi durum değerlendirmesi."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-29T20:00:00+03:00",
-  "neden": "SPY pozisyonunun kısa vadeli durumunu ABD seansı ortasında değerlendirmek için."
+  "sonraki": "2026-12-30T17:30:00+03:00",
+  "neden": "ABD seans açılışında hacim ve kısa vadeli teyit sinyallerini yeniden değerlendirmek için."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
