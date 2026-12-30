@@ -16,8 +16,8 @@
   "neden": "Piyasalar açıkken hafta ortası kontrol; 31 Aralık/1 Ocak tatil öncesi durum değerlendirmesi."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-30T17:30:00+03:00",
-  "neden": "ABD seans açılışında hacim ve kısa vadeli teyit sinyallerini yeniden değerlendirmek için."
+  "sonraki": "2026-12-30T18:30:00+03:00",
+  "neden": "ABD açılışından 1 saat sonra teyit koşullarının devam edip etmediğini ve pozisyonun gücünü değerlendirmek."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
@@ -40,23 +40,23 @@
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_riskli": {
-  "sonraki": "2026-12-30T14:31:37+00:00",
+  "sonraki": "2026-12-30T15:01:21+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_risksiz": {
-  "sonraki": "2026-12-30T14:31:37+00:00",
+  "sonraki": "2026-12-30T15:01:21+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_riskli": {
-  "sonraki": "2026-12-30T14:31:37+00:00",
+  "sonraki": "2026-12-30T15:01:21+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_risksiz": {
-  "sonraki": "2026-12-30T14:31:37+00:00",
+  "sonraki": "2026-12-30T15:01:21+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/kisa": {
-  "sonraki": "2026-12-30T14:31:37+00:00",
+  "sonraki": "2026-12-30T15:01:21+00:00",
   "neden": "hata, yeniden denenecek"
  }
 }

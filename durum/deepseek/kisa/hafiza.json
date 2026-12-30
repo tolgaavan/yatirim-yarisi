@@ -1,7 +1,7 @@
 {
- "notlar": "SPY satıldı, kural gereği. Şu an tam nakitteyim. Yeni alım için kural: ABD seansında 15dk RSI>55, fiyat 15dk 20 ortalamanın üzerinde ve hacim normalin en az 1 katı olmalı. Aynı anda en fazla tek varlık, toplam sermayenin en fazla %90'ı. Düşük hacimli tatil döneminde sık işlem yapma.",
- "plan": "30.12 Çarşamba 17:30'da ABD açılışını değerlendir. Güçlü sektör fonlarından (XLE, XLV) birinde teyit oluşursa kademesiz tek alım yapmayı düşün. Teyit yoksa nakitte kalmaya devam et.",
- "sonraki_tura_mesaj": "SPY satıldı, tam nakittesin. 30.12 17:30'da ABD açılışında 15dk RSI>55, fiyat 20 ort üstü ve hacim normalin üstüyse tek varlık al; aksi halde bekle.",
+ "notlar": "30.12 Çarşamba 17:31'de XLK alındı (8,700 TL). Teyit: 15dk RSI 63, fiyat 15dk 20 ort +0.47%, hacim normalin 1.9 katı. Kural: ABD seansında 15dk RSI>55, fiyat 20 ort üstü, hacim normalin üstü olmalı. Aynı anda en fazla tek varlık, toplam sermayenin en fazla %90'ı. Düşük hacimli tatil döneminde sık işlem yapma. FED tutanakları öncesi pozisyonda temkinli ol, gereksiz risk alma.",
+ "plan": "Sonraki kontrol 18:30'da. XLK 15dk RSI 70 üzerine çıkarsa veya fiyat 20 ortalamanın altına inerse kâr al/stop değerlendir. FED tutanakları 21:00'de açıklanacak; tutanaklardan önce pozisyonu kapatmayı düşün, tutanak sonrası yeni bir teyit görürsen tekrar al.",
+ "sonraki_tura_mesaj": "XLK pozisyonu açık. 18:30'da 15dk RSI 70 üzeri veya fiyat 20 ort altına inerse sat; aksi halde tut. FED tutanakları 21:00'de, öncesinde pozisyonu kapatmayı düşün.",
  "izleme_listesi": [
   "SMH",
   "XLK",
@@ -9,16 +9,18 @@
   "XLP",
   "KO",
   "V",
-  "XLRE"
+  "XLRE",
+  "XLV",
+  "THYAO.IS"
  ],
- "son_yorum": "S&P 500 gün -0.34%, 50 günlük ortalamanın altına sarktı; 10 yıllık tahvil faizi %5.06 ile yüksek. SPY 15dk RSI 40, fiyat 15dk 20 ortalamasının %0.19 altında, hacim normalin 0.4 katı. Kısa vadede risk iştahı zayıf, alım için teyit yok; nakitte kalmak en doğru pozisyon.",
+ "son_yorum": "ABD endeksleri hafif pozitif, VIX 15.5 ve 10 yıllık tahvil faizi %5.08. Teknoloji sektörü açılışta hacimli alım görüyor; XLK 15dk RSI 63, fiyat 20 ortalamanın üzerinde ve hacim normalin 1.9 katı ile teyit oluştu. FED tutanakları öncesi temkinli olmakla birlikte kısa vadeli alım için uygun pencere.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "SATILDI: SPY 0.236103 adet (%100), birim 38044.0592 TL, eline geçen 8964.35 TL, kâr/zarar -53.65 TL",
-  "Sonraki kontrol: 2026-12-30 17:30"
+  "ALINDI: XLK 1.00682 adet, birim 8641.1043 TL, tutar 8700.00 TL + komisyon 17.40 TL",
+  "Sonraki kontrol: 2026-12-30 18:30"
  ]
 }
