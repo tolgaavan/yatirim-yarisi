@@ -377,6 +377,20 @@
 "tur": "EQUITY"
 }
 },
+"PLTR": {
+"tarih": "2026-12-30",
+"v": {
+"ad": "Palantir Technologies Inc.",
+"fk": 137.6,
+"fk_tur": "son 12 ay",
+"para_birimi": "USD",
+"pddd": 44.86,
+"piyasa_degeri": 503800889344,
+"sektor": "Technology",
+"temettu_%": 0.0,
+"tur": "EQUITY"
+}
+},
 "QQQ": {
 "tarih": "2026-12-30",
 "v": {

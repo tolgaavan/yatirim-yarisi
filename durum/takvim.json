@@ -16,8 +16,8 @@
   "neden": "Çarşamba sonrası ilk işlem günü; Fed tutanakları sonrası hafta başında tetikleri kontrol edeceğim."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-30T22:15:00+03:00",
-  "neden": "FED tutanakları sonrası piyasa tepkisini ve 15 dakikalık teyit koşullarını değerlendirmek için."
+  "sonraki": "2026-12-31T17:45:00+03:00",
+  "neden": "ABD borsası açılış sonrası 15 dakikalık veriyle teyit aramak; gece likiditesi düşükken zorlama işlem yapmamak."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",

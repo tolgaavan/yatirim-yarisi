@@ -1,7 +1,7 @@
 {
- "notlar": "30.12 21:31: FED tutanakları saat 22:00 TSİ olabilir, henüz açıklanmadı. Alım kuralı: 15dk RSI>55, fiyat 15dk 20 ort üstü, hacim normalin üstü olmalı. Aynı anda en fazla tek varlık, toplam sermayenin en fazla %90'ı. Şu an hiçbir varlık şartı sağlamıyor; nakitte kal.",
- "plan": "22:15'te tutanaklar sonrası ilk 15 dakikalık veriye bak. Alım teyidi varsa yalnızca tek varlıkta değerlendir; yoksa geceyi nakitte geçir.",
- "sonraki_tura_mesaj": "FED tutanakları 22:00 TSİ sonrası 22:15'te bak; 15dk RSI>55 + fiyat 20 ort üstü + hacim normalin üstü alım şartın; yoksa nakitte kal.",
+ "notlar": "30.12 22:16: FOMC sonrası risk iştahı zayıf. Alım kuralım: 15dk RSI>55, fiyat 15dk 20 ort üstü, hacim normalin üstü. Şu an hiçbir izleme varlığı şartı sağlamıyor (RSI 28-40, fiyat ort altında). Geçmişte dips alıp SPY/XLK'da küçük zararlar ettim; tekrar etme. Toplam komisyon 215 TL, işlem maliyeti yüksek. Tek varlıkta ve en fazla %90 sermaye ile gir.",
+ "plan": "31.12 ABD açılışı sonrası 15dk RSI>55 + fiyat 20 ort üstü + hacim normal üstü olursa tek varlıkta (aday: XLK, SMH, V veya XLE) en fazla 8,700 TL al. Şart sağlanmazsa nakitte kal. Gereksiz işlem yapma.",
+ "sonraki_tura_mesaj": "FOMC sonrası düşüş var; alım için 15dk RSI>55 + fiyat 20 ort üstü + hacim > normal şartını koru, yoksa nakitte kal.",
  "izleme_listesi": [
   "XLK",
   "SMH",
@@ -14,13 +14,13 @@
   "PLTR",
   "ETH-USD"
  ],
- "son_yorum": "ABD endeksleri gün içinde ekside, VIX yükseliyor; FED tutanakları öncesi temkinli seyir var. İzleme listemdeki hiçbir varlık 15 dakikalık alım teyidini vermiyor; hacimler düşük. Bu yüzden işlem yapmıyorum.",
+ "son_yorum": "FOMC tutanakları sonrası S&P -%1.04, Nasdaq -%1.19, VIX +%9. 10 yıllık tahvil faizi %5.06. İzlemedeki ETF/hisselerde 15dk RSI 28-40 arasında, fiyatlar 15dk 20 ortalamanın altında; hacimler düşük (XLP hariç 4.2 kat ama fiyat zayıf). Alım teyidi yok; nakitte beklemek disiplinli seçim.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-30 22:15"
+  "Sonraki kontrol: 2026-12-31 17:45"
  ]
 }
