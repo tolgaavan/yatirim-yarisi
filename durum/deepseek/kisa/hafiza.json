@@ -1,7 +1,7 @@
 {
- "notlar": "30.12 Çarşamba 18:31'de XLK satıldı; FED tutanakları öncesi risk azaltma ve nakde dönüş. Kural: ABD seansında alım için 15dk RSI>55, fiyat 20 ort üstü, hacim normalin üstü olmalı. Aynı anda en fazla tek varlık, toplam sermayenin en fazla %90'ı. FED tutanakları sonrası yeni teyit olmadan pozisyon alma.",
- "plan": "21:30'da FED tutanakları sonrası ilk veriye bak. 15dk RSI>55, fiyat 15dk 20 ortalamanın üzerinde ve hacim normalin üzerinde teyit varsa yalnızca tek varlıkta alımı değerlendir. Aksi halde geceyi nakitte geçir.",
- "sonraki_tura_mesaj": "XLK satıldı, nakitsin. 21:30'da FED tutanakları sonrası bak: 15dk RSI>55 ve fiyat 20 ort üstü + hacim normalin üstü alım şartı, aksi halde bekle.",
+ "notlar": "30.12 21:31: FED tutanakları saat 22:00 TSİ olabilir, henüz açıklanmadı. Alım kuralı: 15dk RSI>55, fiyat 15dk 20 ort üstü, hacim normalin üstü olmalı. Aynı anda en fazla tek varlık, toplam sermayenin en fazla %90'ı. Şu an hiçbir varlık şartı sağlamıyor; nakitte kal.",
+ "plan": "22:15'te tutanaklar sonrası ilk 15 dakikalık veriye bak. Alım teyidi varsa yalnızca tek varlıkta değerlendir; yoksa geceyi nakitte geçir.",
+ "sonraki_tura_mesaj": "FED tutanakları 22:00 TSİ sonrası 22:15'te bak; 15dk RSI>55 + fiyat 20 ort üstü + hacim normalin üstü alım şartın; yoksa nakitte kal.",
  "izleme_listesi": [
   "XLK",
   "SMH",
@@ -10,16 +10,17 @@
   "KO",
   "V",
   "XLRE",
-  "XLV"
+  "XLV",
+  "PLTR",
+  "ETH-USD"
  ],
- "son_yorum": "ABD endeksleri gün içi hafif ekside, S&P 500 death cross yapmış durumda; VIX 15.4 ile düşük. FED tutanakları öncesi hacim düşük ve teknoloji yatay. Kısa vadede olay riski taşımamak için pozisyonu kapatmak disiplinli görünüyor.",
+ "son_yorum": "ABD endeksleri gün içinde ekside, VIX yükseliyor; FED tutanakları öncesi temkinli seyir var. İzleme listemdeki hiçbir varlık 15 dakikalık alım teyidini vermiyor; hacimler düşük. Bu yüzden işlem yapmıyorum.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "SATILDI: XLK 1.00682 adet (%100), birim 8623.7264 TL, eline geçen 8665.14 TL, kâr/zarar -52.26 TL",
-  "Sonraki kontrol: 2026-12-30 21:30"
+  "Sonraki kontrol: 2026-12-30 22:15"
  ]
 }

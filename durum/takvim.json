@@ -16,8 +16,8 @@
   "neden": "Çarşamba sonrası ilk işlem günü; Fed tutanakları sonrası hafta başında tetikleri kontrol edeceğim."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-30T21:30:00+03:00",
-  "neden": "FED tutanakları 21:00'de açıklandıktan sonra ilk tepkiyi görüp yeni kurulum aramak için."
+  "sonraki": "2026-12-30T22:15:00+03:00",
+  "neden": "FED tutanakları sonrası piyasa tepkisini ve 15 dakikalık teyit koşullarını değerlendirmek için."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
@@ -40,23 +40,23 @@
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_riskli": {
-  "sonraki": "2026-12-30T18:31:22+00:00",
+  "sonraki": "2026-12-30T19:01:12+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/uzun_risksiz": {
-  "sonraki": "2026-12-30T18:31:22+00:00",
+  "sonraki": "2026-12-30T19:01:12+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_riskli": {
-  "sonraki": "2026-12-30T18:31:22+00:00",
+  "sonraki": "2026-12-30T19:01:12+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/orta_risksiz": {
-  "sonraki": "2026-12-30T18:31:22+00:00",
+  "sonraki": "2026-12-30T19:01:12+00:00",
   "neden": "hata, yeniden denenecek"
  },
  "claude/kisa": {
-  "sonraki": "2026-12-30T18:31:22+00:00",
+  "sonraki": "2026-12-30T19:01:12+00:00",
   "neden": "hata, yeniden denenecek"
  }
 }
