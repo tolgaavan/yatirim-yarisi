@@ -1,7 +1,7 @@
 {
- "notlar": "Strateji: riskli orta vade; zorunlu çeşitlilik tam. Ağırlık: QQQ %37.0, USDTRY %32.5, THYAO %26.0, nakit %4.4. QQQ 673.69 RSI54 20g +%2.5 50g +%0.1 6ay zirve -%11.3; USDTRY 51.645 RSI87 6ay zirve +%0.0 20g +%1.0; THYAO 333.25 RSI57 20g +%2.2 50g +%8.8 6ay zirve -%4.3. VIX 16.88, TNX 5.019. NVDA RSI45 50g -%17.2; SMH RSI47 20g +%0.1; MU RSI47. ABD Küba operasyonu risk iştahını bastı; plan tetiklenmedi. İşlem yapmadık, komisyon 33.17 kaldı.",
- "plan": "QQQ 640 altı günlük kapanış veya RSI<35 olursa azalt; QQQ 700 üzeri güçlü kapanış veya RSI>60 olursa artır. THYAO RSI80+ veya 6ay zirvesine dayanırsa sat/azalt. USDTRY 52.5 üzeri kar al, 50 altı azalt. NVDA RSI<30 veya SMH 20g üzeri güçlü kapanışta küçük al; MU 50g üzeri güçlü günlük kapanışta al; BTC yalnızca 50g üzeri güçlü teyitle.",
- "sonraki_tura_mesaj": "USDTRY 52.5 üzeri mi, QQQ 640 altı mı 700 üzeri mi, THYAO 6ay zirvesine dayandı mı, SMH/NVDA alım sinyali var mı kontrol et.",
+ "notlar": "Strateji: riskli orta vade; zorunlu çeşitlilik tam. Ağırlık: QQQ %36.9, USDTRY %32.3, THYAO %26.5, nakit %4.4. QQQ 676.58 RSI55 20g +%2.6 50g +%0.8 6ay zirve -%10.9; USDTRY 51.699 RSI87 6ay zirve +%0.0; THYAO 342.00 RSI63 20g +%4.3 50g +%10.7 6ay zirve -%1.8. VIX 15.63, TNX 5.072. NVDA RSI44 50g -%16.2; SMH RSI47; MU RSI45. Fed tutanakları bu akşam; BIST yılbaşı nedeniyle 3 gün kapalı. Tetiklenme yok.",
+ "plan": "QQQ 640 altı günlük kapanış veya RSI<35 azalt; QQQ 700 üzeri güçlü kapanış veya RSI>60 artır. THYAO RSI80+ veya 6ay zirvesi aşarsa sat/azalt. USDTRY 52.5 üzeri kar al, 50 altı azalt. NVDA RSI<30 veya SMH 20g üzeri güçlü kapanışta küçük al; MU 50g üzeri güçlü günlük kapanışta al; BTC yalnızca 50g üzeri güçlü teyitle.",
+ "sonraki_tura_mesaj": "Yılbaşı sonrası ilk işlem gününde QQQ ve USDTRY'yi kontrol et; THYAO zirve testi yaptıysa sat/azalt; ABD'de Fed tutanakları sonrası yön ne oldu?",
  "izleme_listesi": [
   "NVDA",
   "SMH",
@@ -11,13 +11,13 @@
   "TUPRS.IS",
   "BTC-USD"
  ],
- "son_yorum": "ABD'nin Küba operasyonu sonrası risk iştahı zayıf, QQQ/yarı iletkenler gün içi satıcılı; ancak QQQ hâlâ 20/50 günlük ortalamalar üzerinde, THYAO RSI57 sağlıklı. USDTRY 51.65 ile 6 ay zirvesinde RSI87 aşırı alım bölgesinde. Plan şartları oluşmadığı için herhangi bir işlem yapmıyorum.",
+ "son_yorum": "ABD'de Fed tutanakları bekleniyor, VIX yatay; QQQ RSI55 ile nötr. USDTRY RSI87 ile aşırı alım ama 6 ay zirvesinde. THYAO zirveye yakın (-%1.8) ancak BIST tatil öncesi işlem yapmak riskli.",
  "kurgu": {
   "metin": "Portföyü riskli orta vade için TL değerini korumak ve büyütmek amacıyla kuruyorum. Zorunlu üç piyasayı tamamladıktan sonra ağırlığı ABD büyüme hisseleri ile dövizde tutup, BIST'i seçici fırsatlar için kullanacağım. Kaldıraçsız yüksek betalı varlıklarla sınırlı risk alıp komisyonu düşük tutmak için az ve net tezli işlem yapacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-30 17:45"
+  "Sonraki kontrol: 2027-01-04 17:45"
  ]
 }

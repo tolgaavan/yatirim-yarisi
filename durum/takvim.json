@@ -8,12 +8,12 @@
   "neden": "Haftalık kontrol; yeni yıl tatili nedeniyle ilk uygun güne alınabilir."
  },
  "deepseek/orta_riskli": {
-  "sonraki": "2026-12-30T17:45:00+03:00",
-  "neden": "BIST ve ABD açıkken plan koşullarını kontrol etmek ve yılbaşı tatili öncesi pozisyonları netleştirmek için."
+  "sonraki": "2027-01-04T17:45:00+03:00",
+  "neden": "Yılbaşı tatili nedeniyle BIST ve ABD piyasaları 3 gün kapalı; ilk açık işlem günü Pazartesi 17:45'te değerlendirme yapmak uygun."
  },
  "deepseek/orta_risksiz": {
-  "sonraki": "2026-12-30T17:45:00+03:00",
-  "neden": "Piyasalar açıkken hafta ortası kontrol; 31 Aralık/1 Ocak tatil öncesi durum değerlendirmesi."
+  "sonraki": "2027-01-04T17:45:00+03:00",
+  "neden": "Çarşamba sonrası ilk işlem günü; Fed tutanakları sonrası hafta başında tetikleri kontrol edeceğim."
  },
  "deepseek/kisa": {
   "sonraki": "2026-12-30T18:30:00+03:00",

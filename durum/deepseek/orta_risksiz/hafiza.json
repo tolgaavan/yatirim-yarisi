@@ -1,19 +1,20 @@
 {
- "notlar": "28.12: BIL 91.33, USDTRY 51.645, VIX 16.88 (gün +13.9%). Portföy 10,235 TL (+%2.35). Tetik yok: BIL -0.5% yok, USDTRY -1.5% yok. VIX 15 altı değil; riskli varlığa geçiş yapma. BIL TL değeri dolar kuruyla korunuyor; SGOV'a geçiş komisyonla anlamsız. Sıfırdan test: nakit olsa yine BIL alırdım.",
- "plan": "30.12 Çarşamba 17:45'te kontrol. BIL günlük -0.5% veya USDTRY -1.5% olursa gözden geçir; VIX 15 altı kalıcı değilse riskli varlığa geçme. BIST ve ABD seanslarını izle.",
- "sonraki_tura_mesaj": "BIL'de kal; VIX 16.88, USDTRY 51.645 yatay. Tetik: BIL günlük -0.5% veya USDTRY -1.5% düşüş; riskli varlığa ancak VIX 15 altı veya geniş tabanlı yükselişte küçük geçiş.",
+ "notlar": "30.12: BIL 91.36, USDTRY 51.699, VIX 15.63. Portföy 10,249 TL (+%2.49). Tetik yok: BIL günlük -0.5% yok, USDTRY -1.5% yok. VIX 15 altı değil. BIL'de kal. USDTRY aşırı alım ama düşük riskli duruş gereği döviz koruması öncelikli. Sıfırdan test: nakit olsa yine BIL alırdım; SGOV'a geçiş komisyonla anlamsız. Fed tutanakları bu akşam; 1 Ocak tatil, pazartesi kontrol edilecek.",
+ "plan": "Pazartesi 17:45'te kontrol. BIL günlük -0.5% veya USDTRY -1.5% düşerse ya da VIX 15 altına kalıcı inerse riskli varlığa küçük geçişi değerlendir. Onun dışında BIL'de kal.",
+ "sonraki_tura_mesaj": "BIL'de kal; VIX 15.63, USDTRY 51.699. Tetik: BIL günlük -0.5% veya USDTRY -1.5% düşüş; VIX 15 altı kalıcı değilse riskli varlığa geçme.",
  "izleme_listesi": [
   "BIL",
   "SGOV",
-  "USDTRY=X"
+  "USDTRY=X",
+  "^VIX"
  ],
- "son_yorum": "ABD'nin Küba'ya saldırısı sonrası risk iştahı bozuldu, VIX %13.9 artışla 16.88'e çıktı. BIL günlük yatay, USDTRY 51.65 ile aşırı alım bölgesinde ama yatay. Düşük riskli portföy için mevcut kısa vadeli Hazine pozisyonu korunmalı; hisse/kripto oynaklığı artırdı, bu yüzden geçiş için koşul yok.",
+ "son_yorum": "BIST ve ABD endeksleri hafif pozitif; VIX 15.63'e gerilemiş ancak 15 altı kalıcı değil. USDTRY günlük +0.09 ile yatay, RSI 87 aşırı alım bölgesinde fakat trend yukarı. Fed tutanakları öncesi temkinli kalmak, BIL'in dolar cinsi getirisiyle sermayeyi korumak doğru.",
  "kurgu": {
   "metin": "TL nakitin faiz getirmediği ve enflasyon karşısında eridiği bir ortamda, düşük riskli portföy için sermayenin büyük kısmını ABD kısa vadeli Hazine ETF'i BIL'de tutarak dolar cinsi nakit getirisi ve kur koruması hedefliyorum. Oynak varlıklardan (hisse, kripto, emtia) kaçınıyorum; komisyon maliyetlerini ve oynaklığı minimize eden tek bir likit enstrüman seçiyorum.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-30 17:45"
+  "Sonraki kontrol: 2027-01-04 17:45"
  ]
 }
