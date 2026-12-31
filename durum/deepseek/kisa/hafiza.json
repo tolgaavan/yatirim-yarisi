@@ -1,8 +1,9 @@
 {
- "notlar": "31.12 18:16: XLE tutuluyor. 15dk RSI 71, fiyat 20 ort +0.67%. Hedef 8787-8830 TL, stop 15dk 20 ort altı kapanış veya RSI<45. Enerji güçlü, petrol yükseliyor. Toplam komisyon 232.82 TL. Teyitsiz alma; tek varlıkta kal; hedefe yaklaşınca sat.",
- "plan": "Hedef 8787-8830 TL. 15dk kapanış 20 ort altı veya RSI<45 olursa sat. 18:50 kontrol. Hacim zayıflar veya VIX hızla yükselirse çık.",
- "sonraki_tura_mesaj": "XLE: hedef 8787-8830 TL, stop 20 ort altı kapanış/RSI<45. 18:50'da 15dk kapanış ve RSI'ye bak.",
+ "notlar": "31.12 18:46: XLE 2.66833 adet, maliyet 8717.40 TL, değer 8702.61 TL. Hedef 8787-8830 TL (yaklaşık 63.5 USD), stop 15dk kapanışın 20 ortalamanın altına inmesi veya 15dk RSI<45. Şu an 15dk RSI 57, 20 ortalamaya göre +%0.28. Enerji güçlü, petrol yükselişi destekliyor. Yıl sonu tatili nedeniyle 22:30'a kadar hedefe ulaşmazsa veya VIX hızla yükselirse kapanışa yakın çıkmayı değerlendir.",
+ "plan": "XLE'de 15dk kapanış 20 ortalamanın altına iner veya 15dk RSI<45 olursa tamamını sat. Hedef 8787-8830 TL'ye ulaşırsa da sat. 22:30'a kadar hedef gelmezse veya VIX hızla yükselirse yıl sonu taşıma riskini almamak için satış yap.",
+ "sonraki_tura_mesaj": "XLE: hedef 8787-8830 TL, stop 15dk kapanış 20 ort altı veya RSI<45. 22:30'a kadar hedef olmazsa satmayı düşün.",
  "izleme_listesi": [
+  "XLE",
   "XLK",
   "SMH",
   "V",
@@ -13,13 +14,13 @@
   "PLTR",
   "ETH-USD"
  ],
- "son_yorum": "ABD endeksleri gün başında zayıf, VIX yükseliyor; ancak enerji sektörü petrol desteğiyle pozitif ayrışıyor, XLE 15dk RSI 71 ile güçlü seyrediyor.",
+ "son_yorum": "ABD borsaları yılın son işlem gününde satıcılı seyrediyor; VIX %7.6 yükseldi, 10 yıllık tahvil faizi %5.18. XLE ise enerji gücüyle gün içinde artıda kalmayı başardı. 15 dakikalık RSI 57, fiyat 20 ortalamanın hafif üzerinde; dolayısıyla mevcut stop veya hedef koşulları oluşmadı.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-31 18:50"
+  "Sonraki kontrol: 2026-12-31 20:00"
  ]
 }
