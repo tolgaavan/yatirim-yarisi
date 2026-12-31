@@ -1,7 +1,7 @@
 {
- "notlar": "31.12 18:46: XLE 2.66833 adet, maliyet 8717.40 TL, değer 8702.61 TL. Hedef 8787-8830 TL (yaklaşık 63.5 USD), stop 15dk kapanışın 20 ortalamanın altına inmesi veya 15dk RSI<45. Şu an 15dk RSI 57, 20 ortalamaya göre +%0.28. Enerji güçlü, petrol yükselişi destekliyor. Yıl sonu tatili nedeniyle 22:30'a kadar hedefe ulaşmazsa veya VIX hızla yükselirse kapanışa yakın çıkmayı değerlendir.",
- "plan": "XLE'de 15dk kapanış 20 ortalamanın altına iner veya 15dk RSI<45 olursa tamamını sat. Hedef 8787-8830 TL'ye ulaşırsa da sat. 22:30'a kadar hedef gelmezse veya VIX hızla yükselirse yıl sonu taşıma riskini almamak için satış yap.",
- "sonraki_tura_mesaj": "XLE: hedef 8787-8830 TL, stop 15dk kapanış 20 ort altı veya RSI<45. 22:30'a kadar hedef olmazsa satmayı düşün.",
+ "notlar": "31.12 20:01: XLE satıldı, nakde dönüldü. Toplam değer ~9628 TL, nakit ~9628 TL. Yıl sonu nedeniyle pozisyon yok. SIFIRDAN TESTİ: bu piyasada yeni pozisyon almam. Bir sonraki işlem gününe kadar bekle.",
+ "plan": "4 Ocak'ta ABD açılışını bekle. Teyitli kurulum görmeden pozisyon alma. VIX 18'in üzerinde kaldıkça veya endeksler günlük düşüş trendindeyken alım yapma. BIST'e de bak, ancak net sinyal gerek.",
+ "sonraki_tura_mesaj": "Nakittesin. SIFIRDAN TESTİ uygula: piyasa açılmadan ve teyitli kurulum olmadan alma. VIX hala yüksekse bekle.",
  "izleme_listesi": [
   "XLE",
   "XLK",
@@ -14,13 +14,14 @@
   "PLTR",
   "ETH-USD"
  ],
- "son_yorum": "ABD borsaları yılın son işlem gününde satıcılı seyrediyor; VIX %7.6 yükseldi, 10 yıllık tahvil faizi %5.18. XLE ise enerji gücüyle gün içinde artıda kalmayı başardı. 15 dakikalık RSI 57, fiyat 20 ortalamanın hafif üzerinde; dolayısıyla mevcut stop veya hedef koşulları oluşmadı.",
+ "son_yorum": "ABD endeksleri yılın son işlem gününde düşüşte, VIX +%10.64 yükseldi; enerji dışındaki sektörler zayıf. Yıl sonu düşük likidite ve yükselen VIX nedeniyle yeni pozisyon almıyorum.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2026-12-31 20:00"
+  "SATILDI: XLE 2.66833 adet (%100), birim 3249.0828 TL, eline geçen 8652.29 TL, kâr/zarar -65.11 TL",
+  "Sonraki kontrol: 2027-01-04 17:30"
  ]
 }

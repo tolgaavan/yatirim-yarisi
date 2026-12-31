@@ -16,8 +16,8 @@
   "neden": "Çarşamba sonrası ilk işlem günü; Fed tutanakları sonrası hafta başında tetikleri kontrol edeceğim."
  },
  "deepseek/kisa": {
-  "sonraki": "2026-12-31T20:00:00+03:00",
-  "neden": "XLE hedef/stop koşullarını ve 15 dakikalık RSI ile 20 ortalamaya göre fiyatı kontrol etmek için."
+  "sonraki": "2027-01-04T17:30:00+03:00",
+  "neden": "ABD piyasası yılbaşı tatili sonrası açılışında piyasa koşullarını değerlendirmek için."
  },
  "chatgpt/uzun_riskli": {
   "sonraki": "2026-11-27T17:35:00+03:00",
