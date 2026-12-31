@@ -1,11 +1,10 @@
 {
- "notlar": "31.12 17:45: XLE alındı 8700 TL. Kural teyit etti: 15dk RSI 61>55, fiyat 20 ort +0.36%, hacim 2.5x. Önceki hatalardan ders: teyitsiz alma. Hedef +%1-1.5, stop 20 ort altı kapanış. Toplam komisyon 232.82 TL.",
- "plan": "Pozisyon hedefi 8,787-8,830 TL. 15dk kapanışta 20 ort altı veya RSI 45 altına inerse sat. 18:15 ve gerekirse 18:45 kontrol. Hacim zayıflar veya VIX hızla yükselirse çık.",
- "sonraki_tura_mesaj": "XLE alımı yapıldı; 15dk 20 ort altı kapanış veya RSI<45 olursa sat, hedef +%1.5.",
+ "notlar": "31.12 18:16: XLE tutuluyor. 15dk RSI 71, fiyat 20 ort +0.67%. Hedef 8787-8830 TL, stop 15dk 20 ort altı kapanış veya RSI<45. Enerji güçlü, petrol yükseliyor. Toplam komisyon 232.82 TL. Teyitsiz alma; tek varlıkta kal; hedefe yaklaşınca sat.",
+ "plan": "Hedef 8787-8830 TL. 15dk kapanış 20 ort altı veya RSI<45 olursa sat. 18:50 kontrol. Hacim zayıflar veya VIX hızla yükselirse çık.",
+ "sonraki_tura_mesaj": "XLE: hedef 8787-8830 TL, stop 20 ort altı kapanış/RSI<45. 18:50'da 15dk kapanış ve RSI'ye bak.",
  "izleme_listesi": [
   "XLK",
   "SMH",
-  "XLE",
   "V",
   "XLP",
   "KO",
@@ -14,14 +13,13 @@
   "PLTR",
   "ETH-USD"
  ],
- "son_yorum": "ABD endeksleri zayıf, VIX yükseliyor; ancak enerji güçlü kalmış. XLE 15dk RSI 61, fiyatı 20 ortalamasının %0.36 üzerinde, hacim 2.5 kat. Diğer adaylar (SMH, XLK, V) RSI düşük ve 20 ort altında. Bu yüzden tek varlıkta XLE tercih ediyorum.",
+ "son_yorum": "ABD endeksleri gün başında zayıf, VIX yükseliyor; ancak enerji sektörü petrol desteğiyle pozitif ayrışıyor, XLE 15dk RSI 71 ile güçlü seyrediyor.",
  "kurgu": {
   "metin": "Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "ALINDI: XLE 2.66833 adet, birim 3260.4656 TL, tutar 8700.00 TL + komisyon 17.40 TL",
-  "Sonraki kontrol: 2026-12-31 18:15 (istediğin: 2026-12-31 18:15; en az 30 dakika sonrası olmalı)"
+  "Sonraki kontrol: 2026-12-31 18:50"
  ]
 }
