@@ -280,16 +280,16 @@
 }
 },
 "KO": {
-"tarih": "2026-12-30",
+"tarih": "2026-12-31",
 "v": {
 "ad": "Coca-Cola Company (The)",
-"fk": 27.7,
+"fk": 27.5,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 10.89,
-"piyasa_degeri": 406787883008,
+"pddd": 10.8,
+"piyasa_degeri": 403733512192,
 "sektor": "Consumer Defensive",
-"temettu_%": 2.24,
+"temettu_%": 2.25,
 "tur": "EQUITY"
 }
 },
@@ -378,14 +378,14 @@
 }
 },
 "PLTR": {
-"tarih": "2026-12-30",
+"tarih": "2026-12-31",
 "v": {
 "ad": "Palantir Technologies Inc.",
-"fk": 137.6,
+"fk": 140.3,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 44.86,
-"piyasa_degeri": 503800889344,
+"pddd": 45.74,
+"piyasa_degeri": 513667989504,
 "sektor": "Technology",
 "temettu_%": 0.0,
 "tur": "EQUITY"
@@ -588,14 +588,14 @@
 }
 },
 "V": {
-"tarih": "2026-12-30",
+"tarih": "2026-12-31",
 "v": {
 "ad": "Visa Inc.",
-"fk": 35.9,
+"fk": 35.7,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 23.33,
-"piyasa_degeri": 833723891712,
+"pddd": 22.95,
+"piyasa_degeri": 819900121088,
 "sektor": "Financial Services",
 "temettu_%": 0.7,
 "tur": "EQUITY"
@@ -616,13 +616,13 @@
 }
 },
 "XLE": {
-"tarih": "2026-12-30",
+"tarih": "2026-12-31",
 "v": {
 "ad": "State Street Energy Select Sect",
-"fk": 13.8,
+"fk": 13.9,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": 1.2,
+"pddd": 1.21,
 "piyasa_degeri": 39193612288,
 "sektor": null,
 "temettu_%": 2.45,
@@ -644,13 +644,13 @@
 }
 },
 "XLK": {
-"tarih": "2026-12-30",
+"tarih": "2026-12-31",
 "v": {
 "ad": "State Street Technology Select ",
-"fk": 25.7,
+"fk": 25.2,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
-"pddd": null,
+"pddd": 1.1,
 "piyasa_degeri": 110050762752,
 "sektor": null,
 "temettu_%": 0.52,
@@ -672,10 +672,10 @@
 }
 },
 "XLRE": {
-"tarih": "2026-12-30",
+"tarih": "2026-12-31",
 "v": {
 "ad": "State Street Real Estate Select",
-"fk": 30.0,
+"fk": 30.7,
 "fk_tur": "son 12 ay",
 "para_birimi": "USD",
 "pddd": null,
