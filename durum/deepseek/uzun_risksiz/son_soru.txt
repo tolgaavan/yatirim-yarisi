@@ -74,81 +74,67 @@ Satışlar alışlardan önce yapılır. Türkçe yaz.
 
 -----
 
-ŞU AN: 25.12.2026 Cuma 17:31 (İstanbul saati). Portföyün başlangıcından bu yana 42 gün geçti.
+ŞU AN: 01.01.2027 Cuma 17:31 (İstanbul saati). Portföyün başlangıcından bu yana 49 gün geçti.
 
 === GEÇEN TURDAN KENDİNE MESAJ ===
-SGOV'da kal. USDTRY 51.42 RSI 90 aşırı; VIX 20.31, 10Y %4.98. ABD kısa faizlerinde ani değişim veya dolarda sert düşüş olmadıkça işlem yapma.
+SGOV'da kal. USDTRY 51.61, RSI 86; USDTRY sert düşmez veya ABD kısa faizlerinde belirgin değişiklik olmazsa işlem yapma.
 
 === BAŞLANGIÇ KURGUN ===
 Sermayeyi korumak önceliğim olduğu için 10 bin TL’nin tamamını düşük riskli, dolar cinsi ve kısa vadeli ABD Hazine bonosu taşıyan SGOV ETF’ine yatırdım. BIST hisseleri, altın, kripto ve uzun vadeli tahvillere göre çok daha düşük oynaklık sunar; TL nakit ise enflasyon karşısında faiz getirisi olmadan erir. Bu seçim, üç aylık vadede TL’nin olası değer kaybına karşı pasif bir korunma ve istikrarlı getiri hedefler.
 
-=== GEÇEN HAFTAKİ DEĞERLENDİRMEN (12.12 00:15 - 19.12 00:16) ===
-Portföy 10,171 TL -> 10,187 TL (+0.16%).
-Bu hafta SGOV pozisyonumu korudum ve işlem yapmadım; tek kararım 18 Aralık'ta alternatife geçmeye gerek olmadığını teyit etmekti. Dönem sonu değer 10.170,92 TL'den 10.186,86 TL'ye çıktı; getiri +15,94 TL (+%0,16) oldu. Bu oran doların +%0,41'lik artışının altında kaldı; BIST 100 +%2,15 ve S&P 500 +%3,79 yükselirken savunmacı duruşum fırsat maliyeti yarattı. Doğrum, riskli varlıklardaki yükselişi kovalamayıp sermayeyi korumak ve komisyon ödememekti; yanlışım ise dolar cinsi varlıkta kalırken kur artışının tamamını yakalayamamış olmam. Gelecek hafta Fed sonrası beklentilerin fiyatlanması, USD/TRY seyri ve kısa vadeli Hazine getirisine bakacağım; sermaye koruma önceliğim sürdüğü için SGOV'da kalmayı, ancak getirinin doların altında kalma riskini yakından izleyeceğim.
+=== GEÇEN HAFTAKİ DEĞERLENDİRMEN (19.12 00:16 - 26.12 00:16) ===
+Portföy 10,187 TL -> 10,234 TL (+0.46%).
+Bu hafta SGOV pozisyonunu korudum, işlem yapmadım; tek kararım düşük riskli dolar pozisyonunda kalmanın doğru olduğunu teyit etmekti. Dönem sonu değer 10.186,86 TL'den 10.233,66 TL'ye çıktı; getiri +46,80 TL (+%0,46) oldu. Dolar +%0,39'un hafif üzerinde getiri sağladım; BIST 100 +%0,70, S&P 500 +%2,17 ve Bitcoin +%9,03 yükselirken altın -%0,32 geriledi. Doğrum, sermaye koruma önceliğiyle düşük oynaklıkta kalıp komisyon ödememek ve TL'ye karşı dolar cinsi varlıkta durarak kur artışını yakalamaktı. Yanlışım, risk iştahındaki yükselişe rağmen getirimi artıracak alternatiflere kapalı kalmak oldu; yine de risksiz profilde doların üzerinde kalmak kabul edilebilir. Gelecek hafta USD/TRY seyri, kısa vadeli Hazine getirisi ve Fed sonrası fiyatlamalara bakacağım; sermaye koruma önceliğim sürdüğü için SGOV'da kalmayı, ancak doların üzerinde kalma durumunu yakından izleyeceğim.
 
 === NOTLARIN ===
-Strateji: düşük risk, %100 SGOV. Portföy 10,188.17 TL (+%1.88), komisyon 19.96 TL. USDTRY 51.42 RSI 90; VIX 20.31; 10Y %4.983; SGOV getiri %3.62, yıllık oynaklık %1. BIL getirisi benzer, komisyonla geçiş anlamsız. Sıfırdan test: yine SGOV alırdım.
+Strateji: düşük risk, %100 SGOV (ABD kısa vadeli Hazine). Portföy 10,233.68 TL (+%2.34), komisyon 19.96 TL. USDTRY 51.61 RSI 86, 6 ay zirvesinde. SGOV kapalı, işlem yapılamadı. Sıfırdan test: yine SGOV alırdım; TL'de enflasyon riski yüksek, BIST/altın/kripto düşük riskli portföyle uyumsuz.
 
 === PLANIN ===
-Haftalık USDTRY, VIX, 10Y ve SGOV fiyatını izle. USDTRY'de sert düşüş veya ABD kısa vadeli faizlerinde belirgin değişiklik olmadıkça SGOV'da kal. Portföy başlangıçtan %2'den fazla düşerse yeniden değerlendir.
+USDTRY, ABD kısa vadeli faizleri ve SGOV getirisini izle. USDTRY'de 50 altına sert düşüş veya ABD kısa faizlerinde belirgin değişiklik olmadıkça SGOV'da kal.
 
 === GEÇEN TURUN SONUÇLARI ===
-Sonraki kontrol: 2026-12-25 17:30 (istediğin: 2026-12-24 17:30; bu portföy yalnızca her cuma kontrol edilir; ilk uygun güne alındı)
+Sonraki kontrol: 2027-01-01 17:30
 
 === PORTFÖY ===
-Toplam değer: 10,233.68 TL (başlangıç 10,000 TL, +2.34%)
+Toplam değer: 10,288.29 TL (başlangıç 10,000 TL, +2.88%)
 Nakit: 0.00 TL | Ödenen toplam komisyon: 19.96 TL
-- SGOV: 1.97567 adet, değer 10,233.68 TL, maliyet 10,000.00 TL, kâr/zarar +233.68 TL (+2.34%) | piyasası kapalı, bu turda işlem yapılamaz
+- SGOV: 1.97567 adet, değer 10,288.29 TL, maliyet 10,000.00 TL, kâr/zarar +288.29 TL (+2.88%) | piyasası kapalı, bu turda işlem yapılamaz
 
 === PORTFÖY DEĞERİ GEÇMİŞİ ===
-12.11 23:38=9,980, 20.11 23:31=10,054, 27.11 17:31=10,104, 04.12 17:31=10,121, 11.12 17:31=10,171, 18.12 17:31=10,188
+12.11 23:38=9,980, 20.11 23:31=10,054, 27.11 17:31=10,104, 04.12 17:31=10,121, 11.12 17:31=10,171, 18.12 17:31=10,188, 25.12 17:31=10,234
 
 === SON İŞLEMLERİN ===
 12.11 23:38 ALINDI: SGOV 1.97567 adet, birim 5051.4619 TL, tutar 9980.04 TL + komisyon 19.96 TL
 
-=== ENDEKSLER (açık piyasalar) ===
-XU100.IS: 11074.5195 TRY | gün -0.18% hafta +0.59% ay +3.08% 3ay -12.06%
-XU030.IS: 14012.7100 TRY | gün -0.41% hafta +0.68% ay +4.16% 3ay -10.46%
-
-=== DÖVIZ (açık piyasalar) ===
-USDTRY=X: 51.6113 TRY | gün -0.01% hafta +0.40% ay +1.85% 3ay +5.34%
-
 === KRIPTO (açık piyasalar) ===
-BTC-USD: 49664.8594 USD (= 2563268.0273 TL) | gün +0.97% hafta +7.02% ay +9.49% 3ay -38.74%
-ETH-USD: 1586.1000 USD (= 81860.6839 TL) | gün +1.67% hafta +2.98% ay +12.30% 3ay -33.47%
-SOL-USD: 61.6200 USD (= 3180.2883 TL) | gün +0.59% hafta +3.66% ay +7.01% 3ay -40.05%
-BNB-USD: 469.4700 USD (= 24229.9577 TL) | gün +1.32% hafta +4.13% ay +9.47% 3ay -36.46%
-XRP-USD: 0.8221 USD (= 42.4297 TL) | gün +1.22% hafta +5.73% ay +11.97% 3ay -36.47%
+BTC-USD: 49133.9688 USD (= 2546927.6376 TL) | gün -0.38% hafta -0.21% ay +4.70% 3ay -36.35%
+ETH-USD: 1613.6899 USD (= 83647.8635 TL) | gün +1.01% hafta +2.29% ay +11.39% 3ay -27.99%
+SOL-USD: 60.6000 USD (= 3141.2852 TL) | gün +1.40% hafta +1.43% ay +5.81% 3ay -37.02%
+BNB-USD: 462.5600 USD (= 23977.4411 TL) | gün -0.10% hafta -0.33% ay +3.85% 3ay -34.24%
+XRP-USD: 0.7456 USD (= 38.6492 TL) | gün +0.88% hafta -5.53% ay -3.76% 3ay -40.56%
 
-=== ANALİZ: PORTFÖYÜN VE İZLEME LİSTEN ===
-USDTRY=X
-  teknik: RSI14 86 | 20 günlük ortalamaya göre +1.00% | 50 günlük ortalamaya göre +2.20% | 6 ay zirvesine -0.00%, dibine +11.00% | yıllık oynaklık %2
-
-Şu an piyasası kapalı veya verisi olmadığı için gösterilmeyenler: SGOV, BIL, GLD, TLT
+Şu an piyasası kapalı veya verisi olmadığı için gösterilmeyenler: SGOV, USDTRY=X
 
 === FIRSAT TABLOSU: günün öne çıkanları (açık piyasalar) ===
-Borsa İstanbul büyük hisseler:
-  günün en iyileri: ISCTR.IS gün +3.62% hafta +21.28% ay +13.89% RSI 72; ALARK.IS gün +1.05% hafta -1.12% ay +3.41% RSI 53; SISE.IS gün +0.97% hafta +1.36% ay -0.26% RSI 49; PETKM.IS gün +0.81% hafta +0.47% ay -3.50% RSI 46
-  günün en kötüleri: KRDMD.IS gün -3.59% hafta -7.93% ay -8.61% RSI 31; ASTOR.IS gün -1.85% hafta -21.47% ay -12.99% RSI 35; TOASO.IS gün -1.81% hafta -0.87% ay +16.63% RSI 63; EREGL.IS gün -1.45% hafta +3.25% ay +5.34% RSI 52
 Kripto:
-  günün en iyileri: DOT-USD gün +2.51% hafta -1.51% ay +13.19% RSI 46; ETH-USD gün +1.67% hafta +2.98% ay +12.30% RSI 53; BNB-USD gün +1.32% hafta +4.13% ay +9.47% RSI 47; XRP-USD gün +1.22% hafta +5.73% ay +11.97% RSI 50
-  günün en kötüleri: LTC-USD gün -0.66% hafta -2.29% ay +25.95% RSI 53; LINK-USD gün -0.41% hafta +0.62% ay +4.96% RSI 49; AVAX-USD gün -0.27% hafta -0.25% ay +9.89% RSI 47; ADA-USD gün -0.18% hafta -1.14% ay +8.25% RSI 47
+  günün en iyileri: DOT-USD gün +3.80% hafta +2.10% ay -0.39% RSI 44; ADA-USD gün +3.76% hafta +4.56% ay +3.36% RSI 49; AVAX-USD gün +2.68% hafta -0.83% ay -0.47% RSI 44; LINK-USD gün +1.75% hafta -2.19% ay +4.15% RSI 45
+  günün en kötüleri: BTC-USD gün -0.38% hafta -0.21% ay +4.70% RSI 48; BNB-USD gün -0.10% hafta -0.33% ay +3.85% RSI 46; LTC-USD gün -0.09% hafta -4.50% ay +3.33% RSI 45; DOGE-USD gün +0.76% hafta -3.20% ay -1.75% RSI 41
 
 === HABER BAŞLIKLARI ===
 ABD ve dünya piyasaları:
-  [25.12 17:20] AstraZeneca’s (AZN) Broad Base and R&D Pipeline Anchor Growth Outlook (Insider Monkey)
-  [25.12 16:07] Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027 (CCN)
-  [25.12 16:00] Investors Heavily Search GE Aerospace (GE): Here is What You Need to Know (Zacks)
-  [25.12 16:00] Berkshire Hathaway Inc. (BRK.B) is Attracting Investor Attention: Here is What You Should Know (Zacks)
+  [01.01 17:03] Warren Buffett’s Simple Investing Bet Returned 125.8%. 1 of Wall Street’s Handpicked Funds Managed Just 2.8% (24/7 Wall St.)
+  [01.01 16:40] The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next. (Motley Fool)
+  [01.01 16:33] Warren Buffett Had Access to the Best Money Managers on Earth. His Investing Instructions for His Wife Were Almost Ridiculously Simple (24/7 Wall St.)
+  [01.01 16:31] $100,000 In Micron Became $811,000. Hold A Third Year? (Trefis)
 Borsa İstanbul:
-  [25.12 14:51] Borsa İstanbul haftanın son işlem gününe yükselişle başladı (EKOTÜRK)
-  [25.12 13:58] BIST 100 kaç puan? 25 Aralık 2026 borsa endeksi (Manşet Haber)
-  [25.12 13:34] BIST 100'den büyük düşüş (Bloomberght)
-  [25.12 13:34] Borsa günün ilk yarısında düştü (Ekonomim)
+  [01.01 14:39] Borsa İstanbul'da 2026'nın kazandıran ve kaybettiren hisseleri (Howl.Link)
+  [01.01 14:27] Borsada aralık ayının en çok kazandıran ve kaybettiren hisseleri (Howl.Link)
+  [01.01 13:22] Borsa İstanbul'da yılın son haftasına milyarlık sözleşmeler damga vurdu (EKOTÜRK)
+  [01.01 12:29] Borsa İstanbul'da geçen yılın öne çıkan hisseleri! (Borsa Gundem)
 Türkiye ekonomisi:
-  [25.12 16:31] Altın, gümüş, petrol.... İşte 2026'da piyasalara damga vuran olaylar (Sabah)
-  [25.12 12:23] Dolar ve Euro güne nasıl başladı? 25 Aralık 2026 güncel kurları (Amed TV)
-  [25.12 12:13] Uzmanından ECB değerlendirmesi: İki faiz artışı gelebilir (Ekonomim)
-  [25.12 11:10] 2027 Merkez Bankası faiz kararı takvimi (YatırımX)
+  [01.01 15:23] 2027'de yatırımcı ne yapmalı? Uzmanından kritik uyarı (Ekonomi Dünya)
+  [01.01 15:04] Yeni yılın ilk ayında piyasaları hangi gelişmeler bekliyor? (EKOTÜRK)
+  [01.01 14:20] MUFG’den 2027 altın fiyatları için yükseliş uyarısı (Ekonomi Dünya)
+  [01.01 13:54] Küresel ve Yerel Piyasalarda Ocak Ayı Yol Haritası (Ekonomi Dünya)
 
 Kararını JSON olarak ver.

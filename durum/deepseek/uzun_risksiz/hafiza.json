@@ -1,17 +1,17 @@
 {
- "notlar": "Strateji: düşük risk, %100 SGOV (ABD kısa vadeli Hazine). Portföy 10,233.68 TL (+%2.34), komisyon 19.96 TL. USDTRY 51.61 RSI 86, 6 ay zirvesinde. SGOV kapalı, işlem yapılamadı. Sıfırdan test: yine SGOV alırdım; TL'de enflasyon riski yüksek, BIST/altın/kripto düşük riskli portföyle uyumsuz.",
+ "notlar": "Strateji: düşük risk, %100 SGOV. Güncel değer 10,288.29 TL (+%2.88), 1.97567 adet, toplam komisyon 19.96 TL. USDTRY 51.61 RSI 86, 6 ay zirvesinde. SGOV kapalı (Yeni Yıl tatili). Sıfırdan test: yine SGOV alırdım; TL'de enflasyon riski yüksek, BIST/altın/kripto düşük riskli portföyle uyumsuz.",
  "plan": "USDTRY, ABD kısa vadeli faizleri ve SGOV getirisini izle. USDTRY'de 50 altına sert düşüş veya ABD kısa faizlerinde belirgin değişiklik olmadıkça SGOV'da kal.",
  "sonraki_tura_mesaj": "SGOV'da kal. USDTRY 51.61, RSI 86; USDTRY sert düşmez veya ABD kısa faizlerinde belirgin değişiklik olmazsa işlem yapma.",
  "izleme_listesi": [
   "USDTRY=X"
  ],
- "son_yorum": "USDTRY 51.61 ile 6 ay zirvesinde ve RSI 86 aşırı alımda; BIST günü yatay negatif, kripto ise yükselişte. SGOV piyasası kapalı olduğu için bu turda işlem yapılamıyor. Sermaye koruma önceliğim sürdüğü için mevcut düşük riskli dolar cinsi pozisyonu korumak en uygunu.",
+ "son_yorum": "Yeni yıl tatili nedeniyle ABD ve TL piyasaları kapalı; SGOV ve USDTRY işlem görmüyor. Portföy dolar cinsi kısa Hazine pozisyonunda olup sermaye koruma önceliğine uygun. Kripto piyasası açık olsa da düşük risk profiliyle bağdaşmadığı için işlem yapmıyorum.",
  "kurgu": {
   "metin": "Sermayeyi korumak önceliğim olduğu için 10 bin TL’nin tamamını düşük riskli, dolar cinsi ve kısa vadeli ABD Hazine bonosu taşıyan SGOV ETF’ine yatırdım. BIST hisseleri, altın, kripto ve uzun vadeli tahvillere göre çok daha düşük oynaklık sunar; TL nakit ise enflasyon karşısında faiz getirisi olmadan erir. Bu seçim, üç aylık vadede TL’nin olası değer kaybına karşı pasif bir korunma ve istikrarlı getiri hedefler.",
   "zaman": "2026-11-12T20:38:12+00:00",
   "neden": ""
  },
  "son_tur_sonuclari": [
-  "Sonraki kontrol: 2027-01-01 17:30"
+  "Sonraki kontrol: 2027-01-08 17:30"
  ]
 }

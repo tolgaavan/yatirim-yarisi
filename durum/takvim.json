@@ -4,8 +4,8 @@
   "neden": "Yılbaşı nedeniyle 01.01'de BIST/ABD kapalı olacağından ilk tam işlem Cuma'sı."
  },
  "deepseek/uzun_risksiz": {
-  "sonraki": "2027-01-01T17:30:00+03:00",
-  "neden": "Haftalık kontrol; yeni yıl tatili nedeniyle ilk uygun güne alınabilir."
+  "sonraki": "2027-01-08T17:30:00+03:00",
+  "neden": "Haftalık kontrol; ABD ve TL piyasaları açıkken kur ve kısa faiz gelişmelerini değerlendirmek."
  },
  "deepseek/orta_riskli": {
   "sonraki": "2027-01-04T17:45:00+03:00",
