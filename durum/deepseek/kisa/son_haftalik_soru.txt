@@ -22,35 +22,40 @@ Cevabını SADECE şu biçimde, geçerli tek bir JSON nesnesi olarak ver:
 -----
 
 PORTFÖY: Kısa vade · al-sat
-DÖNEM: 19.12 00:16 - 26.12 00:16 (İstanbul saati)
+DÖNEM: 26.12 00:16 - 02.01 00:15 (İstanbul saati)
 
 === GERÇEK SONUÇ (program hesapladı) ===
-Dönem başı değer: 9,815.24 TL
-Dönem sonu değer: 9,799.29 TL
-Değişim: -15.95 TL (-0.16%)
-Başlangıçtan bu yana: -2.01%
-Aynı dönemde kıyaslar (al ve bekle): BIST 100 +0.70%, S&P 500 +2.17%, Altın -0.32%, Bitcoin +9.03%, Dolar +0.39%
+Dönem başı değer: 9,799.29 TL
+Dönem sonu değer: 9,628.27 TL
+Değişim: -171.02 TL (-1.75%)
+Başlangıçtan bu yana: -3.72%
+Aynı dönemde kıyaslar (al ve bekle): BIST 100 +6.23%, S&P 500 -1.81%, Altın -0.89%, Bitcoin -1.72%, Dolar +0.44%
 Şu anki varlıklar: yok (tamamı nakit)
 
 === BAŞLANGIÇ KURGUN ===
 Kısa vadeli al-sat için 10 bin TL ile başlıyorum; ABD'de risk iştahı zayıf, tahvil faizleri yükseliyor ve Nvidia belirsizliği var. Sermayeyi korumak için acele etmiyor, yüksek olasılıklı kurulum görünce en fazla iki varlığa yoğunlaşacağım. Komisyonu dikkate alarak sık işlem yapmayacağım.
 
 === GEÇEN HAFTAKİ DEĞERLENDİRMEN ===
-Bu hafta disiplinli sinyal bekledim; çoğu turda nakitte kalıp komisyonu korudum. 16 Aralık akşamı JPM'de 15dk RSI>50, fiyat 20 ort. üzerinde ve hacim 5.7 katı ile alım sinyali oluşunca 9,701.30 TL'lik JPM aldım; ertesi gün hedef 292.5 aşılınca ve RSI 74 olunca satıp +95.11 TL kâr realize ettim. 18 Aralık'ta SPY'da üç koşul oluşunca hafta sonu riskini sınırlamak için yalnızca 3,500 TL'lik küçük pozisyon açtım. Dönemi 9,815.24 TL ile +94.54 TL (+%0.97) kapattım; başlangıçtan bu yana -%1.85. Aynı dönemde S&P 500 +%3.79, BIST 100 +%2.15, dolar +%0.41, altın -%1.56, Bitcoin -%2.16. Doğrum, sinyalsiz dönemde nakitte kalıp JPM'de planlı kâr almak; yanlışım, SPY'da hafta sonu riskini taşımak ve güçlü S&P yükselişine rağmen çoğunlukla nakitte kalarak endeksin gerisinde kalmak. Gelecek hafta SPY için stop ve hedef disiplinini netleştirip, sinyalsiz işlem açmayacağım.
+Bu hafta tatil haftası nedeniyle hacimler düşüktü; çoğunlukla nakitte kaldım ancak SPY'daki -8.20 TL ve XLK'daki -8.31 TL'lik iki küçük zararla portföy dönemi -15.95 TL (-%0.16) kapattı, başlangıçtan bu yana -%2.01. Aynı dönemde S&P 500 +%2.17, BIST 100 +%0.70, dolar +%0.39, altın -%0.32, Bitcoin +%9.03 yaptı; özellikle Bitcoin'deki güçlü yükselişi nakitte kalarak kaçırdım. Doğrum, sermayeyi nakitte tutup büyük risk almamaktı; yanlışım, SPY pozisyonunu hafta sonuna taşıyıp stopla -8.20 TL zararla çıkmak ve tatil öncesi düşük hacme rağmen XLK'ya girip -8.31 TL zarar yazmaktı. Gelecek hafta hacim normale dönene kadar işlem sıklığını azaltacak, yalnızca teyitli kurulumda ve en fazla tek varlıkta pozisyon alacağım.
 
-=== BU DÖNEMDEKİ TURLARIN (10 tur) ===
-21.12 18:01 — SPY kısa pozisyonumu satış tetiklemediği için koruyorum; 15dk RSI 73 ve fiyat 20-ort üzerinde, hedefe kadar bekliyorum.
-21.12 20:01 — SPY satış sinyali yok, hedefe henüz ulaşmadı; pozisyonu koruyarak 21:30'da yeniden değerlendireceğim.
-21.12 21:31 — SPY hedef/stop aralığında ve 15dk RSI 59 olduğu için pozisyonu koruyorum, 23:00'da yeniden değerlendireceğim.
-21.12 23:01 — SPY hâlâ 37400-37890 aralığında ve 15dk RSI 58 olduğundan satış sinyali yok; düşük hacimli tatil haftasında işlem yapmayıp yarın ABD açılışında kontrol edeceğim.
-22.12 18:01 — SPY'da stop koşulu gerçekleştiği için %100 satıp nakde döndüm; teknoloji satışı sürerken yeni pozisyon açmıyorum.
-    SATILDI: SPY 0.0937729 adet (%100), birim 37386.1523 TL, eline geçen 3498.80 TL, kâr/zarar -8.20 TL | neden: 15dk RSI 35 ve fiyat 37.400 stop altına sarktı; S&P 500 momentumu bozulduğu için SPY'ı satıyorum, SMH/XLK daha da zayıf olduğundan onları almıyorum.
-22.12 22:01 — SPY'daki toparlanma sinyali zayıf kaldığı ve yarın ABD PCE enflasyon verisi riski olduğu için nakitte kalıp komisyonu korudum.
-23.12 17:31 — ABD açılışında çip satışı ve zayıf hacim nedeniyle planlanan dönüş sinyali oluşmadı; nakitte kalıp komisyonu korudum.
-23.12 21:31 — Noel öncesi düşük hacim nedeniyle sinyal kriterleri oluşmadığı için nakitte kaldım.
-24.12 18:01 — Noel öncesi yarım gün seansında XLK'da üç koşul oluştu, 2.000 TL'lik küçük pozisyon açıyorum.
-    ALINDI: XLK 0.230652 adet, birim 8671.0816 TL, tutar 2000.00 TL + komisyon 4.00 TL | neden: XLK 15dk RSI 78, fiyat 20 ort +%1.1 ve hacim 1.8x ile en net sinyali verdi; DIS'e göre günlük RSI aşırı alımda değil.
-24.12 19:01 — XLK hacim zayıf ve Noel tatili riski nedeniyle satılıp nakde geçildi.
-    SATILDI: XLK 0.230652 adet (%100), birim 8669.7193 TL, eline geçen 1995.69 TL, kâr/zarar -8.31 TL | neden: XLK zayıf hacim ve aşırı alımda, Noel tatili gap riski nedeniyle satıyorum; SPY'ye geçmiyorum çünkü o da düşük hacimle RSI 80 aşırı alımda.
+=== BU DÖNEMDEKİ TURLARIN (12 tur) ===
+28.12 17:31 — Nakitte kaldım; ABD'de hacim zayıf, VIX yükselirken alım kriterlerimi sağlayan kurulum yok.
+28.12 18:31 — Nakitte kaldım çünkü ABD piyasası düşüyor, VIX yükseliyor ve kriterlerime uyan kurulum yok.
+28.12 21:31 — SPY, 15dk RSI 59, fiyat 20 ort üzeri ve hacim normalin 3 katı ile kriterlerime uyduğu için kısa vadeli alım yaptım.
+    ALINDI: SPY 0.236103 adet, birim 38118.9510 TL, tutar 9000.00 TL + komisyon 18.00 TL | neden: 15dk RSI 59, fiyat 20 ort üzeri ve hacim normalin 3 katı olan SPY, aynı kriterleri hacimsiz oldukları için sağlayamayan KO/V/XLP gibi savunmacılardan daha iyi bir kısa vade kurulumu sunuyor.
+29.12 20:01 — SPY stop kuralı gereği satıldı (15dk RSI 40, fiyat 20 ort altı); piyasa zayıf ve hacim düşük olduğundan yeni alım yapılmadı.
+    SATILDI: SPY 0.236103 adet (%100), birim 38044.0592 TL, eline geçen 8964.35 TL, kâr/zarar -53.65 TL | neden: 15dk RSI 50 altı ve fiyat 20 ortalamanın altında olduğu için stop kuralı işledi; nakitte kalmak, zayıf hacimli piyasada XLE gibi alternatiflerden daha güvenli.
+30.12 17:31 — ABD açılışında XLK'da teyit oluştuğu için tek varlık olarak 8.700 TL'lik alım yaptım.
+    ALINDI: XLK 1.00682 adet, birim 8641.1043 TL, tutar 8700.00 TL + komisyon 17.40 TL | neden: 15dk RSI>55, fiyat 20 ortalamanın üzerinde, hacim normalin 1.9 katı ile güçlü momentum teyidi oluştu; SMH yerine XLK'yı seçiyorum çünkü hacim daha yüksek ve 20 günlük ortalamaya göre daha güçlü momentum sergiliyor.
+30.12 18:31 — FED tutanakları öncesi olay riskini azaltmak için XLK'yı küçük zararla satıp nakite geçtim.
+    SATILDI: XLK 1.00682 adet (%100), birim 8623.7264 TL, eline geçen 8665.14 TL, kâr/zarar -52.26 TL | neden: FED tutanakları öncesi olay riskini azaltmak için XLK'dan çıkıyorum; nakit bu belirsizlikte SMH gibi yarı iletken fonlarından daha iyi bir pozisyondur.
+30.12 21:31 — Alım şartları (15dk RSI>55, fiyat 20 ort üstü, hacim normalin üstü) sağlanmadığı için nakitte kalmaya devam ettim.
+30.12 22:16 — FOMC tutanakları sonrası ABD borsaları düşüyor, izlemedeki varlıklarda 15dk RSI>55 ve fiyat 20 ort üstü şartı sağlanmadığı için nakitte kalmaya devam ediyorum.
+31.12 17:45 — Teyitli XLE alımı yapıyorum: 15dk RSI>55, 20 ort üstü ve hacim normal üstü.
+    ALINDI: XLE 2.66833 adet, birim 3260.4656 TL, tutar 8700.00 TL + komisyon 17.40 TL | neden: 15dk RSI>55, fiyatı 20 ort üstü ve hacim normal üstü; V RSI 17, SMH/XLK 20 ort altı olduğundan en güçlü aday XLE.
+31.12 18:16 — XLE hedefe ulaşmadı ve stop tetiklenmedi; komisyonla zarar yazmamak için pozisyonu koruyup 18:50'de tekrar bakacağım.
+31.12 18:46 — XLE hedef ve stop koşulları tetiklenmediği için pozisyonu koruyorum.
+31.12 20:01 — XLE'yi piyasa düşüşü ve VIX yükselişi nedeniyle satarak nakde döndüm; yıl sonu riskini taşımıyorum.
+    SATILDI: XLE 2.66833 adet (%100), birim 3249.0828 TL, eline geçen 8652.29 TL, kâr/zarar -65.11 TL | neden: VIX hızla yükselirken genel piyasa düşüşünde XLE'yi taşıma riski büyük; nakitte kalmak XLE tutmaktan daha iyi.
 
 Haftalık değerlendirmeni JSON olarak ver.

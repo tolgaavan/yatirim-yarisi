@@ -14,7 +14,7 @@
 }
 },
 "AKBNK.IS": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "AKBANK",
 "fk": 5.0,
@@ -23,7 +23,7 @@
 "pddd": 0.96,
 "piyasa_degeri": 317459988480,
 "sektor": "Financial Services",
-"temettu_%": 3.65,
+"temettu_%": 3.61,
 "tur": "EQUITY"
 }
 },
@@ -70,10 +70,10 @@
 }
 },
 "ASELS.IS": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "ASELSAN",
-"fk": 40.8,
+"fk": 41.4,
 "fk_tur": "son 12 ay",
 "para_birimi": "TRY",
 "pddd": 5.54,
@@ -112,7 +112,7 @@
 }
 },
 "BIL": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "State Street SPDR Bloomberg 1-3",
 "fk": null,
@@ -126,7 +126,7 @@
 }
 },
 "BIMAS.IS": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "BIM MAGAZALAR",
 "fk": 14.9,
@@ -135,7 +135,7 @@
 "pddd": 2.23,
 "piyasa_degeri": 493427752960,
 "sektor": "Consumer Defensive",
-"temettu_%": 2.32,
+"temettu_%": 2.28,
 "tur": "EQUITY"
 }
 },
@@ -182,7 +182,7 @@
 }
 },
 "GARAN.IS": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "GARANTI BANKASI",
 "fk": 4.9,
@@ -191,12 +191,12 @@
 "pddd": 1.15,
 "piyasa_degeri": 596400013312,
 "sektor": "Financial Services",
-"temettu_%": 3.7,
+"temettu_%": 3.71,
 "tur": "EQUITY"
 }
 },
 "GLD": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "SPDR Gold Shares",
 "fk": null,
@@ -210,7 +210,7 @@
 }
 },
 "GOOGL": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "Alphabet Inc.",
 "fk": 14.7,
@@ -308,7 +308,7 @@
 }
 },
 "MSFT": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "Microsoft Corporation",
 "fk": 23.9,
@@ -317,7 +317,7 @@
 "pddd": 7.22,
 "piyasa_degeri": 3396072898560,
 "sektor": "Technology",
-"temettu_%": 0.85,
+"temettu_%": 0.86,
 "tur": "EQUITY"
 }
 },
@@ -336,7 +336,7 @@
 }
 },
 "NVDA": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "NVIDIA Corporation",
 "fk": 14.5,
@@ -345,7 +345,7 @@
 "pddd": 12.17,
 "piyasa_degeri": 3236400201728,
 "sektor": "Technology",
-"temettu_%": 0.73,
+"temettu_%": 0.74,
 "tur": "EQUITY"
 }
 },
@@ -364,7 +364,7 @@
 }
 },
 "PGSUS.IS": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "PEGASUS",
 "fk": 501.2,
@@ -392,7 +392,7 @@
 }
 },
 "QQQ": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "Invesco QQQ Trust, Series 1",
 "fk": 24.9,
@@ -420,7 +420,7 @@
 }
 },
 "SGOV": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "iShares 0-3 Month Treasury Bond",
 "fk": null,
@@ -448,7 +448,7 @@
 }
 },
 "SHY": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "iShares 1-3 Year Treasury Bond ",
 "fk": null,
@@ -462,7 +462,7 @@
 }
 },
 "SMH": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "VanEck Semiconductor ETF",
 "fk": 23.3,
@@ -476,7 +476,7 @@
 }
 },
 "SPY": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "State Street SPDR S&P 500 ETF T",
 "fk": 21.9,
@@ -490,7 +490,7 @@
 }
 },
 "TAVHL.IS": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "TAV HAVALIMANLARI",
 "fk": 13.5,
@@ -499,7 +499,7 @@
 "pddd": 1.09,
 "piyasa_degeri": 104806637568,
 "sektor": "Industrials",
-"temettu_%": 1.28,
+"temettu_%": 1.25,
 "tur": "EQUITY"
 }
 },
@@ -518,7 +518,7 @@
 }
 },
 "THYAO.IS": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "TURK HAVA YOLLARI",
 "fk": 4.8,
@@ -532,7 +532,7 @@
 }
 },
 "TLT": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "iShares 20+ Year Treasury Bond ",
 "fk": -3889.5,
@@ -546,7 +546,7 @@
 }
 },
 "TOASO.IS": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "TOFAS OTO. FAB.",
 "fk": 9.4,
@@ -555,7 +555,7 @@
 "pddd": 2.11,
 "piyasa_degeri": 153374998528,
 "sektor": "Consumer Cyclical",
-"temettu_%": 6.61,
+"temettu_%": 6.52,
 "tur": "EQUITY"
 }
 },
@@ -574,7 +574,7 @@
 }
 },
 "TUPRS.IS": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "TUPRAS",
 "fk": 5.6,
@@ -583,7 +583,7 @@
 "pddd": 1.38,
 "piyasa_degeri": 721584979968,
 "sektor": "Energy",
-"temettu_%": 3.77,
+"temettu_%": 3.6,
 "tur": "EQUITY"
 }
 },
@@ -658,7 +658,7 @@
 }
 },
 "XLP": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "State Street Consumer Staples S",
 "fk": 25.2,
@@ -686,7 +686,7 @@
 }
 },
 "XLU": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "State Street Utilities Select S",
 "fk": 17.7,
@@ -700,7 +700,7 @@
 }
 },
 "XLV": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "State Street Health Care Select",
 "fk": 30.7,
@@ -728,7 +728,7 @@
 }
 },
 "XU030.IS": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "BIST 30",
 "fk": null,
@@ -742,7 +742,7 @@
 }
 },
 "XU100.IS": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "BIST 100",
 "fk": null,
@@ -756,7 +756,7 @@
 }
 },
 "YKBNK.IS": {
-"tarih": "2027-01-01",
+"tarih": "2027-01-02",
 "v": {
 "ad": "YAPI VE KREDI BANK.",
 "fk": 577.3,

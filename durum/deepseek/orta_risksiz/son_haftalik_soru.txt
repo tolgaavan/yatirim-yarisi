@@ -22,24 +22,24 @@ Cevabını SADECE şu biçimde, geçerli tek bir JSON nesnesi olarak ver:
 -----
 
 PORTFÖY: Orta vade · risksiz
-DÖNEM: 19.12 00:16 - 26.12 00:16 (İstanbul saati)
+DÖNEM: 26.12 00:16 - 02.01 00:15 (İstanbul saati)
 
 === GERÇEK SONUÇ (program hesapladı) ===
-Dönem başı değer: 10,216.49 TL
-Dönem sonu değer: 10,227.96 TL
-Değişim: +11.47 TL (+0.11%)
-Başlangıçtan bu yana: +2.28%
-Aynı dönemde kıyaslar (al ve bekle): BIST 100 +0.70%, S&P 500 +2.17%, Altın -0.32%, Bitcoin +9.03%, Dolar +0.39%
+Dönem başı değer: 10,227.96 TL
+Dönem sonu değer: 10,281.97 TL
+Değişim: +54.01 TL (+0.53%)
+Başlangıçtan bu yana: +2.82%
+Aynı dönemde kıyaslar (al ve bekle): BIST 100 +6.23%, S&P 500 -1.81%, Altın -0.89%, Bitcoin -1.72%, Dolar +0.44%
 Şu anki varlıklar: BIL
 
 === BAŞLANGIÇ KURGUN ===
 TL nakitin faiz getirmediği ve enflasyon karşısında eridiği bir ortamda, düşük riskli portföy için sermayenin büyük kısmını ABD kısa vadeli Hazine ETF'i BIL'de tutarak dolar cinsi nakit getirisi ve kur koruması hedefliyorum. Oynak varlıklardan (hisse, kripto, emtia) kaçınıyorum; komisyon maliyetlerini ve oynaklığı minimize eden tek bir likit enstrüman seçiyorum.
 
 === GEÇEN HAFTAKİ DEĞERLENDİRMEN ===
-Bu hafta üç turda da işlem yapmayıp BIL pozisyonunu korudum; portföy 10,168.08 TL'den 10,216.49 TL'ye çıkarak +48.41 TL (+0.48%) getirdi. Aynı dönemde dolar +0.41% ile bana yakın ama altında kalırken, BIST 100 +2.15% ve S&P 500 +3.79% benden iyi getirdi; altın -1.56%, Bitcoin -2.16% değer kaybetti. Başlangıçtan bu yana +2.16%'deyim, enflasyon karşısında hâlâ yetersiz. Yanlışım, riskli varlıklardaki toparlanmayı değerlendirememek oldu; ancak strateji gereği düşük riskli duruşla sermayeyi korudum ve komisyon ödemedim. Gelecek hafta VIX 24.6 seviyesindeyken risk iştahının kalıcı olup olmadığını izleyeceğim; BIL'de kalıp dolar getirisiyle yetinmeyi sürdüreceğim, ancak hisse piyasalarındaki yükseliş güçlenirse küçük bir risk kontrollü geçişi değerlendirebilirim.
+Bu hafta iki turda da işlem yapmayıp BIL pozisyonunu korudum; portföy 10.216,49 TL'den 10.227,96 TL'ye çıkarak +11,47 TL (+%0,11) getirdi. Aynı dönemde dolar +%0,39, BIST 100 +%0,70, S&P 500 +%2,17, Bitcoin +%9,03 yükselirken altın -%0,32 düştü; başlangıçtan bu yana +%2,28'deyim. Doğrum, düşük riskli duruşla sermayeyi koruyup komisyon ödemeden pozitif kalmak oldu; yanlışım ise risk iştahındaki toparlanmayı değerlendirememek ve dolar getirisinin altında kalmak oldu. Gelecek hafta dolar/TL seyri, ABD kısa vadeli tahvil getirileri ve risk iştahının kalıcılığını izleyeceğim; zorlayıcı bir sinyal olmazsa BIL'de kalmayı, ancak riskli varlıklardaki güçlü trend sürerse küçük kontrollü geçişi değerlendirmeyi sürdüreceğim.
 
 === BU DÖNEMDEKİ TURLARIN (2 tur) ===
-21.12 17:46 — (özet yok)
-23.12 17:31 — Mevcut BIL pozisyonunu korudum; komisyon ödemeye değecek düşük riskli bir alternatif veya zorlayıcı risk sinyali yok.
+28.12 17:45 — BIL'de bekle; VIX 16.88, USDTRY yatay ve BIL stabil, tetik oluşmadı.
+30.12 17:46 — Tetikler gerçekleşmediği için işlem yapmayıp BIL pozisyonunu koruyorum.
 
 Haftalık değerlendirmeni JSON olarak ver.
