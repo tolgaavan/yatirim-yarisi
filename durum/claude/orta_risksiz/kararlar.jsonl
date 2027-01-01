@@ -1881,3 +1881,4 @@
 {"zaman": "2027-01-01T14:15:55+00:00", "model": "claude-opus-5-5", "hata": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CibqbHHVBj5iCrwBrCfQC, path: /v1/messages, type: authentication_error)"}
 {"zaman": "2027-01-01T14:46:05+00:00", "model": "claude-opus-5-5", "hata": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CibstzCKek6g4mxLTYcNU, path: /v1/messages, type: authentication_error)"}
 {"zaman": "2027-01-01T15:15:52+00:00", "model": "claude-opus-5-5", "hata": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CibvAJaWA7mVmuS1seSgJ, path: /v1/messages, type: authentication_error)"}
+{"zaman": "2027-01-01T15:46:02+00:00", "model": "claude-opus-5-5", "hata": "AuthenticationError: 401 invalid x-api-key (request_id: req_011CibxTg2YxtChKb9AaVXxN, path: /v1/messages, type: authentication_error)"}
