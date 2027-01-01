@@ -22,14 +22,14 @@ Cevabını SADECE şu biçimde, geçerli tek bir JSON nesnesi olarak ver:
 -----
 
 PORTFÖY: Orta vade · risksiz
-DÖNEM: 21.11 00:15 - 02.01 00:15 (İstanbul saati)
+DÖNEM: 21.11 00:15 - 02.01 00:31 (İstanbul saati)
 
 === GERÇEK SONUÇ (program hesapladı) ===
 Dönem başı değer: 10,053.12 TL
 Dönem sonu değer: 10,285.98 TL
 Değişim: +232.86 TL (+2.32%)
 Başlangıçtan bu yana: +2.86%
-Aynı dönemde kıyaslar (al ve bekle): BIST 100 +5.76%, S&P 500 +7.67%, Altın +4.61%, Bitcoin -14.78%, Dolar +2.51%
+Aynı dönemde kıyaslar (al ve bekle): BIST 100 +5.76%, S&P 500 +7.67%, Altın +4.61%, Bitcoin -15.63%, Dolar +2.51%
 Şu anki varlıklar: SGOV
 
 === BAŞLANGIÇ KURGUN ===
